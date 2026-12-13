@@ -1,0 +1,113 @@
+{
+ "nom": "Coniques et éléments orbitaux",
+ "niveau": "Prépa",
+ "cours": "## L'équation de l'orbite\nEn résolvant le problème à deux corps, on trouve que la trajectoire est une **conique** dont le foyer est l'astre central :\n$$r = p/(1 + e cos ν)$$\n- $p = a(1 - e^2) = h^2/μ$ est le paramètre (le rayon quand $ν$ = 90°) ;\n- $e$ est l'excentricité ;\n- $ν$ (nu) est l'**anomalie vraie**, l'angle entre le périgée et la position actuelle, vu du foyer.\n\n| Excentricité | Conique | Énergie | Exemple |\n|---|---|---|---|\n| e = 0 | cercle | négative | orbite géostationnaire |\n| 0 < e < 1 | ellipse | négative | orbite de transfert |\n| e = 1 | parabole | nulle | cas limite de libération |\n| e > 1 | hyperbole | positive | survol planétaire |\n\nL'énergie spécifique vaut $ε = -μ/(2a)$ : négative pour une ellipse, et pour une hyperbole on prend $a$ négatif.\n\n## Les six éléments képlériens\nIl faut six nombres pour décrire une orbite et la position du satellite (autant que trois coordonnées de position et trois de vitesse) :\n1. $a$, le **demi-grand axe** : la taille (et donc la période et l'énergie) ;\n2. $e$, l'**excentricité** : la forme ;\n3. $i$, l'**inclinaison** : l'angle entre le plan de l'orbite et l'équateur. De 0° à 90°, l'orbite est prograde ; au-delà, rétrograde ;\n4. $Ω$, la **longitude du nœud ascendant** : où l'orbite traverse l'équateur en montant, repéré depuis le point vernal ;\n5. $ω$, l'**argument du périgée** : l'orientation de l'ellipse dans son plan ;\n6. $ν$ ou $M$ : la position sur l'orbite à une date donnée.\n\nLes trois angles $Ω$, $i$, $ω$ placent l'orbite dans l'espace, $a$ et $e$ la dessinent, le sixième place le satellite. Les fameux TLE (*two-line elements*) diffusés pour des dizaines de milliers d'objets suivis contiennent ces éléments sous une forme adaptée au modèle SGP4.\n\n## Où est le satellite à l'instant t ?\nSur une ellipse, la vitesse varie : l'angle $ν$ n'avance pas régulièrement. On passe par trois anomalies.\n- **Anomalie moyenne** $M = n (t - t_p)$, qui avance régulièrement, avec le moyen mouvement $n = sqrt(μ/a^3)$ ;\n- **Anomalie excentrique** $E$, définie géométriquement, reliée à $M$ par l'**équation de Kepler** :\n$$M = E - e sin E$$\nElle n'a pas de solution exacte ; on la résout par itérations (Newton-Raphson converge en quelques pas) ;\n- **Anomalie vraie** $ν$, enfin, par\n$$tan(ν/2) = sqrt((1+e)/(1-e)) tan(E/2)$$\n\nC'est exactement ce que fait un logiciel de propagation d'orbite (sans les perturbations).\n\n## Le vecteur excentricité\nOn peut aussi calculer les éléments à partir de la position et de la vitesse. Le vecteur $h = r × v$ donne le plan (donc $i$ et $Ω$). Le **vecteur excentricité**, qui pointe vers le périgée et a pour norme $e$, donne la forme et $ω$. C'est la conversion « état cartésien → éléments » qu'on code au moins une fois dans sa vie d'ingénieur spatial.\n\n> À retenir : $r = p/(1 + e cos ν)$, $p = a(1 - e^2)$, six éléments ($a, e, i, Ω, ω, ν$), et l'équation de Kepler $M = E - e sin E$.",
+ "cartes": [
+  {
+   "t": "qcm",
+   "q": "Excentricité d'une trajectoire parabolique ?",
+   "c": [
+    "1",
+    "0",
+    "entre 0 et 1",
+    "strictement supérieure à 1"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Orbite de demi-grand axe 10 000 km et d'excentricité 0,2. Rayon au périgée (km) ?",
+   "r": 8000.0,
+   "calc": "10000*(1-0.2)",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Paramètre p d'une orbite de demi-grand axe 10 000 km et d'excentricité 0,2 (km)",
+   "r": 9600.0,
+   "calc": "10000*(1-0.2**2)",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Orbite de demi-grand axe 10 000 km et d'excentricité 0,2 : rayon (km) quand l'anomalie vraie vaut 90°",
+   "r": 9600.0,
+   "calc": "10000*(1-0.2**2)/(1+0.2*cos(rad(90)))",
+   "u": "km",
+   "n": "Pour ν = 90°, r = p."
+  },
+  {
+   "t": "num",
+   "q": "Moyen mouvement n d'une orbite de demi-grand axe 10 000 km (rad/s), μ = 398 600 km³/s²",
+   "r": 0.0006313,
+   "calc": "sqrt(398600/10000**3)",
+   "u": "rad/s"
+  },
+  {
+   "t": "num",
+   "q": "Anomalie moyenne M (rad) si E = 1 rad et e = 0,2",
+   "r": 0.8317,
+   "calc": "1-0.2*sin(1)",
+   "u": "rad"
+  },
+  {
+   "t": "num",
+   "q": "Anomalie vraie (en degrés) correspondant à E = 1 rad et e = 0,2",
+   "r": 67.57,
+   "calc": "deg(2*atan(sqrt(1.2/0.8)*tan(0.5)))",
+   "u": "°"
+  },
+  {
+   "t": "qcm",
+   "q": "Une inclinaison de 98° signifie que l'orbite est…",
+   "c": [
+    "rétrograde et quasi polaire",
+    "prograde et équatoriale",
+    "géostationnaire",
+    "instable"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "La longitude du nœud ascendant Ω repère…",
+   "c": [
+    "l'orientation de la ligne des nœuds dans le plan de l'équateur",
+    "la position du périgée dans le plan de l'orbite",
+    "la taille de l'orbite",
+    "la position du satellite à l'instant t"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "L'énergie spécifique d'une orbite elliptique vaut…",
+   "c": [
+    "$-μ/(2a)$, négative",
+    "$μ/(2a)$, positive",
+    "zéro",
+    "$-μ/a$"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pour résoudre l'équation de Kepler $M = E - e sin E$, on utilise en pratique…",
+   "c": [
+    "une méthode itérative comme Newton-Raphson",
+    "une formule fermée exacte",
+    "la loi des aires",
+    "une table de logarithmes"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Hyperbole : e = 1,5 et rayon de périgée 7 000 km. Demi-grand axe a (négatif), en km ?",
+   "r": -14000.0,
+   "calc": "7000/(1-1.5)",
+   "u": "km",
+   "n": "Pour une hyperbole, $r_p = a(1 - e)$ avec a < 0."
+  }
+ ]
+}

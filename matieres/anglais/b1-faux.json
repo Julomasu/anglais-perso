@@ -1,0 +1,237 @@
+{
+ "nom": "Faux amis",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "En fait, je suis déjà au courant.",
+   "r": "Actually, I already know.",
+   "ok": [
+    "(actually|in fact) i already know [about it]"
+   ],
+   "n": "Actually = en fait. Actuellement = currently."
+  },
+  {
+   "t": "trad",
+   "fr": "Actuellement, je vis à Lille.",
+   "r": "I currently live in Lille.",
+   "ok": [
+    "(currently|at the moment|at present|right now) i (live|am living) in lille",
+    "i (currently live|am currently living) in lille",
+    "i (live|am living) in lille (at the moment|currently|right now|at present)"
+   ],
+   "n": "Actuellement = currently ou at the moment. Actually veut dire « en fait »."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai fait une bonne affaire.",
+   "r": "I got a bargain.",
+   "ok": [
+    "i (got|found) a (bargain|good deal|great deal)"
+   ],
+   "n": "Une bonne affaire (achat) = a bargain ou a good deal. An affair = une liaison."
+  },
+  {
+   "t": "trad",
+   "fr": "Il est vraiment sensible.",
+   "r": "He's really sensitive.",
+   "ok": [
+    "he is (really|very|so) sensitive"
+   ],
+   "n": "Sensible (FR) = sensitive. Sensible (EN) = raisonnable."
+  },
+  {
+   "t": "trad",
+   "fr": "Elle est très raisonnable.",
+   "r": "She's very sensible.",
+   "ok": [
+    "she is (very|really|so) (sensible|reasonable)"
+   ],
+   "n": "Sensible (EN) = raisonnable, plein de bon sens."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai assisté à la conférence.",
+   "r": "I attended the conference.",
+   "ok": [
+    "i (attended|went to|was at) the (conference|lecture|talk)"
+   ],
+   "n": "Assister à = attend. To assist = aider."
+  },
+  {
+   "t": "trad",
+   "fr": "Il y a une bonne librairie près de chez moi.",
+   "r": "There's a good bookshop near my place.",
+   "ok": [
+    "there is a (good|nice|great) (bookshop|bookstore) (near|close to) (my place|me|where i live|my home|my house)"
+   ],
+   "n": "Librairie = bookshop. Library = bibliothèque."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai emprunté ce livre à la bibliothèque.",
+   "r": "I borrowed this book from the library.",
+   "ok": [
+    "i borrowed (this|the) book from the library"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis éventuellement disponible mardi.",
+   "r": "I might be available on Tuesday.",
+   "ok": [
+    "i (might|may|could) be (available|free) [on] tuesday",
+    "i am possibly (available|free) [on] tuesday"
+   ],
+   "n": "Éventuellement = possibly. Eventually = finalement."
+  },
+  {
+   "t": "trad",
+   "fr": "Finalement, on a gagné.",
+   "r": "Eventually, we won.",
+   "ok": [
+    "(eventually|in the end|finally|ultimately) we won",
+    "we (eventually|finally|ultimately) won",
+    "we won in the end"
+   ],
+   "n": "Eventually = finalement, au bout du compte."
+  },
+  {
+   "t": "trad",
+   "fr": "Le médecin m'a donné une ordonnance.",
+   "r": "The doctor gave me a prescription.",
+   "ok": [
+    "the doctor gave me a prescription",
+    "the doctor wrote me a prescription"
+   ],
+   "n": "Ordonnance = prescription."
+  },
+  {
+   "t": "trad",
+   "fr": "Je passe un examen demain.",
+   "r": "I'm taking an exam tomorrow.",
+   "ok": [
+    "i am (taking|sitting|doing|having) an exam tomorrow",
+    "i (have|have got) an exam tomorrow"
+   ],
+   "n": "Passer un examen = take ou sit an exam. To pass an exam = le réussir."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai réussi mon examen !",
+   "r": "I passed my exam!",
+   "ok": [
+    "i passed my (exam|test)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je me suis rendu compte de mon erreur.",
+   "r": "I realised my mistake.",
+   "ok": [
+    "i (realised|have realised|noticed) my mistake",
+    "i realised [that] i (had made|made) a mistake"
+   ],
+   "n": "Se rendre compte = realise. Réaliser un projet = carry out, achieve."
+  },
+  {
+   "t": "trad",
+   "fr": "Il a réalisé son rêve.",
+   "r": "He achieved his dream.",
+   "ok": [
+    "he (achieved|fulfilled|realised) his dream",
+    "he made his dream come true"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon chef est très exigeant.",
+   "r": "My boss is very demanding.",
+   "ok": [
+    "my (boss|manager) is (very|really|so) demanding"
+   ],
+   "n": "Exigeant = demanding. Demander = ask (to demand = exiger)."
+  },
+  {
+   "t": "trad",
+   "fr": "Je voudrais te demander un service.",
+   "r": "I'd like to ask you a favour.",
+   "ok": [
+    "i (would like|want) to ask you (a favour|for a favour)",
+    "can i ask you a favour"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il est très sympathique.",
+   "r": "He's very nice.",
+   "ok": [
+    "he is (very|really|so) (nice|friendly|likeable|pleasant|kind)"
+   ],
+   "n": "Sympathique = nice ou friendly. Sympathetic = compatissant."
+  },
+  {
+   "t": "trad",
+   "fr": "Je vais rester une semaine de plus.",
+   "r": "I'm going to stay one more week.",
+   "ok": [
+    "i (am going to|will) stay [for] (one more week|another week|an extra week|a week longer|an additional week)"
+   ],
+   "n": "Rester = stay. To rest = se reposer."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai besoin de me reposer.",
+   "r": "I need to rest.",
+   "ok": [
+    "i (need to|have to|must) (rest|get some rest|have a rest|take a rest)",
+    "i need [some] rest"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ce plat contient des conservateurs.",
+   "r": "This dish contains preservatives.",
+   "ok": [
+    "(this|the) (dish|meal) (contains|has) preservatives"
+   ],
+   "n": "Conservateur (alimentaire) = preservative. Attention : préservatif = condom."
+  },
+  {
+   "t": "trad",
+   "fr": "Le car est parti sans nous.",
+   "r": "The coach left without us.",
+   "ok": [
+    "the (coach|bus) (left|has left|went) without us"
+   ],
+   "n": "Un car = a coach (UK). A car = une voiture."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai raté le cours ce matin.",
+   "r": "I missed the class this morning.",
+   "ok": [
+    "i missed (the|my) (class|lesson|lecture) this morning"
+   ],
+   "n": "Un cours = a class ou a lesson. A course = une formation complète."
+  },
+  {
+   "t": "trad",
+   "fr": "Il fait une formation en marketing.",
+   "r": "He's doing a marketing course.",
+   "ok": [
+    "he is (doing|taking|on) a (marketing course|course in marketing|marketing training course|training course in marketing)"
+   ],
+   "n": "Une formation = a course ou training."
+  },
+  {
+   "t": "trad",
+   "fr": "On a fait une expérience en cours de chimie.",
+   "r": "We did an experiment in chemistry class.",
+   "ok": [
+    "we (did|carried out|ran|conducted|performed) an experiment in [our|the] (chemistry class|chemistry|chemistry lesson)"
+   ],
+   "n": "Une expérience scientifique = an experiment. Experience = le vécu."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "nom": "Outils : unités, ordres de grandeur, vecteurs",
+ "niveau": "Terminale",
+ "cours": "## Pourquoi commencer par là\nEn spatial, presque toutes les erreurs graves sont des erreurs d'unités ou d'ordre de grandeur. En 1999, la sonde Mars Climate Orbiter a été perdue parce qu'un logiciel fournissait des impulsions en livres-force·seconde là où un autre attendait des newtons·seconde. Avant les formules, il faut donc une hygiène : tout convertir en unités SI, vérifier l'homogénéité, estimer le résultat avant de le calculer.\n\n## Unités et notation scientifique\nLes unités de base sont le mètre, le kilogramme, la seconde et le kelvin. On écrit les grands et petits nombres en notation scientifique : $3,986 × 10^{14}$ plutôt que 398 600 000 000 000. Les préfixes à connaître : k = $10^{3}$, M = $10^{6}$, G = $10^{9}$, T = $10^{12}$, m = $10^{-3}$, µ = $10^{-6}$, n = $10^{-9}$.\n\nEn mécanique orbitale on travaille souvent en **kilomètres et secondes** (vitesses en km/s, μ en km³/s²). C'est cohérent tant qu'on ne mélange pas avec des mètres.\n\n## Les distances de l'espace\n| Repère | Valeur | Ordre de grandeur |\n|---|---|---|\n| Rayon terrestre $R_⊕$ | 6 371 km (moyen), 6 378 km à l'équateur | orbites basses |\n| Distance Terre–Lune | 384 400 km | 60 rayons terrestres |\n| Unité astronomique (UA) | $1,496 × 10^{8}$ km | système solaire |\n| Année-lumière (al) | $9,461 × 10^{15}$ m | vulgarisation |\n| Parsec (pc) | $3,086 × 10^{16}$ m ≈ 3,26 al | astronomie |\n| Mégaparsec (Mpc) | $3,086 × 10^{22}$ m | cosmologie |\n\nLa lumière va à $c$ = 299 792 458 m/s (valeur exacte par définition du mètre). Elle met 1,3 s pour venir de la Lune, 8 min 19 s pour venir du Soleil.\n\n## Angles\nUn tour vaut 360° ou 2π radians. Un degré vaut 60 minutes d'arc (′), une minute 60 secondes d'arc (″). Les astronomes mesurent des angles minuscules : la précision du satellite Gaia est de l'ordre de la microseconde d'arc.\n\nPour un petit angle exprimé **en radians**, $sin θ ≈ tan θ ≈ θ$. D'où la relation de taille angulaire : un objet de diamètre $D$ vu à la distance $d$ sous-tend $θ ≈ D/d$. Le parsec est la distance à laquelle 1 UA sous-tend une seconde d'arc.\n\n## Vecteurs\nPosition $r$, vitesse $v$ et accélération $a$ sont des vecteurs. Deux produits reviennent sans cesse :\n- le **produit scalaire** $a · b = |a| |b| cos θ$, nul si les vecteurs sont perpendiculaires ;\n- le **produit vectoriel** $a × b$, perpendiculaire aux deux, de norme $|a| |b| sin θ$.\n\nLe moment cinétique spécifique d'un satellite, $h = r × v$, est perpendiculaire au plan de l'orbite : c'est lui qui définit ce plan.\n\n## Mouvement circulaire\nLa vitesse est la dérivée de la position, l'accélération celle de la vitesse. En mouvement circulaire uniforme de rayon $r$ à la vitesse $v$, la norme de la vitesse ne change pas mais sa direction tourne : il existe une accélération **centripète**\n$$a = v^2/r = ω^2 r$$\navec $ω = v/r$ la vitesse angulaire. Un satellite en orbite circulaire est exactement dans ce cas : la gravité fournit cette accélération.\n\n## Analyse dimensionnelle\nUne formule juste est homogène. La période orbitale $T = 2π sqrt(a^3/μ)$ en est un bon exemple : si $a$ est en mètres, $μ$ doit être en m³/s² pour que $a^3/μ$ soit en s² et $T$ en secondes. Ce contrôle prend dix secondes et évite la moitié des erreurs.\n\n> À retenir : convertir en SI (ou en km et s, sans mélange), vérifier les unités, estimer l'ordre de grandeur avant de calculer.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Combien de temps met la lumière pour parcourir 1 UA ($1,496 × 10^{11}$ m) ? (c = $2,998 × 10^{8}$ m/s)",
+   "r": 499.0,
+   "calc": "1.496e11/2.998e8",
+   "u": "s",
+   "n": "Environ 8 min 19 s."
+  },
+  {
+   "t": "num",
+   "q": "Combien de kilomètres dans une année-lumière ? (c = 299 800 km/s, année de 365,25 jours)",
+   "r": 9461000000000.0,
+   "calc": "2.998e5*365.25*86400",
+   "u": "km"
+  },
+  {
+   "t": "qcm",
+   "q": "Un parsec vaut environ…",
+   "c": [
+    "3,26 années-lumière",
+    "1 année-lumière",
+    "206 265 années-lumière",
+    "0,31 année-lumière"
+   ],
+   "r": 0,
+   "n": "1 pc = 206 265 UA ≈ 3,26 al : c'est la distance d'où 1 UA est vue sous 1 seconde d'arc."
+  },
+  {
+   "t": "num",
+   "q": "Diamètre angulaire de la Lune, en degrés (diamètre 3 474 km, distance 384 400 km)",
+   "r": 0.5178,
+   "calc": "deg(3474/384400)",
+   "u": "°"
+  },
+  {
+   "t": "num",
+   "q": "Convertis 1 seconde d'arc en radians",
+   "r": 4.848e-06,
+   "calc": "pi/(180*3600)",
+   "u": "rad",
+   "n": "1″ ≈ $4,85 × 10^{-6}$ rad : 1 rad = 206 265″."
+  },
+  {
+   "t": "qcm",
+   "q": "Accélération d'un objet en mouvement circulaire uniforme (vitesse v, rayon r) :",
+   "c": [
+    "$v^2/r$, dirigée vers le centre",
+    "$v^2/r$, tangente à la trajectoire",
+    "nulle, car la vitesse est constante",
+    "$v r$, vers l'extérieur"
+   ],
+   "r": 0,
+   "n": "La norme de la vitesse est constante, mais pas sa direction : l'accélération est centripète."
+  },
+  {
+   "t": "num",
+   "q": "L'ISS vole à 400 km d'altitude à 7,67 km/s. Son accélération centripète ? ($R_⊕$ = 6 371 km)",
+   "r": 8.688,
+   "calc": "7670**2/6771e3",
+   "u": "m/s²",
+   "n": "C'est exactement la gravité à cette altitude : la station est en chute libre."
+  },
+  {
+   "t": "qcm",
+   "q": "Le moment cinétique spécifique d'un satellite s'écrit :",
+   "c": [
+    "$h = r × v$ (produit vectoriel)",
+    "$h = r · v$ (produit scalaire)",
+    "$h = m v^2$",
+    "$h = v/r$"
+   ],
+   "r": 0,
+   "n": "Il est perpendiculaire au plan de l'orbite et se conserve en l'absence de perturbation."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans $T = 2π sqrt(a^3/μ)$ avec a en mètres, quelle doit être l'unité de μ pour que T soit en secondes ?",
+   "c": [
+    "m³/s²",
+    "m²/s³",
+    "kg·m/s²",
+    "m³·s²"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Combien de secondes dans une année de 365,25 jours ?",
+   "r": 31560000.0,
+   "calc": "365.25*86400",
+   "u": "s",
+   "n": "Moyen mnémotechnique : environ π × 10⁷ s."
+  },
+  {
+   "t": "num",
+   "q": "Le Soleil est vu depuis la Terre (1 UA = $1,496 × 10^{8}$ km) sous un diamètre de 0,533°. Son diamètre en km ?",
+   "r": 1392000.0,
+   "calc": "rad(0.533)*1.496e8",
+   "u": "km"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi Mars Climate Orbiter a-t-elle été perdue en 1999 ?",
+   "c": [
+    "Un logiciel donnait des impulsions en unités anglo-saxonnes, l'autre attendait des unités SI",
+    "Une collision avec un astéroïde",
+    "Une panne de panneaux solaires",
+    "Une erreur de lancement"
+   ],
+   "r": 0
+  }
+ ]
+}

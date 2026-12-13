@@ -1,0 +1,138 @@
+{
+ "nom": "Saluer et se présenter",
+ "niveau": "A1",
+ "cours": "## Bonjour, au revoir\n| Néerlandais | Français |\n|---|---|\n| Hallo / Hoi | Salut (hoi est familier) |\n| Goedemorgen / Goedemiddag / Goedenavond | Bonjour (matin) / Bonjour (après-midi) / Bonsoir |\n| Dag / Doei | Au revoir / Salut (familier) |\n| Tot ziens / Tot morgen | Au revoir / À demain |\n| Dank je wel / Dank u wel | Merci beaucoup (familier / poli) |\n| Alsjeblieft / Alstublieft | S'il te plaît / S'il vous plaît (et « tenez ») |\n\nEn Flandre, on entend souvent *goeiemorgen* et *dank u* même entre collègues : le vouvoiement **u** y est plus courant qu'aux Pays-Bas.\n\n## Se présenter\n- *Ik heet Jules.* / *Mijn naam is Jules.* (je m'appelle)\n- *Ik kom uit Frankrijk.* (je viens de France)\n- *Ik woon in Lille.* (j'habite à Lille)\n- *Ik ben Frans.* (je suis français)\n- *Hoe gaat het?* — *Goed, dank je.* (ça va ? — bien, merci)\n\n## Les pronoms sujets\n*ik* (je), *jij / je* (tu), *u* (vous de politesse), *hij* (il), *zij / ze* (elle), *het* (il, neutre), *wij / we* (nous), *jullie* (vous, pluriel), *zij / ze* (ils, elles). Les formes courtes (*je, ze, we*) sont les plus fréquentes à l'oral.\n\n## La prononciation en quatre points\n- **g** et **ch** : un son raclé au fond de la gorge, comme la jota espagnole (plus doux en Flandre).\n- **ij** et **ei** : même son, à peu près « èï ».\n- **oe** = « ou » (*goed*), **eu** = « eu », **ui** : un son propre au néerlandais, entre « œ » et « eu-i ».\n- Voyelle doublée = voyelle longue : *man* (homme) / *maan* (lune).\n\n> À retenir : *Ik heet… / Ik kom uit… / Ik woon in… / Hoe gaat het? / Dank je wel.*",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Bonjour (le matin).",
+   "r": "Goedemorgen.",
+   "ok": [
+    "Goedemorgen",
+    "Goeiemorgen",
+    "Goede morgen"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je m'appelle Jules.",
+   "r": "Ik heet Jules.",
+   "ok": [
+    "(Ik heet|Mijn naam is) Jules"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Comment ça va ?",
+   "r": "Hoe gaat het?",
+   "ok": [
+    "Hoe gaat het[ met je| met jou| met u]",
+    "Hoe is het"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça va bien, merci.",
+   "r": "Goed, dank je.",
+   "ok": [
+    "[Het gaat ]goed[,] (dank je|dank u|bedankt|dankjewel|dank je wel|dankuwel|dank u wel)",
+    "Prima[,] (dank je|dank u|bedankt)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je viens de France.",
+   "r": "Ik kom uit Frankrijk."
+  },
+  {
+   "t": "trad",
+   "fr": "J'habite à Lille.",
+   "r": "Ik woon in Lille.",
+   "ok": [
+    "Ik woon in (Lille|Rijsel)"
+   ],
+   "n": "En Flandre, Lille se dit souvent Rijsel."
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis français.",
+   "r": "Ik ben Frans.",
+   "ok": [
+    "Ik ben (Frans|Fransman|een Fransman)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Enchanté.",
+   "r": "Aangenaam.",
+   "ok": [
+    "Aangenaam[ kennis te maken]",
+    "(Leuk|Prettig) (je|u) te ontmoeten",
+    "(Leuk|Prettig) kennis te maken"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Au revoir !",
+   "r": "Tot ziens!",
+   "ok": [
+    "Tot ziens",
+    "Dag",
+    "Daag",
+    "Doei"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "À demain !",
+   "r": "Tot morgen!"
+  },
+  {
+   "t": "trad",
+   "fr": "Merci beaucoup.",
+   "r": "Dank je wel.",
+   "ok": [
+    "(Dank je wel|Dankjewel|Dank u wel|Dankuwel|Heel erg bedankt|Hartelijk dank|Bedankt)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu parles anglais ?",
+   "r": "Spreek je Engels?",
+   "ok": [
+    "(Spreek je|Spreek jij|Spreekt u|Praat je) Engels"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne comprends pas.",
+   "r": "Ik begrijp het niet.",
+   "ok": [
+    "Ik (begrijp|snap|versta) het niet",
+    "Ik begrijp (u|je) niet"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Quand utilise-t-on « u » ?",
+   "c": [
+    "pour vouvoyer, en registre poli",
+    "pour parler de soi",
+    "pour le pluriel familier",
+    "jamais en Belgique"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« ij » et « ei » se prononcent…",
+   "c": [
+    "de la même façon, à peu près « èï »",
+    "comme un « i » long",
+    "comme « é »",
+    "différemment selon la ville, sans règle"
+   ],
+   "r": 0
+  }
+ ]
+}

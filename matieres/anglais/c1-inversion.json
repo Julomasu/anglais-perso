@@ -1,0 +1,113 @@
+{
+ "nom": "Inversion et structures emphatiques",
+ "niveau": "C1",
+ "cours": "## L'inversion après une tournure négative ou restrictive\nQuand une phrase commence par un adverbe négatif ou restrictif, l'anglais soutenu **inverse sujet et auxiliaire**, comme dans une question. L'effet est littéraire ou oratoire, très fréquent dans les discours et la presse.\n\n| Tournure | Exemple |\n|---|---|\n| Never / Rarely / Seldom | *Never have I seen such a mess.* |\n| Hardly… when / Scarcely… when | *Hardly had we left when it started to rain.* |\n| No sooner… than | *No sooner had I sat down than the phone rang.* |\n| Not only… but also | *Not only was he late, but he also forgot the slides.* |\n| Only then / Only when / Only after | *Only when I got home did I realise.* |\n| Under no circumstances / At no time | *Under no circumstances should you open this door.* |\n| Little | *Little did she know what was coming.* |\n| Not until | *Not until the meeting ended did I see the email.* |\n\nS'il n'y a pas d'auxiliaire, on ajoute **do / does / did** : *Only then did I understand.*\n\n## L'inversion conditionnelle (sans « if »)\n- *Had I known, I would have come.* = If I had known…\n- *Should you need anything, call me.* = If you need anything…\n- *Were I to accept, I would have to move.* = If I were to accept…\nC'est le registre des contrats, des courriers formels et des discours.\n\n## Mettre un élément en relief\n- **Phrase clivée en it** : *It was Paul who broke the vase, not me.*\n- **Pseudo-clivée en what** : *What I need is a good coffee.* / *All I want is some peace.*\n- **So / Such en tête** : *So tired was she that she fell asleep.* / *Such was the noise that…*\n- **Do emphatique** : *I do apologise.* / *She did warn us.* Il insiste, souvent avec politesse.\n\n> À retenir : tournure négative en tête → auxiliaire + sujet. *Had I / Should you / Were I* remplacent *if*.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Complète : « ___ had I sat down than the phone rang. »",
+   "r": "No sooner",
+   "n": "No sooner… than ; Hardly / Scarcely… when."
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Hardly had we left ___ it started to rain. »",
+   "r": "when",
+   "ok": [
+    "before"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Jamais je n'avais vu un tel désordre. (commence par « Never »)",
+   "r": "Never had I seen such a mess.",
+   "ok": [
+    "Never [before ]had I seen such (a mess|chaos|a shambles)[ before]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Si j'avais su, je serais venu. (sans « if »)",
+   "r": "Had I known, I would have come.",
+   "ok": [
+    "Had I known[,] I would have come"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Not only ___ he late, but he also forgot the slides. »",
+   "r": "was"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Under no circumstances ___ you open this door. »",
+   "r": "should",
+   "ok": [
+    "must"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Little ___ she know what was about to happen. »",
+   "r": "did"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « ___ you need any help, just let me know. » (= If you need)",
+   "r": "Should"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « ___ I to win the lottery, I would quit my job. »",
+   "r": "Were"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Only when I got home ___ I realise I'd lost my keys. »",
+   "r": "did"
+  },
+  {
+   "t": "trad",
+   "fr": "Ce dont j'ai besoin, c'est d'un bon café.",
+   "r": "What I need is a good coffee.",
+   "ok": [
+    "What I need is a (good|decent|strong) (coffee|cup of coffee)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est Paul qui a cassé le vase, pas moi.",
+   "r": "It was Paul who broke the vase, not me.",
+   "ok": [
+    "It was Paul (who|that) broke the vase[,] not me"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « So tired ___ she that she fell asleep at her desk. »",
+   "r": "was"
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correcte ?",
+   "c": [
+    "Not until the meeting ended did I see the email.",
+    "Not until the meeting ended I saw the email.",
+    "Not until the meeting ended I did see the email.",
+    "Not until did the meeting end I saw the email."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « I do apologise for the delay », le « do » sert à…",
+   "c": [
+    "insister, avec un ton poli",
+    "former une question",
+    "marquer le passé",
+    "rien : c'est une faute"
+   ],
+   "r": 0
+  }
+ ]
+}

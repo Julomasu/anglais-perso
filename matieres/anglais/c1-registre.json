@@ -1,0 +1,152 @@
+{
+ "nom": "Registre soutenu et nuance",
+ "niveau": "C1",
+ "cours": "## Nuancer : le « hedging »\nL'anglais écrit (rapports, articles, mails soignés) évite les affirmations brutales. On **nuance** :\n- *It would appear that… / It seems that…* (il semblerait que)\n- *arguably* (on peut soutenir que), *to some extent* (dans une certaine mesure)\n- *tend to / appear to / seem to* : *The results tend to suggest a link.*\n- *may well / might well* : *They may well change their minds.* (il se peut fort bien)\n- *It has been suggested that…* : le passif impersonnel présente une idée sans dire qui la défend.\n\n## Mots soutenus\n| Courant | Soutenu |\n|---|---|\n| help | assist |\n| get | obtain |\n| need | require |\n| before | prior to |\n| try | endeavour |\n| because of | owing to / due to |\n| so | therefore / hence / thus |\n| but | however |\n| despite | notwithstanding |\n\n## Les connecteurs\n- Opposition : *however, nonetheless, nevertheless, whereas, while, albeit* (quoique).\n- Addition : *furthermore, moreover, in addition.*\n- Conséquence : *consequently, therefore, hence, thereby.*\n- Concession : *despite / in spite of* + nom ; *although* + proposition.\n\n## Formules de mail soigné\n- *Further to our conversation, please find attached…* (suite à notre conversation)\n- *I would be grateful if you could…* (je vous serais reconnaissant de)\n- *Please do not hesitate to contact me should you have any questions.*\n- *I look forward to hearing from you.*\n\n> À retenir : nuancer (*would appear, arguably, tend to, may well*), choisir le bon connecteur, et réserver le registre soutenu à l'écrit formel.",
+ "cartes": [
+  {
+   "t": "qcm",
+   "q": "Équivalent soutenu de « help »",
+   "c": [
+    "assist",
+    "hand",
+    "back",
+    "push"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Équivalent soutenu de « before »",
+   "c": [
+    "prior to",
+    "ahead",
+    "upfront",
+    "beforehand of"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Quel connecteur introduit une conséquence ?",
+   "c": [
+    "consequently",
+    "whereas",
+    "nonetheless",
+    "albeit"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« albeit » signifie…",
+   "c": [
+    "quoique, bien que",
+    "par conséquent",
+    "de plus",
+    "à savoir"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Arguably, it's the best option. »",
+   "c": [
+    "On peut soutenir que c'est la meilleure option.",
+    "Il est certain que c'est la meilleure option.",
+    "On se dispute sur la meilleure option.",
+    "C'est sans doute la pire option."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le passif impersonnel « It has been suggested that… » sert à…",
+   "c": [
+    "présenter une idée sans dire qui la défend",
+    "insister sur l'auteur de l'idée",
+    "parler du futur",
+    "poser une question"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Il semblerait que les chiffres soient erronés.",
+   "r": "It would appear that the figures are wrong.",
+   "ok": [
+    "It (would appear|would seem|appears|seems) [that ]the (figures|numbers) (are|may be|might be) (wrong|incorrect|inaccurate|erroneous)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Dans une certaine mesure, je suis d'accord.",
+   "r": "To some extent, I agree.",
+   "ok": [
+    "(To some|To a certain|To an) extent[,] I agree",
+    "I agree to (some|a certain|an) extent"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Suite à notre conversation, veuillez trouver ci-joint le contrat.",
+   "r": "Further to our conversation, please find attached the contract.",
+   "ok": [
+    "(Further to|Following) our (conversation|discussion|call)[,] please find (attached the contract|the contract attached|enclosed the contract|the contract enclosed)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vous serais reconnaissant de bien vouloir me répondre avant vendredi.",
+   "r": "I would be grateful if you could reply by Friday.",
+   "ok": [
+    "I would be (grateful|obliged) if you could (reply|respond|get back to me) (by|before) Friday"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « ___ the bad weather, the event was a success. » (malgré)",
+   "r": "Despite",
+   "ok": [
+    "In spite of",
+    "Notwithstanding"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Sales rose in Europe, ___ they fell in Asia. » (alors que)",
+   "r": "whereas",
+   "ok": [
+    "while",
+    "whilst"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « The results ___ to suggest a link. » (tendent à)",
+   "r": "tend",
+   "ok": [
+    "seem",
+    "appear"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il se peut fort bien qu'ils changent d'avis.",
+   "r": "They may well change their minds.",
+   "ok": [
+    "They (may|might|could) well change their (minds|mind)"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Équivalent soutenu de « need »",
+   "c": [
+    "require",
+    "want",
+    "lack",
+    "miss"
+   ],
+   "r": 0
+  }
+ ]
+}

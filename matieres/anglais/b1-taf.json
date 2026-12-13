@@ -1,0 +1,212 @@
+{
+ "nom": "Travail et études",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "J'ai une réunion à dix heures.",
+   "r": "I have a meeting at ten.",
+   "ok": [
+    "i (have|have got) a meeting at (ten|10) [o'clock|am]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis débordé cette semaine.",
+   "r": "I'm swamped this week.",
+   "ok": [
+    "i am (swamped|snowed under|overwhelmed|overloaded|really busy|very busy|so busy) this week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pouvez-vous m'envoyer le document avant midi ?",
+   "r": "Could you send me the document before noon?",
+   "ok": [
+    "(can|could) you send me the (document|file) (before|by) (noon|midday|12|twelve)",
+    "(can|could) you send the (document|file) to me (before|by) (noon|midday|12|twelve)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon chef m'a demandé de refaire la présentation.",
+   "r": "My boss asked me to redo the presentation.",
+   "ok": [
+    "my (boss|manager) asked me to (redo|rework) the presentation",
+    "my (boss|manager) asked me to do the presentation again"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je travaille de chez moi le vendredi.",
+   "r": "I work from home on Fridays.",
+   "ok": [
+    "on fridays i work from home"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On a pris du retard sur le projet.",
+   "r": "We've fallen behind on the project.",
+   "ok": [
+    "we (have fallen|have got|are|fell|got) behind (on|with) the project",
+    "we are behind schedule (on|with) the project",
+    "the project is behind schedule"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "La date limite est vendredi prochain.",
+   "r": "The deadline is next Friday."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai postulé à trois entreprises.",
+   "r": "I've applied to three companies.",
+   "ok": [
+    "i (have applied|applied) (to|at) (three|3) companies",
+    "i (have applied|applied) for jobs at (three|3) companies"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai un entretien d'embauche jeudi.",
+   "r": "I have a job interview on Thursday.",
+   "ok": [
+    "i (have|have got) a job interview (on|this) thursday",
+    "i (have|have got) a job interview thursday"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quel est le salaire proposé ?",
+   "r": "What's the salary on offer?",
+   "ok": [
+    "what is the (salary|pay) (on offer|offered|being offered|they are offering|for the job)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il a été promu le mois dernier.",
+   "r": "He was promoted last month.",
+   "ok": [
+    "he (was|got) promoted last month"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vais demander une augmentation.",
+   "r": "I'm going to ask for a raise.",
+   "ok": [
+    "i (am going to|will) ask for a (raise|pay rise|pay raise|salary increase)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis en arrêt maladie depuis lundi.",
+   "r": "I've been on sick leave since Monday.",
+   "ok": [
+    "i have been (on sick leave|off sick) since monday"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On se fait un point demain matin ?",
+   "r": "Shall we catch up tomorrow morning?",
+   "ok": [
+    "(shall we|can we|should we|could we) (catch up|have a catch up|touch base|check in|have a quick meeting|meet) tomorrow morning"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai pas fini mon rapport.",
+   "r": "I haven't finished my report.",
+   "ok": [
+    "i (have not finished|did not finish|have not completed|have not done) my report [yet]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai besoin de ton avis sur ce point.",
+   "r": "I need your opinion on this.",
+   "ok": [
+    "i need your (opinion|view|input|thoughts|feedback) on (this|this point|that)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut que je révise pour mes examens.",
+   "r": "I have to revise for my exams.",
+   "ok": [
+    "i (have to|need to|must) (revise|study) for my (exams|exam)"
+   ],
+   "n": "Réviser pour un examen = revise (UK) ou study. Review = relire, examiner."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai eu une bonne note en statistiques.",
+   "r": "I got a good mark in statistics.",
+   "ok": [
+    "i got a good (mark|grade|score) in (statistics|stats)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon stage dure six mois.",
+   "r": "My internship lasts six months.",
+   "ok": [
+    "my (internship|placement) (lasts|is) (six|6) months [long]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je finis tard ce soir, ne m'attends pas.",
+   "r": "I'm finishing late tonight, don't wait for me.",
+   "ok": [
+    "i (am finishing|finish|will finish|will be finishing|am working|will be working) late tonight (do not wait for me|do not wait up)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Elle a démissionné la semaine dernière.",
+   "r": "She resigned last week.",
+   "ok": [
+    "she (resigned|quit|quit her job|handed in her notice) last week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis en train d'imprimer le contrat.",
+   "r": "I'm printing the contract.",
+   "ok": [
+    "i am (printing|printing out) the contract",
+    "i am printing the contract out"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Peux-tu relire mon CV ?",
+   "r": "Can you proofread my CV?",
+   "ok": [
+    "(can|could) you (proofread|check|read over|look over|review|have a look at|go over) my (cv|resume)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On a recruté deux nouveaux collègues.",
+   "r": "We've hired two new colleagues.",
+   "ok": [
+    "we (have hired|hired|have recruited|recruited|have taken on|took on) (two|2) new (colleagues|people|employees|team members)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je pose un jour de congé lundi.",
+   "r": "I'm taking a day off on Monday.",
+   "ok": [
+    "i am taking (a|the) day off [on] monday",
+    "i will take (a|the) day off [on] monday"
+   ]
+  }
+ ]
+}

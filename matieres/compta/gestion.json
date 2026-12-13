@@ -1,0 +1,105 @@
+{
+ "nom": "Charges et produits : les comptes de gestion",
+ "niveau": "Débutant",
+ "cours": "## Les charges (classe 6)\n| France | Intitulé | Belgique |\n|---|---|---|\n| 601 | Achats de matières premières | 600 Achats de matières premières |\n| 607 | Achats de marchandises | 604 Achats de marchandises |\n| 6037 | Variation des stocks de marchandises | 609 Variation des stocks |\n| 606 | Achats non stockés (fournitures, énergie, petit matériel) | 61 Services et biens divers |\n| 613 | Locations (loyers) | 61 |\n| 616 | Primes d'assurance | 61 |\n| 622 | Honoraires (comptable, avocat) | 61 |\n| 625 | Déplacements, missions, réceptions | 61 |\n| 626 | Frais postaux et de télécommunications | 61 |\n| 627 | Services bancaires | 65 Charges financières (frais bancaires) |\n| 641 | Rémunérations du personnel | 620 Rémunérations |\n| 645 | Charges de sécurité sociale | 621 Cotisations patronales |\n| 661 | Charges d'intérêts | 650 Charges des dettes |\n| 681 | Dotations aux amortissements et provisions | 630 Amortissements |\n| 695 | Impôts sur les bénéfices | 670 Impôts sur le résultat |\n\nRemarquez la logique belge : presque tous les frais de fonctionnement (loyer, assurance, honoraires, téléphone) se regroupent sous **61 Services et biens divers**, alors que la France les détaille en 61 et 62.\n\n## Les produits (classe 7)\n| France | Intitulé | Belgique |\n|---|---|---|\n| 701 | Ventes de produits finis | 700 Chiffre d'affaires |\n| 706 | Prestations de services | 700 |\n| 707 | Ventes de marchandises | 700 |\n| 708 | Produits des activités annexes | 74 Autres produits d'exploitation |\n| 76 | Produits financiers | 75 Produits financiers |\n\nUne entreprise qui vend ce qu'elle fabrique utilise 701, un négoce qui revend sans transformer utilise 707, un cabinet de conseil ou une agence utilise 706.\n\n## Charges ou immobilisation ?\nUn achat qui sert durablement (plus d'un an) et dépasse un certain montant est une **immobilisation** (classe 2), amortie ensuite via 681. En France, l'administration fiscale admet de passer en charges les petits équipements de moins de **500 € HT** : un clavier va en 606, un serveur à 3 000 € en 2183.\n\n## Le résultat\nÀ la clôture, on fait la somme des produits (classe 7) moins la somme des charges (classe 6). Un résultat positif est un **bénéfice** (compte 120), négatif une **perte** (129).\n\n> À retenir : 607 achats de marchandises, 606 achats non stockés, 613 loyers, 622 honoraires, 641 salaires, 645 charges sociales, 681 amortissements, 706 prestations, 707 ventes de marchandises.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Compte « Achats de marchandises » (PCG)",
+   "r": "607",
+   "n": "Belgique : 604."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Achats non stockés de matières et fournitures » (PCG)",
+   "r": "606"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Locations » (loyers) dans le PCG",
+   "r": "613",
+   "n": "Belgique : sous 61 Services et biens divers."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Primes d'assurance » (PCG)",
+   "r": "616"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Rémunérations d'intermédiaires et honoraires » (PCG)",
+   "r": "622"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Frais postaux et de télécommunications » (PCG)",
+   "r": "626"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Services bancaires et assimilés » (PCG)",
+   "r": "627"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Rémunérations du personnel » (PCG)",
+   "r": "641",
+   "n": "Belgique : 620."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Charges de sécurité sociale » (PCG)",
+   "r": "645",
+   "n": "Belgique : 621."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Charges d'intérêts » (PCG)",
+   "r": "661",
+   "n": "Belgique : 650."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Dotations aux amortissements et provisions » (PCG)",
+   "r": "681",
+   "n": "Belgique : 630."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Prestations de services » (PCG)",
+   "r": "706"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Ventes de marchandises » (PCG)",
+   "r": "707"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Ventes de produits finis » (PCG)",
+   "r": "701"
+  },
+  {
+   "t": "qcm",
+   "q": "En Belgique, le chiffre d'affaires s'enregistre principalement en…",
+   "c": [
+    "700",
+    "707",
+    "706",
+    "411"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Un ordinateur portable à 1 200 € HT, utilisé 3 ans, va en…",
+   "c": [
+    "2183, immobilisation (matériel informatique)",
+    "606, achat non stocké",
+    "607, achat de marchandises",
+    "626, télécommunications"
+   ],
+   "r": 0
+  }
+ ]
+}

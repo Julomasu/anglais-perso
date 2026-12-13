@@ -1,0 +1,139 @@
+{
+ "nom": "Les classes de comptes : France et Belgique",
+ "niveau": "Débutant",
+ "cours": "## Le plan comptable, une liste de comptes numérotés\nToute entreprise enregistre ses opérations dans des **comptes**, identifiés par un numéro. En France, la liste officielle est le **Plan comptable général (PCG)**, fixé par l'Autorité des normes comptables (ANC). En Belgique, c'est le **Plan comptable minimum normalisé (PCMN)**, défini par arrêté royal. Les deux reposent sur la même logique : **le premier chiffre donne la classe**, chaque chiffre ajouté précise le compte. Ainsi, en France, 6 = charges, 60 = achats, 607 = achats de marchandises.\n\nLe PCG a été réécrit par le règlement ANC n° 2022-06, applicable depuis 2025. Les grandes classes et les comptes vus ici n'ont pas changé ; les changements touchent surtout le classement de certaines opérations exceptionnelles.\n\n## Les classes, côte à côte\n| Classe | France (PCG) | Belgique (PCMN) |\n|---|---|---|\n| 0 | (n'existe pas) | droits et engagements hors bilan |\n| 1 | capitaux : capital, réserves, résultat, emprunts | fonds propres, provisions, dettes à plus d'un an |\n| 2 | immobilisations | frais d'établissement, actifs immobilisés et créances à plus d'un an |\n| 3 | stocks et en-cours | stocks et commandes en cours |\n| 4 | tiers : fournisseurs, clients, État, salariés | créances et dettes à un an au plus |\n| 5 | financiers : banque, caisse, placements | placements de trésorerie et valeurs disponibles |\n| 6 | charges | charges |\n| 7 | produits | produits |\n| 8 | comptes spéciaux (dont les engagements hors bilan) | (non utilisée) |\n\n## Bilan et compte de résultat\n- Les classes **1 à 5** sont les comptes de **bilan** : ce que l'entreprise possède (actif) et ce qu'elle doit, y compris à ses associés (passif). Ils se reportent d'un exercice à l'autre.\n- Les classes **6 et 7** forment le **compte de résultat** : ce que l'entreprise a consommé (charges) et gagné (produits) pendant l'exercice. Produits − charges = résultat.\n\n## Les trois différences à retenir\n1. **La classe 0** : la Belgique y enregistre les droits et engagements hors bilan (garanties données, biens de tiers détenus). La France n'a pas de classe 0 : ces engagements vont en classe 8 et dans l'annexe.\n2. **Les numéros de la classe 1 divergent** : en France, 15 = provisions et 16 = emprunts ; en Belgique, 16 = provisions et 17 = dettes à plus d'un an.\n3. **Le classement par échéance** : le PCMN sépare nettement ce qui est à plus d'un an (classes 1 et 2) de ce qui est à un an au plus (classe 4). Le PCG classe plutôt par nature.\n\n## Comment lire un numéro\nEn France, on lit de gauche à droite : 4 (tiers) → 41 (clients) → 411 (clients, ventes de biens ou de services). Les logiciels complètent souvent avec des zéros : 411000 est le compte 411. Il est utile de reconnaître la classe d'un compte au premier coup d'œil : c'est le meilleur réflexe pour ne pas se tromper.\n\n> À retenir : premier chiffre = classe. 1 à 5 = bilan, 6 = charges, 7 = produits, en France comme en Belgique. Les différences sont dans la classe 0, les provisions et le classement par échéance.",
+ "cartes": [
+  {
+   "t": "qcm",
+   "q": "En France, la classe 6 regroupe…",
+   "c": [
+    "les charges",
+    "les produits",
+    "les comptes financiers",
+    "les stocks"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En France, la classe 7 regroupe…",
+   "c": [
+    "les produits",
+    "les charges",
+    "les tiers",
+    "les immobilisations"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Les comptes de bilan sont ceux des classes…",
+   "c": [
+    "1 à 5",
+    "6 et 7",
+    "1 à 3 seulement",
+    "0 à 8"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En France, la classe 4 regroupe…",
+   "c": [
+    "les comptes de tiers (clients, fournisseurs, État, salariés)",
+    "les stocks",
+    "la banque et la caisse",
+    "les immobilisations"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En France, la classe 5 regroupe…",
+   "c": [
+    "les comptes financiers (banque, caisse, placements)",
+    "les charges",
+    "les capitaux propres",
+    "les produits"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En France, la classe 2 regroupe…",
+   "c": [
+    "les immobilisations",
+    "les stocks",
+    "les dettes",
+    "les produits"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En France, la classe 3 regroupe…",
+   "c": [
+    "les stocks et en-cours",
+    "les immobilisations",
+    "les tiers",
+    "les capitaux"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le compte 607 appartient en France à la classe…",
+   "c": [
+    "6, charges",
+    "7, produits",
+    "4, tiers",
+    "3, stocks"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En Belgique, à quoi sert la classe 0 ?",
+   "c": [
+    "aux droits et engagements hors bilan",
+    "aux charges exceptionnelles",
+    "aux comptes de capital",
+    "elle n'existe pas"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Comment s'appelle le plan comptable belge ?",
+   "c": [
+    "le PCMN (plan comptable minimum normalisé)",
+    "le PCG",
+    "les IFRS",
+    "le PCB"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Qui fixe le plan comptable général en France ?",
+   "c": [
+    "l'Autorité des normes comptables (ANC)",
+    "l'Ordre des experts-comptables",
+    "la Banque de France",
+    "l'Autorité des marchés financiers"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le compte 411000 d'un logiciel correspond au compte…",
+   "c": [
+    "411",
+    "4110",
+    "41",
+    "1000"
+   ],
+   "r": 0
+  }
+ ]
+}

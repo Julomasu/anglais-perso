@@ -1,0 +1,108 @@
+{
+ "nom": "Le satellite : attitude, thermique, énergie",
+ "niveau": "Ingénieur",
+ "cours": "## Un satellite, ce sont des sous-systèmes\nAutour de la **charge utile** (caméra, antennes, instrument) s'organise la **plateforme** : structure, énergie, contrôle thermique, contrôle d'attitude et d'orbite (SCAO), télécommunications, ordinateur de bord, propulsion. Chaque sous-système se dimensionne par des bilans (masse, puissance, Δv, thermique, liaison) qu'on tient tout au long du projet, avec des marges.\n\n## Le contrôle d'attitude\nL'attitude, c'est l'orientation du satellite. Il faut la **mesurer** et la **piloter**.\n\nCapteurs, du plus grossier au plus précis :\n- magnétomètres (orbite basse) et senseurs solaires ;\n- senseurs terrestres (horizon infrarouge) ;\n- gyroscopes, pour la vitesse angulaire entre deux mesures ;\n- **viseurs d'étoiles** : une caméra reconnaît les constellations et donne l'attitude à quelques secondes d'arc près.\n\nActionneurs :\n- **roues de réaction** : en accélérant une roue, on fait tourner le satellite dans l'autre sens (conservation du moment cinétique $H = I ω$) ;\n- **gyroscopes de commande (CMG)** : plus de couple, pour les satellites agiles ou l'ISS ;\n- **magnétocoupleurs** : des bobines qui s'appuient sur le champ magnétique terrestre ;\n- **propulseurs**.\nLes perturbations extérieures (gradient de gravité, pression solaire, traînée) s'accumulent dans les roues, qui finissent par **saturer**. On les désature avec un couple externe : magnétocoupleurs ou propulseurs.\n\n## L'équilibre thermique\nDans le vide, la chaleur ne s'évacue que par **rayonnement**. À l'équilibre, la puissance absorbée égale la puissance émise :\n$$α S A_{abs} + Q_{int} = ε σ A_{em} T^4$$\n- $S$ = 1 361 W/m² à 1 UA (flux solaire), décroissant en $1/d^2$ ;\n- $α$ l'absorptivité dans le visible, $ε$ l'émissivité dans l'infrarouge ;\n- $σ = 5,670 × 10^{-8}$ W/m²/K⁴.\n\nUne sphère noire à 1 UA s'équilibre vers 278 K (5 °C). Les thermiciens jouent sur le rapport α/ε : un **radiateur** idéal (miroir à surface optique, peinture blanche) absorbe peu le soleil et rayonne beaucoup ; les **couvertures multicouches** (MLI), ces feuilles dorées ou argentées, isolent. Il faut aussi tenir compte de l'albédo et de l'infrarouge de la Terre, et des appareils qui chauffent ou qui doivent rester froids (détecteurs infrarouges, batteries).\n\n## L'énergie\n- **Panneaux solaires** : cellules triple jonction de rendement ~30 %, qui perdent quelques pourcents par an sous les radiations. Puissance : $P = S η A cos θ$.\n- **Batteries** lithium-ion pour les éclipses. En orbite basse, l'éclipse dure jusqu'à ~36 minutes par tour, 15 fois par jour, soit plus de 5 000 cycles par an : on limite la **profondeur de décharge** pour qu'elles durent.\n- Au-delà de Jupiter, le flux solaire est 27 fois plus faible (et 90 fois à Saturne) : on utilise souvent des **générateurs radio-isotopiques** (RTG) au plutonium 238, dont la puissance décroît avec la demi-vie de 87,7 ans (et le vieillissement des thermocouples). Juno a fait exception avec d'immenses panneaux.\n\n> À retenir : viseurs d'étoiles + roues de réaction ; désaturation par couple externe ; équilibre radiatif $α S = ε σ T^4$ ; éclipses et profondeur de décharge.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Température d'équilibre d'une sphère noire à 1 UA (S = 1 361 W/m², σ = $5,670 × 10^{-8}$)",
+   "r": 278.3,
+   "calc": "(1361/(4*5.670e-8))**0.25",
+   "u": "K",
+   "n": "La sphère reçoit sur sa section πR² et émet sur sa surface 4πR²."
+  },
+  {
+   "t": "num",
+   "q": "Température d'équilibre d'une sphère noire à 1,524 UA (Mars), avec S = 1 361 W/m² à 1 UA",
+   "r": 225.5,
+   "calc": "(1361/1.524**2/(4*5.670e-8))**0.25",
+   "u": "K"
+  },
+  {
+   "t": "num",
+   "q": "Plaque noire face au Soleil à 1 UA, dos parfaitement isolé (α = ε)",
+   "r": 393.6,
+   "calc": "(1361/5.670e-8)**0.25",
+   "u": "K"
+  },
+  {
+   "t": "num",
+   "q": "Panneaux de 20 m², rendement 30 %, face au Soleil à 1 UA : puissance (W)",
+   "r": 8166.0,
+   "calc": "1361*0.30*20",
+   "u": "W"
+  },
+  {
+   "t": "num",
+   "q": "Durée maximale d'éclipse sur une orbite circulaire à 400 km (période 92,4 min, R = 6 371 km), en minutes",
+   "r": 36.04,
+   "calc": "asin(6371/6771)/pi*92.4",
+   "u": "min",
+   "n": "Le satellite est dans l'ombre sur un arc de demi-angle asin(R/r) autour de l'antisoleil (ombre cylindrique)."
+  },
+  {
+   "t": "num",
+   "q": "Il faut 2 000 W pendant 36 min d'éclipse, avec une profondeur de décharge limitée à 30 %. Capacité de batterie (Wh) ?",
+   "r": 4000.0,
+   "calc": "2000*36/60/0.3",
+   "u": "Wh"
+  },
+  {
+   "t": "qcm",
+   "q": "Quel capteur d'attitude est le plus précis ?",
+   "c": [
+    "le viseur d'étoiles",
+    "le senseur solaire",
+    "le magnétomètre",
+    "le senseur terrestre"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pour désaturer des roues de réaction, on utilise…",
+   "c": [
+    "des magnétocoupleurs ou des propulseurs, qui appliquent un couple externe",
+    "un freinage brusque des roues",
+    "les panneaux solaires",
+    "rien : elles se désaturent seules"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Un radiateur idéal a…",
+   "c": [
+    "une faible absorptivité solaire α et une forte émissivité infrarouge ε",
+    "une forte α et une faible ε",
+    "α = ε = 1",
+    "α = ε = 0"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Puissance relative d'un RTG au plutonium 238 après 20 ans (décroissance radioactive seule)",
+   "r": 0.8538,
+   "calc": "2**(-20/87.7)"
+  },
+  {
+   "t": "num",
+   "q": "Roue de réaction : inertie 0,05 kg·m² à 6 000 tr/min. Moment cinétique stocké (N·m·s) ?",
+   "r": 31.42,
+   "calc": "0.05*6000*2*pi/60",
+   "u": "N·m·s"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les sondes vers les planètes lointaines utilisent-elles souvent des RTG ?",
+   "c": [
+    "Le flux solaire y est des dizaines de fois plus faible : les panneaux deviendraient énormes",
+    "Les RTG sont plus légers que des panneaux, même près du Soleil",
+    "Les panneaux ne fonctionnent pas dans le vide",
+    "Par tradition"
+   ],
+   "r": 0
+  }
+ ]
+}

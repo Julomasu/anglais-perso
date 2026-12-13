@@ -1,0 +1,119 @@
+{
+ "nom": "Propulsion : moteurs-fusées et électrique",
+ "niveau": "Ingénieur",
+ "cours": "## La poussée\nUn moteur-fusée produit une poussée\n$$F = ṁ v_e + (p_e - p_a) A_e$$\n- $ṁ$ est le débit massique, $v_e$ la vitesse des gaz en sortie ;\n- le second terme vient de la différence entre la pression de sortie $p_e$ et la pression ambiante $p_a$, sur la section de sortie $A_e$.\nL'impulsion spécifique vaut $I_{sp} = F/(ṁ g_0)$ : c'est la poussée obtenue par unité de poids d'ergols consommé par seconde.\n\n## La tuyère de Laval\nLa chambre de combustion produit des gaz très chauds (3 000 à 3 600 K) sous forte pression. La tuyère transforme cette énergie thermique en vitesse dirigée. Elle est **convergente-divergente** : l'écoulement accélère dans le convergent, atteint la vitesse du son exactement au **col**, puis devient supersonique dans le divergent, où il continue d'accélérer en se détendant.\n\nLa vitesse d'éjection idéale croît avec la température de chambre $T_c$ et décroît avec la masse molaire $ℳ$ des gaz :\n$$v_e = sqrt((2γ/(γ-1)) (R T_c/ℳ) (1 - (p_e/p_c)^{(γ-1)/γ}))$$\nC'est pourquoi l'hydrogène gagne : ses gaz d'échappement (surtout de la vapeur d'eau et de l'hydrogène en excès) sont très légers.\n\n## Adaptation et altitude\nUne tuyère est « adaptée » quand $p_e = p_a$. Au niveau de la mer, une grande tuyère est **sur-détendue** ($p_e < p_a$) : le terme de pression devient négatif et le jet peut décoller des parois. Dans le vide, au contraire, plus la tuyère est grande, plus elle extrait d'énergie. D'où les tuyères géantes des étages supérieurs (Vinci, RL10) et les compromis des moteurs de premier étage. Le rapport $A_e/A_t$ (section de sortie sur section au col) va d'environ 15 pour un moteur de décollage à plus de 200 pour un étage supérieur.\n\n## Les cycles\nPour injecter des centaines de kilos d'ergols par seconde dans une chambre à 100 bars ou plus, il faut des turbopompes, entraînées par une turbine. Le cycle décrit d'où vient le gaz de cette turbine.\n- **Générateur de gaz** : une petite partie des ergols brûle à part pour la turbine, puis est rejetée. Simple, un peu de perte (Merlin, Vulcain 2).\n- **Combustion étagée** : les gaz de la turbine sont réinjectés dans la chambre principale. Rien n'est perdu, pressions très élevées (RD-180, RS-25). En version **à flux complet**, les deux ergols passent chacun par leur préchambre (Raptor).\n- **Expander** : l'ergol cryogénique, réchauffé dans les parois de la tuyère, entraîne la turbine. Très fiable, limité en poussée (Vinci, RL10).\n- **Pompes électriques** sur batteries (Rutherford, de Rocket Lab).\n\nLes moteurs à **propergol solide** sont simples, puissants et stockables, mais ne s'éteignent pas à volonté et ont une Isp plus faible.\n\n## La propulsion électrique\nAu lieu de chauffer un gaz par combustion, on accélère des ions avec un champ électrique. L'Isp monte à 1 500-4 000 s, mais la poussée est limitée par la puissance électrique disponible :\n$$F = 2 η P/v_e$$\nQuelques kilowatts donnent quelques centaines de millinewtons au mieux : à peine le poids de quelques pièces de monnaie, mais pendant des mois. Deux grandes familles :\n- **moteurs ioniques à grilles** (xénon, Isp ~3 000 s), utilisés par Dawn, BepiColombo ;\n- **moteurs à effet Hall** (Isp 1 500-2 000 s), devenus la norme pour mettre à poste et maintenir les satellites ; les constellations récentes utilisent du krypton ou de l'argon, moins chers que le xénon.\n\nUn satellite géostationnaire « tout électrique » met plusieurs mois à monter depuis la GTO, mais peut économiser des tonnes d'ergols.\n\n## Et après ?\n- **Nucléaire thermique** : un réacteur chauffe de l'hydrogène, Isp ~900 s. Testé au sol dans les années 1960 (NERVA), en cours de réétude.\n- **Voiles solaires** : la pression de la lumière, infime mais gratuite (IKAROS, 2010).\n\n> À retenir : $F = ṁ v_e + (p_e - p_a) A_e$ ; col sonique ; grande tuyère dans le vide ; électrique = très bonne Isp, poussée minuscule.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Moteur : débit 250 kg/s, vitesse d'éjection 3 000 m/s, tuyère adaptée. Poussée en kN ?",
+   "r": 750.0,
+   "calc": "250*3000/1000",
+   "u": "kN"
+  },
+  {
+   "t": "num",
+   "q": "Isp d'un moteur dont la vitesse d'éjection vaut 3 000 m/s",
+   "r": 305.9,
+   "calc": "3000/9.80665",
+   "u": "s"
+  },
+  {
+   "t": "qcm",
+   "q": "Dans une tuyère de Laval, l'écoulement atteint la vitesse du son…",
+   "c": [
+    "au col",
+    "à la sortie",
+    "dans la chambre de combustion",
+    "jamais"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi le couple hydrogène-oxygène donne-t-il la meilleure Isp chimique ?",
+   "c": [
+    "Ses gaz d'échappement ont une masse molaire très faible",
+    "Il brûle plus chaud que tout autre couple",
+    "Il est plus dense",
+    "Il n'a pas besoin d'oxydant"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les moteurs d'étage supérieur ont-ils d'immenses tuyères ?",
+   "c": [
+    "Dans le vide, une grande détente convertit plus d'énergie en vitesse, sans risque de décollement du jet",
+    "Pour être plus lourds et plus stables",
+    "Pour réduire la poussée",
+    "Pour être refroidis par l'air"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Propulseur de Hall : 5 kW, rendement 0,55, vitesse d'éjection 18 km/s. Poussée en N ?",
+   "r": 0.3056,
+   "calc": "2*0.55*5000/18000",
+   "u": "N"
+  },
+  {
+   "t": "num",
+   "q": "Propulseur de Hall de 5 kW (rendement 0,55, $v_e$ = 18 km/s) : Δv obtenu en 30 jours par un satellite de 2 000 kg (masse supposée constante), en km/s",
+   "r": 0.396,
+   "calc": "2*0.55*5000/18000*30*86400/2000/1000",
+   "u": "km/s"
+  },
+  {
+   "t": "qcm",
+   "q": "La combustion étagée à flux complet (Raptor)…",
+   "c": [
+    "fait passer tous les ergols par des préchambres qui entraînent les turbines, puis dans la chambre : rien n'est rejeté",
+    "rejette les gaz des turbines à part",
+    "n'utilise pas de turbopompe",
+    "ne fonctionne qu'à l'hydrogène"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Moteur de poussée 2 300 kN dans le vide et d'Isp 366 s. Débit massique ?",
+   "r": 640.8,
+   "calc": "2300e3/(366*9.80665)",
+   "u": "kg/s"
+  },
+  {
+   "t": "qcm",
+   "q": "Au décollage, pour un moteur optimisé pour le vide, le terme $(p_e - p_a) A_e$…",
+   "c": [
+    "est négatif (sur-détente) et réduit la poussée",
+    "est positif et augmente la poussée",
+    "est nul",
+    "ne dépend pas de l'altitude"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Ordre de grandeur de l'Isp d'un moteur ionique à grilles",
+   "c": [
+    "2 000 à 4 000 s",
+    "environ 300 s",
+    "environ 450 s",
+    "environ 100 000 s"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le cycle expander (Vinci, RL10) entraîne ses turbines avec…",
+   "c": [
+    "l'ergol cryogénique réchauffé dans les parois de la tuyère",
+    "un petit générateur de gaz",
+    "des batteries",
+    "l'air extérieur"
+   ],
+   "r": 0
+  }
+ ]
+}

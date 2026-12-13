@@ -1,0 +1,215 @@
+{
+ "nom": "Mails et messages",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Je vous remercie pour votre réponse rapide.",
+   "r": "Thank you for your quick reply.",
+   "ok": [
+    "(thank you|thanks|many thanks) for your (quick|prompt|fast|swift) (reply|response|answer)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Vous trouverez ci-joint mon CV.",
+   "r": "Please find my CV attached.",
+   "ok": [
+    "please find (attached my (cv|resume)|my (cv|resume) attached)",
+    "(i have attached|i am attaching|attached is) my (cv|resume)",
+    "my (cv|resume) is attached"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je reviens vers vous dès que possible.",
+   "r": "I'll get back to you as soon as possible.",
+   "ok": [
+    "i will get back to you (as soon as possible|asap|as soon as i can)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "N'hésitez pas à me contacter.",
+   "r": "Don't hesitate to contact me.",
+   "ok": [
+    "(do not hesitate|feel free) to (contact me|get in touch|get in touch with me|reach out|reach out to me)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je me permets de vous relancer.",
+   "r": "I'm following up on my previous email.",
+   "ok": [
+    "i am [just] following up [on my (previous|last) (email|message)]",
+    "i am writing to follow up [on my (previous|last) (email|message)]",
+    "i (would like|wanted) to follow up [on my (previous|last) (email|message)]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Désolé pour ma réponse tardive.",
+   "r": "Sorry for my late reply.",
+   "ok": [
+    "(sorry|apologies|i apologise) for (my|the) (late|delayed|slow) (reply|response)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pourriez-vous confirmer la date ?",
+   "r": "Could you confirm the date?",
+   "ok": [
+    "(could|can|would) you [please] confirm the date [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vous mets en copie.",
+   "r": "I'm copying you in.",
+   "ok": [
+    "i am (copying you in|copying you|cc'ing you|cc'ing you in|ccing you)",
+    "i have (copied you in|copied you|cc'd you|ccd you)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Bien cordialement,",
+   "r": "Kind regards,",
+   "ok": [
+    "(kind regards|best regards|regards|best wishes|best)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis absent du bureau jusqu'à lundi.",
+   "r": "I'm out of the office until Monday.",
+   "ok": [
+    "i am (out of the office|out of office|away from the office|away) until monday"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Merci de me tenir au courant.",
+   "r": "Please keep me posted.",
+   "ok": [
+    "[please] keep me (posted|updated|informed|in the loop) [please]",
+    "let me know how it goes"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vous écris au sujet de l'offre de stage.",
+   "r": "I'm writing about the internship offer.",
+   "ok": [
+    "i am writing (about|regarding|concerning|in regard to|with regard to|in relation to|with reference to) the internship (offer|position|opening|vacancy|advert|ad)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pouvons-nous fixer un appel la semaine prochaine ?",
+   "r": "Can we schedule a call next week?",
+   "ok": [
+    "(can|could|shall) we (schedule|set up|arrange|book|organise|have) a call [for] next week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ce message ne m'était pas destiné.",
+   "r": "This message wasn't meant for me.",
+   "ok": [
+    "this (message|email) (was not meant for me|was not intended for me|was not for me)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vous transfère le mail de Paul.",
+   "r": "I'm forwarding you Paul's email.",
+   "ok": [
+    "i am forwarding (you paul's (email|message)|paul's (email|message) to you)",
+    "i will forward (you paul's (email|message)|paul's (email|message) to you)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Dans l'attente de votre retour.",
+   "r": "I look forward to hearing from you.",
+   "ok": [
+    "i (look|am looking) forward to (hearing from you|your reply|your response)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Excusez-moi de vous déranger.",
+   "r": "Sorry to bother you.",
+   "ok": [
+    "[i am] sorry to (bother|disturb|trouble) you"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai bien reçu votre message.",
+   "r": "I've received your message.",
+   "ok": [
+    "i (have received|received|got) your (message|email)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le lien ne fonctionne pas.",
+   "r": "The link doesn't work.",
+   "ok": [
+    "the link (does not work|is not working|is broken)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je reste à votre disposition pour toute question.",
+   "r": "I'm happy to answer any questions.",
+   "ok": [
+    "i (am|would be) (happy|glad) to answer any (questions|question) [you may have|you might have]",
+    "please let me know if you have any (questions|question)",
+    "feel free to (ask|contact me) if you have any (questions|question)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pouvez-vous me rappeler votre numéro ?",
+   "r": "Could you remind me of your number?",
+   "ok": [
+    "(could|can) you (remind me of|give me|tell me) your [phone] number [again]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vous envoie le document d'ici ce soir.",
+   "r": "I'll send you the document by tonight.",
+   "ok": [
+    "i will send (you the (document|file)|the (document|file) to you) (by|before) (tonight|this evening|the end of the day)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Bonne journée !",
+   "r": "Have a nice day!",
+   "ok": [
+    "have a (nice|good|great|lovely) day"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je voulais juste vérifier que tout allait bien.",
+   "r": "I just wanted to check that everything was okay.",
+   "ok": [
+    "i just wanted to (check|make sure|see) [that|if] (everything|all) (was|is) (ok|okay|fine|alright|all right|good|going well)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Merci d'avance pour votre aide.",
+   "r": "Thanks in advance for your help.",
+   "ok": [
+    "(thanks|thank you|many thanks) in advance for your help"
+   ]
+  }
+ ]
+}

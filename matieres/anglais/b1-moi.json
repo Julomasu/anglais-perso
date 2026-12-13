@@ -1,0 +1,200 @@
+{
+ "nom": "Se présenter",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Je m'appelle Tom et j'ai vingt-deux ans.",
+   "r": "My name is Tom and I'm twenty-two.",
+   "ok": [
+    "(my name is|i am) tom and i am (twenty two|22) [years old]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je viens de Lyon, mais j'habite à Paris.",
+   "r": "I'm from Lyon, but I live in Paris.",
+   "ok": [
+    "(i am from|i come from) lyon but i live in paris"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis étudiant en école de commerce.",
+   "r": "I'm a business school student.",
+   "ok": [
+    "i am (a business school student|a student at a business school|studying at a business school)",
+    "i study at a business school"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai un frère et deux sœurs.",
+   "r": "I have a brother and two sisters.",
+   "ok": [
+    "i (have|have got) (a|one) brother and (two|2) sisters"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je parle français, anglais et un peu d'espagnol.",
+   "r": "I speak French, English and a little Spanish.",
+   "ok": [
+    "i speak french english [and] (a little|a bit of|some) spanish"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Enchanté de faire votre connaissance.",
+   "r": "Nice to meet you.",
+   "ok": [
+    "(nice|pleased|glad|good) to meet you",
+    "it is (nice|a pleasure|good) to meet you"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Qu'est-ce que tu fais dans la vie ?",
+   "r": "What do you do for a living?",
+   "ok": [
+    "what do you do",
+    "what is your job",
+    "what do you do for work"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je travaille dans la finance depuis six mois.",
+   "r": "I've been working in finance for six months.",
+   "ok": [
+    "i (have been working|have worked) in finance for (six|6) months"
+   ],
+   "n": "Depuis + durée, pour une action qui continue : present perfect + for."
+  },
+  {
+   "t": "trad",
+   "fr": "Mon passe-temps préféré, c'est la course à pied.",
+   "r": "My favourite hobby is running.",
+   "ok": [
+    "my favourite (hobby|pastime) is running"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vis seul dans un petit appartement.",
+   "r": "I live alone in a small flat.",
+   "ok": [
+    "i live (alone|on my own|by myself) in a (small|little) (flat|apartment)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai grandi à la campagne.",
+   "r": "I grew up in the countryside.",
+   "ok": [
+    "i grew up in the (countryside|country)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis né en 2004.",
+   "r": "I was born in 2004."
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis plutôt timide au début.",
+   "r": "I'm rather shy at first.",
+   "ok": [
+    "i am (rather|quite|a bit|pretty|fairly|a little) shy at first"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mes parents sont tous les deux professeurs.",
+   "r": "My parents are both teachers.",
+   "ok": [
+    "(both my parents|both of my parents) are teachers"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je fais du sport trois fois par semaine.",
+   "r": "I do sport three times a week.",
+   "ok": [
+    "i (do sport|do sports|play sport|play sports|exercise|work out) (three|3) times (a|per) week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai pas d'animal de compagnie.",
+   "r": "I don't have a pet.",
+   "ok": [
+    "i (do not have|have not got) (a pet|any pets)",
+    "i have no (pet|pets)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon anglais n'est pas encore parfait.",
+   "r": "My English isn't perfect yet.",
+   "ok": [
+    "my english is not yet perfect"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je voudrais améliorer mon anglais pour le travail.",
+   "r": "I'd like to improve my English for work.",
+   "ok": [
+    "i (would like|want) to improve my english for (work|my job)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Où est-ce que tu as grandi ?",
+   "r": "Where did you grow up?"
+  },
+  {
+   "t": "trad",
+   "fr": "Tu as des frères et sœurs ?",
+   "r": "Do you have any brothers or sisters?",
+   "ok": [
+    "(do you have|have you got) [any] (brothers (or|and) sisters|siblings)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'adore lire, surtout des romans policiers.",
+   "r": "I love reading, especially crime novels.",
+   "ok": [
+    "i (love|adore) (reading|to read) (especially|particularly|mostly) (crime novels|detective novels|detective stories|crime fiction|thrillers)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne suis pas du matin.",
+   "r": "I'm not a morning person."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai déménagé ici l'année dernière.",
+   "r": "I moved here last year."
+  },
+  {
+   "t": "trad",
+   "fr": "Je cherche un stage pour l'été prochain.",
+   "r": "I'm looking for an internship for next summer.",
+   "ok": [
+    "i am (looking for|searching for|seeking) an internship (for next summer|next summer)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis quelqu'un d'assez organisé.",
+   "r": "I'm quite an organised person.",
+   "ok": [
+    "i am (a (fairly|rather|pretty) organised person|(fairly|rather|pretty|quite) organised)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "nom": "Phrasal verbs avancés",
+ "niveau": "C1",
+ "cours": "## Les phrasal verbs du registre professionnel\nAu niveau C1, les phrasal verbs ne sont plus seulement familiers : beaucoup sont la façon **normale** de dire les choses dans une réunion ou un rapport.\n\n| Phrasal verb | Sens |\n|---|---|\n| bring about | provoquer, entraîner |\n| bring forward | avancer (une date) |\n| carry out | mener, réaliser (une étude, un audit) |\n| come up with | trouver, proposer (une idée) |\n| fall through | échouer, capoter |\n| iron out | régler, aplanir (des problèmes) |\n| play down | minimiser |\n| put forward | proposer, avancer (une proposition) |\n| rule out | exclure, écarter |\n| step down | démissionner, quitter ses fonctions |\n| take on | embaucher ; accepter (un travail) |\n| turn down | refuser |\n| weigh up | peser (le pour et le contre) |\n| phase out | supprimer progressivement |\n| live up to | être à la hauteur de |\n| get round to | trouver le temps de |\n| brush up on | se remettre à niveau en |\n| follow up (on) | assurer le suivi de |\n\n## Séparables ou non ?\nAvec un nom, la particule peut se placer avant ou après : *turn down the offer* / *turn the offer down*. Avec un **pronom**, elle se place **après** : *turn it down*, jamais *turn down it*. Les verbes à deux particules (*live up to, get round to, come up with*) ne se séparent pas.\n\n> À retenir : *fall through, iron out, rule out, step down, turn down, weigh up* ; pronom = particule après (*turn it down*).",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Complète : « The deal fell ___ at the last minute. » (a capoté)",
+   "r": "through"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « We still need to iron ___ a few issues. »",
+   "r": "out"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « She stepped ___ as CEO last year. »",
+   "r": "down"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « He played ___ the risks in the meeting. » (minimiser)",
+   "r": "down"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « The police have ruled ___ foul play. »",
+   "r": "out"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « I never got round ___ calling her back. »",
+   "r": "to"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « The film didn't live up ___ the hype. »",
+   "r": "to"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « They plan to phase ___ diesel cars by 2035. »",
+   "r": "out"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Who came up ___ this idea? »",
+   "r": "with"
+  },
+  {
+   "t": "trad",
+   "fr": "Il a refusé l'offre.",
+   "r": "He turned down the offer.",
+   "ok": [
+    "He turned (down the offer|the offer down)",
+    "He (refused|declined|rejected) the offer"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je dois me remettre à niveau en allemand.",
+   "r": "I need to brush up on my German.",
+   "ok": [
+    "I (need|have) to brush up [on ]my German",
+    "I (need|have) to brush my German up"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Nous avons mené une enquête.",
+   "r": "We carried out a survey.",
+   "ok": [
+    "We (carried out|conducted|did|ran) a survey",
+    "We carried a survey out"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Prends le temps de peser le pour et le contre.",
+   "r": "Take the time to weigh up the pros and cons.",
+   "ok": [
+    "Take [the |some ]time to weigh [up ]the pros and cons"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "« to take on staff » signifie…",
+   "c": [
+    "embaucher du personnel",
+    "licencier du personnel",
+    "former du personnel",
+    "affronter le personnel"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« The meeting was brought forward. »",
+   "c": [
+    "La réunion a été avancée.",
+    "La réunion a été reportée.",
+    "La réunion a été annulée.",
+    "La réunion a été prolongée."
+   ],
+   "r": 0
+  }
+ ]
+}

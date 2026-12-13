@@ -1,0 +1,111 @@
+{
+ "nom": "Les exoplanètes",
+ "niveau": "Licence",
+ "cours": "## Une révolution récente\nLa première exoplanète autour d'une étoile semblable au Soleil, 51 Pegasi b, a été découverte en 1995 par Michel Mayor et Didier Queloz (prix Nobel 2019). Trois ans plus tôt, des planètes avaient été trouvées autour d'un pulsar. On en compte aujourd'hui environ 6 000 confirmées, et les statistiques suggèrent que la plupart des étoiles ont des planètes.\n\n## Les vitesses radiales\nUne planète et son étoile tournent autour de leur centre de masse commun : l'étoile décrit un petit cercle, et son spectre oscille par effet Doppler. Pour une orbite circulaire, l'amplitude vaut\n$$K = (2π G/P)^{1/3} m_p sin i/M_*^{2/3}$$\n- Jupiter fait bouger le Soleil à 12,5 m/s ;\n- la Terre, à 9 cm/s seulement : à la limite des meilleurs spectrographes actuels (ESPRESSO, conçu pour approcher 10 cm/s).\nOn n'obtient que $m_p sin i$, la **masse minimale**, car on ignore l'inclinaison $i$ de l'orbite.\n\n## Les transits\nSi l'orbite est vue par la tranche, la planète passe devant son étoile et en masque une fraction\n$$δ = (R_p/R_*)^2$$\n1 % pour Jupiter devant le Soleil, 84 parties par million pour la Terre. La période donne la distance (Kepler), la profondeur donne le **rayon**. La probabilité géométrique qu'une orbite soit bien alignée vaut environ $R_*/a$ : 0,5 % pour une Terre autour d'un Soleil. Il faut donc surveiller des centaines de milliers d'étoiles : CoRoT, Kepler (des milliers de planètes), TESS, et bientôt PLATO.\n\nEn combinant rayon (transit) et masse (vitesses radiales), on obtient la **densité** : roche, eau ou gaz.\n\n## Les autres méthodes\n- **Imagerie directe** : bloquer la lumière de l'étoile (coronographe) pour voir la planète, possible pour des planètes jeunes, chaudes et éloignées de leur étoile.\n- **Microlentilles gravitationnelles** : une étoile et sa planète, passant devant une étoile lointaine, amplifient brièvement sa lumière.\n- **Astrométrie** : mesurer le mouvement de l'étoile dans le plan du ciel (Gaia).\n- **Chronométrie** des pulsars, dont les impulsions arrivent en avance ou en retard.\n\n## Ce qu'on a trouvé\nLa nature est plus inventive que notre système solaire :\n- des **Jupiters chauds**, géantes gazeuses en orbite de quelques jours, découvertes en premier car elles donnent les plus grands signaux ;\n- des **super-Terres** et **mini-Neptunes**, entre 1 et 4 rayons terrestres, le type le plus courant… et absent chez nous ;\n- des systèmes compacts comme TRAPPIST-1 : sept planètes de taille terrestre autour d'une naine rouge, dont plusieurs en zone tempérée.\n\n## Zone habitable et température\nLa **zone habitable** est la région où une planète pourrait garder de l'eau liquide en surface. Comme le flux reçu décroît en $1/d^2$, sa distance évolue comme $sqrt(L)$ : environ $sqrt(L/L_⊙)$ UA. Autour d'une naine rouge très peu lumineuse, elle est à quelques centièmes d'UA, et les planètes y sont souvent en rotation synchrone. La température d'équilibre d'une planète d'albédo $A$ vaut\n$$T_{eq} = T_* sqrt(R_*/(2a)) (1 - A)^{1/4}$$\nPour la Terre, 255 K : c'est l'effet de serre qui porte la moyenne réelle à environ 288 K.\n\n## Lire les atmosphères\nPendant un transit, une petite partie de la lumière de l'étoile traverse l'atmosphère de la planète. Selon la longueur d'onde, l'atmosphère absorbe plus ou moins : la planète paraît un peu plus grosse dans les bandes de ses molécules. Cette **spectroscopie de transmission** a permis à JWST de détecter le CO₂ dans l'atmosphère de WASP-39b (2022). Chercher des biosignatures sur une planète rocheuse tempérée reste un objectif de long terme.\n\n> À retenir : vitesses radiales → $m sin i$ ; transit → rayon ($δ = (R_p/R_*)^2$) ; les deux → densité ; zone habitable ∝ $sqrt(L)$.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Profondeur du transit de la Terre devant le Soleil (R⊕ = 6 371 km, R⊙ = 695 700 km), en ppm",
+   "r": 83.86,
+   "calc": "(6371/695700)**2*1e6",
+   "u": "ppm"
+  },
+  {
+   "t": "num",
+   "q": "Profondeur du transit de Jupiter (R = 69 911 km) devant le Soleil, en %",
+   "r": 1.01,
+   "calc": "(69911/695700)**2*100",
+   "u": "%"
+  },
+  {
+   "t": "num",
+   "q": "Probabilité géométrique de transit pour la Terre ($R_⊙/a$, a = $1,496 × 10^{8}$ km), en %",
+   "r": 0.465,
+   "calc": "695700/1.496e8*100",
+   "u": "%"
+  },
+  {
+   "t": "num",
+   "q": "Amplitude K des vitesses radiales du Soleil due à Jupiter (P = 11,86 ans, m = $1,898 × 10^{27}$ kg, M⊙ = $1,989 × 10^{30}$ kg, G = $6,674 × 10^{-11}$), en m/s",
+   "r": 12.46,
+   "calc": "(2*pi*6.674e-11/(11.86*3.156e7))**(1/3)*1.898e27/1.989e30**(2/3)",
+   "u": "m/s"
+  },
+  {
+   "t": "num",
+   "q": "Amplitude K des vitesses radiales du Soleil due à la Terre (M⊙ = $1,989 × 10^{30}$ kg, P = 1 an = $3,156 × 10^{7}$ s, m = $5,972 × 10^{24}$ kg), en cm/s",
+   "r": 8.943,
+   "calc": "(2*pi*6.674e-11/3.156e7)**(1/3)*5.972e24/1.989e30**(2/3)*100",
+   "u": "cm/s"
+  },
+  {
+   "t": "num",
+   "q": "Distance de la zone habitable autour de TRAPPIST-1 (L = 0,000553 L⊙), en UA",
+   "r": 0.02352,
+   "calc": "sqrt(0.000553)",
+   "u": "UA"
+  },
+  {
+   "t": "num",
+   "q": "Température d'équilibre de la Terre : T⊙ = 5 772 K, R⊙ = 695 700 km, a = $1,496 × 10^{8}$ km, albédo 0,3 (K)",
+   "r": 254.6,
+   "calc": "5772*sqrt(695700/(2*1.496e8))*0.7**0.25",
+   "u": "K"
+  },
+  {
+   "t": "qcm",
+   "q": "La méthode des vitesses radiales donne…",
+   "c": [
+    "la masse minimale $m sin i$ de la planète",
+    "le rayon de la planète",
+    "sa masse exacte",
+    "sa température"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "La méthode des transits donne…",
+   "c": [
+    "le rayon de la planète (relatif à l'étoile) et sa période",
+    "sa masse",
+    "sa composition sans autre mesure",
+    "sa distance à la Terre"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Première exoplanète découverte autour d'une étoile de type solaire",
+   "c": [
+    "51 Pegasi b, en 1995 (Mayor et Queloz)",
+    "Kepler-22b, en 2011",
+    "Proxima b, en 2016",
+    "TRAPPIST-1e, en 2017"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "La spectroscopie de transmission consiste à…",
+   "c": [
+    "analyser la lumière de l'étoile filtrée par l'atmosphère de la planète pendant le transit",
+    "photographier directement la surface",
+    "mesurer la masse de la planète",
+    "capter les émissions radio de la planète"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les Jupiters chauds ont-ils été découverts en premier ?",
+   "c": [
+    "Massifs et proches de leur étoile, ils donnent les signaux les plus grands et les plus fréquents",
+    "Ce sont les planètes les plus nombreuses",
+    "Ils sont visibles à l'œil nu",
+    "Ils émettent beaucoup en radio"
+   ],
+   "r": 0
+  }
+ ]
+}

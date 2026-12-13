@@ -1,0 +1,136 @@
+{
+ "nom": "Le travail",
+ "niveau": "A2",
+ "cours": "## Le vocabulaire du bureau\n| Néerlandais | Français |\n|---|---|\n| het werk / de baan (Belgique : de job) | le travail / l'emploi |\n| het kantoor | le bureau (le lieu) |\n| de collega | le, la collègue |\n| de baas | le patron |\n| de vergadering | la réunion |\n| de klant | le client |\n| het salaris | le salaire |\n| thuiswerken | travailler à domicile |\n| parttime / fulltime (Belgique : deeltijds / voltijds) | temps partiel / plein |\n| solliciteren | postuler |\n| het sollicitatiegesprek | l'entretien d'embauche |\n\n## Au téléphone\nOn décroche en donnant son nom : *Met Jules.* (« Jules à l'appareil »). Pour demander quelqu'un : *Mag ik Anna even spreken?*\n\n## Le mail\n- Début : *Beste Anna,* (neutre, le plus courant) ; *Geachte heer / mevrouw Peeters,* (très formel).\n- Demande polie : *Kunt u mij het document sturen?*\n- Fin : *Met vriendelijke groet,* (cordialement).\n\n## Parler de son emploi du temps\n*Ik begin om negen uur. Ik heb om tien uur een vergadering. Op vrijdag werk ik thuis.* Rappel : un complément de temps en tête de phrase entraîne l'inversion (*Op vrijdag werk ik…*).\n\n> À retenir : *het kantoor, de vergadering, de collega* ; *Met Jules* au téléphone ; *Beste… / Met vriendelijke groet.*",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Je travaille dans un bureau.",
+   "r": "Ik werk op een kantoor.",
+   "ok": [
+    "Ik werk (op|in) een kantoor"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai une réunion à dix heures.",
+   "r": "Ik heb om tien uur een vergadering.",
+   "ok": [
+    "Ik heb om tien uur een vergadering",
+    "Ik heb een vergadering om tien uur",
+    "Om tien uur heb ik een vergadering"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon collègue est malade.",
+   "r": "Mijn collega is ziek."
+  },
+  {
+   "t": "trad",
+   "fr": "Le vendredi, je travaille à domicile.",
+   "r": "Op vrijdag werk ik thuis.",
+   "ok": [
+    "(Op vrijdag|Vrijdag|'s Vrijdags) werk ik thuis",
+    "Ik werk (op vrijdag|vrijdag|'s vrijdags) thuis"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je cherche un emploi.",
+   "r": "Ik zoek een baan.",
+   "ok": [
+    "Ik zoek (een baan|werk|een job)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai un entretien d'embauche demain.",
+   "r": "Ik heb morgen een sollicitatiegesprek.",
+   "ok": [
+    "Ik heb morgen een sollicitatiegesprek",
+    "Morgen heb ik een sollicitatiegesprek"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Cordialement, (fin de mail)",
+   "r": "Met vriendelijke groet,",
+   "ok": [
+    "Met vriendelijke (groet|groeten)",
+    "Vriendelijke groet[en]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Chère Anna, (début de mail professionnel)",
+   "r": "Beste Anna,"
+  },
+  {
+   "t": "trad",
+   "fr": "Je travaille à temps partiel.",
+   "r": "Ik werk parttime.",
+   "ok": [
+    "Ik werk (parttime|deeltijds|halftijds)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pouvez-vous m'envoyer le document ?",
+   "r": "Kunt u mij het document sturen?",
+   "ok": [
+    "(Kunt u|Kun je|Kan je|Kan u) (mij|me) het document (sturen|toesturen|opsturen|mailen)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le client est content.",
+   "r": "De klant is tevreden.",
+   "ok": [
+    "De klant is (tevreden|blij)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je commence à neuf heures.",
+   "r": "Ik begin om negen uur.",
+   "ok": [
+    "Ik begin om negen uur",
+    "Om negen uur begin ik"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Au téléphone, « Met Jules. » signifie…",
+   "c": [
+    "Jules à l'appareil.",
+    "Avec Jules.",
+    "Je cherche Jules.",
+    "Jules est absent."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« solliciteren » signifie…",
+   "c": [
+    "postuler à un emploi",
+    "solliciter un service",
+    "démissionner",
+    "recruter"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« de baas » est…",
+   "c": [
+    "le patron",
+    "le bas",
+    "la base",
+    "le bus"
+   ],
+   "r": 0
+  }
+ ]
+}

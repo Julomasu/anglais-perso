@@ -1,0 +1,219 @@
+{
+ "nom": "Verbes à particule",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Je laisse tomber, c'est trop dur.",
+   "r": "I give up, it's too hard.",
+   "ok": [
+    "i (give up|am giving up|quit) (it is|this is|that is) too (hard|difficult)"
+   ],
+   "n": "Give up = abandonner, renoncer."
+  },
+  {
+   "t": "trad",
+   "fr": "Peux-tu t'occuper du chat ce week-end ?",
+   "r": "Can you look after the cat this weekend?",
+   "ok": [
+    "(can|could|would) you (look after|take care of|mind|feed) the cat this weekend"
+   ],
+   "n": "Look after = s'occuper de, garder."
+  },
+  {
+   "t": "trad",
+   "fr": "Je cherche mes clés.",
+   "r": "I'm looking for my keys.",
+   "ok": [
+    "i am (looking|searching) for my keys"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On a annulé la fête.",
+   "r": "We called off the party.",
+   "ok": [
+    "we (called off the party|called the party off|cancelled the party|have cancelled the party|have called off the party)"
+   ],
+   "n": "Call off = annuler."
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut que je remplisse ce formulaire.",
+   "r": "I need to fill in this form.",
+   "ok": [
+    "i (need to|have to|must) (fill (in|out) (this|the) form|fill (this|the) form (in|out))"
+   ],
+   "n": "Fill in (UK) ou fill out (US) = remplir."
+  },
+  {
+   "t": "trad",
+   "fr": "Il a arrêté de fumer l'an dernier.",
+   "r": "He gave up smoking last year.",
+   "ok": [
+    "he (gave up|quit|stopped) smoking last year"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je m'entends bien avec mes collègues.",
+   "r": "I get on well with my colleagues.",
+   "ok": [
+    "i get (on|along) [well] with my (colleagues|coworkers|co workers)"
+   ],
+   "n": "Get on (UK) ou get along (US) with someone = bien s'entendre."
+  },
+  {
+   "t": "trad",
+   "fr": "Tu peux baisser le chauffage ?",
+   "r": "Can you turn down the heating?",
+   "ok": [
+    "(can|could) you turn (down the (heating|heat)|the (heating|heat) down)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On doit trouver une solution.",
+   "r": "We need to come up with a solution.",
+   "ok": [
+    "we (need to|have to|must) (come up with|find|think of|figure out) a solution"
+   ],
+   "n": "Come up with = trouver (une idée, une solution)."
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis tombé sur un vieil ami.",
+   "r": "I ran into an old friend.",
+   "ok": [
+    "i (ran into|bumped into|met) an old friend"
+   ],
+   "n": "Run into / bump into = croiser par hasard."
+  },
+  {
+   "t": "trad",
+   "fr": "Le prix a augmenté.",
+   "r": "The price has gone up.",
+   "ok": [
+    "the price (has gone up|went up|has increased|increased|has risen|rose)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Continue, tu y es presque !",
+   "r": "Keep going, you're almost there!",
+   "ok": [
+    "(keep going|keep it up|carry on|go on) you are (almost|nearly) there"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je dois rattraper mon retard.",
+   "r": "I need to catch up.",
+   "ok": [
+    "i (need to|have to|must) catch up [on my work]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Elle s'est occupée de tout.",
+   "r": "She took care of everything.",
+   "ok": [
+    "she (took care of|handled|dealt with|sorted out|looked after) everything"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On a dû reporter le voyage.",
+   "r": "We had to put off the trip.",
+   "ok": [
+    "we had to (put off the trip|put the trip off|postpone the trip|delay the trip)"
+   ],
+   "n": "Put off = repousser, remettre à plus tard."
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'arrive pas à comprendre ce problème.",
+   "r": "I can't figure out this problem.",
+   "ok": [
+    "i can not (figure out|work out|understand|solve) (this|the) problem",
+    "i can not (figure|work) (this|the) problem out"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il m'a raccroché au nez.",
+   "r": "He hung up on me."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai hâte de te voir.",
+   "r": "I'm looking forward to seeing you.",
+   "ok": [
+    "i am [really] looking forward to seeing you",
+    "i [really] look forward to seeing you",
+    "i can not wait to see you"
+   ],
+   "n": "Look forward to + verbe en -ing."
+  },
+  {
+   "t": "trad",
+   "fr": "Mets ton manteau, il fait froid.",
+   "r": "Put on your coat, it's cold.",
+   "ok": [
+    "put (on your coat|your coat on) it is (cold|freezing)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je me suis réveillé à six heures.",
+   "r": "I woke up at six.",
+   "ok": [
+    "i woke up at (six|6) [o'clock|am]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut que je dépose le colis à la poste.",
+   "r": "I need to drop off the parcel at the post office.",
+   "ok": [
+    "i (need to|have to|must) (drop off the (parcel|package)|drop the (parcel|package) off) (at|to) the post office",
+    "i (need to|have to|must) take the (parcel|package) to the post office"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Elle tient de sa mère.",
+   "r": "She takes after her mother.",
+   "ok": [
+    "she takes after her (mother|mum|mom)"
+   ],
+   "n": "Take after = tenir de (caractère ou physique). Look like = ressembler physiquement."
+  },
+  {
+   "t": "trad",
+   "fr": "Je vais me renseigner.",
+   "r": "I'll look into it.",
+   "ok": [
+    "i will (look into it|find out|check|look it up|check it out)"
+   ],
+   "n": "Look into = se renseigner sur, examiner."
+  },
+  {
+   "t": "trad",
+   "fr": "Ne laisse pas tomber tes amis.",
+   "r": "Don't let your friends down.",
+   "ok": [
+    "do not (let your friends down|let down your friends)"
+   ],
+   "n": "Let someone down = décevoir, laisser tomber quelqu'un."
+  },
+  {
+   "t": "trad",
+   "fr": "On s'est séparés le mois dernier.",
+   "r": "We broke up last month.",
+   "ok": [
+    "we (broke up|split up|separated) last month"
+   ]
+  }
+ ]
+}

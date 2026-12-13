@@ -1,0 +1,214 @@
+{
+ "nom": "Voyages et transports",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Où est la gare la plus proche ?",
+   "r": "Where's the nearest train station?",
+   "ok": [
+    "where is the (nearest|closest) (train station|station|railway station)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Un aller-retour pour Londres, s'il vous plaît.",
+   "r": "A return ticket to London, please.",
+   "ok": [
+    "(a|one) (return|round trip|return ticket|round trip ticket) (to|for) london [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon vol a été annulé.",
+   "r": "My flight has been cancelled.",
+   "ok": [
+    "my flight (has been|was|got) cancelled"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le train a vingt minutes de retard.",
+   "r": "The train is twenty minutes late.",
+   "ok": [
+    "the train is (twenty|20) minutes (late|behind schedule|delayed)",
+    "the train has been delayed by (twenty|20) minutes"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai raté ma correspondance.",
+   "r": "I missed my connection.",
+   "ok": [
+    "i (missed|have missed) my (connection|connecting flight|connecting train)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Combien de temps dure le trajet ?",
+   "r": "How long does the journey take?",
+   "ok": [
+    "how long (does the (journey|trip|ride|drive) take|is the (journey|trip|ride|drive))"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai réservé une chambre pour deux nuits.",
+   "r": "I've booked a room for two nights.",
+   "ok": [
+    "i (have booked|booked|have reserved|reserved) a room for (two|2) nights"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Est-ce que le petit-déjeuner est compris ?",
+   "r": "Is breakfast included?",
+   "ok": [
+    "is [the] breakfast included"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On s'est perdus en cherchant l'hôtel.",
+   "r": "We got lost looking for the hotel.",
+   "ok": [
+    "we got lost [while] (looking|searching) for the hotel",
+    "we got lost trying to find the hotel"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je voudrais louer une voiture.",
+   "r": "I'd like to rent a car.",
+   "ok": [
+    "i (would like|want) to (rent|hire) a car"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ma valise n'est pas arrivée.",
+   "r": "My suitcase hasn't arrived.",
+   "ok": [
+    "my (suitcase|luggage|bag) (has not arrived|did not arrive|has not come|did not come|has not shown up|did not show up)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Vous pouvez m'appeler un taxi ?",
+   "r": "Can you call me a taxi?",
+   "ok": [
+    "(can|could) you (call|get|order) me a (taxi|cab)",
+    "(can|could) you (call|get|order) a (taxi|cab) for me"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est à combien de minutes à pied ?",
+   "r": "How many minutes' walk is it?",
+   "ok": [
+    "how many minutes (walk is it|is it on foot|is it by foot|does it take on foot|does it take to walk)",
+    "how far is it on foot",
+    "how long does it take to walk [there]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut composter son billet.",
+   "r": "You have to validate your ticket.",
+   "ok": [
+    "you (have to|need to|must) (validate|stamp) your ticket"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai jamais pris l'avion.",
+   "r": "I've never flown.",
+   "ok": [
+    "i have never (flown|been on a plane|taken a plane|travelled by plane)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "L'embarquement commence à quinze heures.",
+   "r": "Boarding starts at 3 pm.",
+   "ok": [
+    "boarding (starts|begins|opens) at (3 pm|three pm|3|three|15 00|3 o'clock|three o'clock)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je voyage léger, juste un sac à dos.",
+   "r": "I travel light, just a backpack.",
+   "ok": [
+    "i (travel|am travelling) light (just|only) (a|one) (backpack|rucksack)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Vous avez quelque chose à déclarer ?",
+   "r": "Do you have anything to declare?",
+   "ok": [
+    "(do you have|have you got) anything to declare"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le musée est fermé le lundi.",
+   "r": "The museum is closed on Mondays.",
+   "ok": [
+    "the museum (is closed|closes) on mondays"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On part en vacances la semaine prochaine.",
+   "r": "We're going on holiday next week.",
+   "ok": [
+    "we are (going on (holiday|vacation)|leaving on (holiday|vacation)|going away) next week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je me suis fait voler mon portefeuille.",
+   "r": "My wallet was stolen.",
+   "ok": [
+    "my wallet (was|got|has been) stolen",
+    "i (had|got) my wallet stolen",
+    "someone stole my wallet"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il y a des bouchons sur l'autoroute.",
+   "r": "There's a traffic jam on the motorway.",
+   "ok": [
+    "there (is a traffic jam|are traffic jams|is heavy traffic|is (a lot of|lots of) traffic) on the (motorway|highway|freeway)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pouvez-vous me montrer sur la carte ?",
+   "r": "Can you show me on the map?",
+   "ok": [
+    "(can|could) you show me on the map"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je préfère la place côté hublot.",
+   "r": "I prefer the window seat.",
+   "ok": [
+    "i (prefer|would prefer|would like) (the|a) window seat"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On s'arrête pour faire le plein.",
+   "r": "We're stopping to fill up.",
+   "ok": [
+    "we are stopping (to fill up|for (fuel|petrol|gas)|to get (fuel|petrol|gas))",
+    "let's stop (to fill up|for (fuel|petrol|gas))"
+   ]
+  }
+ ]
+}

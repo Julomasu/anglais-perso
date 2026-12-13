@@ -1,0 +1,116 @@
+{
+ "nom": "Conditionnels mixtes, subjonctif, wish",
+ "niveau": "C1",
+ "cours": "## Les conditionnels mixtes\nOn mélange les temps quand la condition et le résultat ne sont pas à la même époque.\n- **Condition passée → résultat présent** : *If I had taken that job, I would be in London now.*\n- **Condition présente (trait permanent) → résultat passé** : *If she were more careful, she wouldn't have made that mistake.*\n\n## Wish et if only\n| Regret ou souhait | Forme | Exemple |\n|---|---|---|\n| sur le présent | wish + prétérit | *I wish I knew the answer.* |\n| sur le passé | wish + past perfect | *I wish I had listened to you.* |\n| agacement, envie que l'autre change | wish + would | *I wish he would stop interrupting.* |\n*If only* fonctionne de la même façon, en plus fort : *If only I had known!*\n\nAvec **be**, l'anglais soutenu garde *were* à toutes les personnes : *If I were you… / I wish it were true.*\n\n## Le subjonctif\nAprès les verbes et adjectifs d'exigence ou de recommandation (*insist, suggest, recommend, demand, essential, vital, important that*), on emploie la **base verbale**, sans « s » ni « should » :\n- *It is essential that every member **be** present.*\n- *The board insisted that he **resign**.*\nL'anglais britannique accepte aussi *should resign*.\n\n## Autres tournures irréelles\n- *It's (high) time we **left**.* (il est grand temps)\n- *I'd rather you **didn't tell** anyone.* (je préférerais que)\n- *He talks as if he **were** the boss.*\n- *But for your help, we would never have finished.* (sans ton aide)\n\n## Les conjonctions de condition\n*unless* (sauf si), *provided / providing (that)*, *as long as*, *on condition that* (à condition que), *supposing* (et si), *otherwise* (sinon).\n\n> À retenir : wish + prétérit = regret présent, wish + past perfect = regret passé ; subjonctif = base verbale après *insist / essential that*.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Complète (regret présent) : « I wish I ___ (know) the answer. »",
+   "r": "knew"
+  },
+  {
+   "t": "txt",
+   "q": "Complète (regret passé) : « I wish I ___ (listen) to you. »",
+   "r": "had listened"
+  },
+  {
+   "t": "txt",
+   "q": "Complète (conditionnel mixte) : « If I had taken that job, I ___ (be) in London now. »",
+   "r": "would be"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « If she were more careful, she ___ (not make) that mistake yesterday. »",
+   "r": "would not have made",
+   "n": "Condition présente (un trait de caractère), conséquence passée."
+  },
+  {
+   "t": "txt",
+   "q": "Complète (subjonctif) : « It is essential that every member ___ (be) present. »",
+   "r": "be"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « The board insisted that he ___ (resign) immediately. »",
+   "r": "resign",
+   "ok": [
+    "should resign"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « It's high time we ___ (leave). »",
+   "r": "left"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « I'd rather you ___ (not tell) anyone. »",
+   "r": "did not tell"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « ___ your help, we would never have finished. » (sans ton aide)",
+   "r": "But for",
+   "ok": [
+    "Without"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Si seulement il arrêtait de m'interrompre !",
+   "r": "If only he would stop interrupting me!",
+   "ok": [
+    "(If only|I wish) he would stop interrupting me"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu peux venir à condition que tu sois à l'heure.",
+   "r": "You can come provided you're on time.",
+   "ok": [
+    "You can come (provided|providing|as long as|so long as|on condition that) [that ]you are on time"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il parle comme s'il était le patron.",
+   "r": "He talks as if he were the boss.",
+   "ok": [
+    "He (talks|speaks|acts|behaves) as (if|though) he (were|was) the boss"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase exprime un regret sur le passé ?",
+   "c": [
+    "I wish I had studied harder.",
+    "I wish I studied harder.",
+    "I wish I would study harder.",
+    "I wish I study harder."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Unless you hurry, you'll miss the train. » signifie…",
+   "c": [
+    "Si tu ne te dépêches pas, tu vas rater le train.",
+    "Bien que tu te dépêches, tu vas rater le train.",
+    "Puisque tu te dépêches, tu ne rateras pas le train.",
+    "Même si tu te dépêches, tu vas rater le train."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Should you have any questions, please contact us. » équivaut à…",
+   "c": [
+    "If you have any questions, please contact us.",
+    "You should have questions for us.",
+    "You must ask us questions.",
+    "Have you got any questions?"
+   ],
+   "r": 0
+  }
+ ]
+}

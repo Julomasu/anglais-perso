@@ -1,0 +1,124 @@
+{
+ "nom": "Collocations",
+ "niveau": "C1",
+ "cours": "## Pourquoi les collocations comptent\nÀ partir du C1, ce n'est plus la grammaire qui trahit un francophone, ce sont les **associations de mots**. On dit *heavy rain* et pas *strong rain*, *strong coffee* et pas *heavy coffee*. Rien de logique : il faut les apprendre en bloc.\n\n## Verbe + nom\n| Collocation | Sens |\n|---|---|\n| make / take a decision | prendre une décision (*take* est plutôt britannique) |\n| meet a deadline | respecter une échéance |\n| draw / reach a conclusion | tirer une conclusion |\n| raise a question / an issue | soulever une question |\n| pose a threat / a risk | représenter une menace |\n| run / take a risk | prendre un risque |\n| foot the bill | payer la note (souvent à contrecœur) |\n| bear in mind | garder à l'esprit |\n| catch / draw someone's attention | attirer l'attention |\n| make an effort | faire un effort |\n| do research / do business | faire de la recherche / des affaires |\n\n## Adverbe + adjectif\n*highly unlikely, bitterly disappointed, deeply concerned, fully aware, utterly ridiculous, painfully slow, perfectly reasonable, widely regarded.*\n\n## Adjectif + nom\n*a sharp / steep increase* (forte hausse), *a slight decline*, *a narrow escape* (s'en tirer de justesse), *a heated debate*, *a tough call* (une décision difficile), *a key factor*, *a vested interest*.\n\n## Make ou do ?\n- **make** : produire, créer, provoquer : *make a mistake, make money, make progress, make a difference, make an offer.*\n- **do** : accomplir une tâche, une activité : *do your homework, do the dishes, do a favour, do damage, do business.*\n\n> À retenir : apprendre les mots par deux. *heavy rain, strong coffee, meet a deadline, highly unlikely, bitterly disappointed.*",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Complète : « We need to ___ a decision by Friday. »",
+   "r": "make",
+   "ok": [
+    "take"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « I'm afraid it's highly ___ that he'll agree. »",
+   "r": "unlikely"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « She was bitterly ___ by the result. »",
+   "r": "disappointed"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Can we still ___ the deadline? » (respecter)",
+   "r": "meet"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « It's hard to ___ a conclusion from so little data. »",
+   "r": "draw",
+   "ok": [
+    "reach"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « There was a ___ increase in prices last month. » (forte hausse)",
+   "r": "sharp",
+   "ok": [
+    "steep",
+    "significant",
+    "dramatic"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Please ___ in mind that the office closes at six. »",
+   "r": "bear",
+   "ok": [
+    "keep"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Who's going to ___ the bill? » (payer, à contrecœur)",
+   "r": "foot"
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « He ___ a huge risk by investing everything. » (prétérit)",
+   "r": "ran",
+   "ok": [
+    "took"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « I'm fully ___ of the risks. »",
+   "r": "aware"
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle collocation est naturelle ?",
+   "c": [
+    "heavy rain",
+    "strong rain",
+    "big rain",
+    "fat rain"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle collocation est correcte ?",
+   "c": [
+    "do research",
+    "make research",
+    "take research",
+    "have research"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle collocation est correcte ?",
+   "c": [
+    "pose a threat",
+    "put a threat",
+    "give a threat",
+    "do a threat"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Ça a attiré mon attention.",
+   "r": "It caught my attention.",
+   "ok": [
+    "It (caught|drew|grabbed) my attention",
+    "It (caught|grabbed) my eye"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il a fait un gros effort pour s'améliorer.",
+   "r": "He made a real effort to improve.",
+   "ok": [
+    "He (made|put in) (a real|a huge|a big|a great|a considerable|a serious|a lot of) effort to improve"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "nom": "Télécommunications : le bilan de liaison",
+ "niveau": "Ingénieur",
+ "cours": "## Les bandes de fréquence\n| Bande | Fréquence | Usage typique |\n|---|---|---|\n| S | 2 à 4 GHz | télécommande, télémesure |\n| X | 8 à 12 GHz | données des sondes, observation |\n| Ku | 12 à 18 GHz | télévision, internet |\n| Ka | 26 à 40 GHz | hauts débits |\n| Optique | ~200 THz | liaisons laser |\n\nMonter en fréquence permet des antennes plus directives, donc des débits plus élevés, mais la pluie absorbe davantage et le pointage doit être plus fin.\n\n## Les décibels\nUn bilan de liaison multiplie et divise des grandeurs sur 30 ordres de grandeur. On passe donc en **décibels** : $X_{dB} = 10 log_{10}(X)$. Multiplier devient additionner. Repères : ×2 = +3 dB, ×10 = +10 dB, ×1 000 = +30 dB. Une puissance de 1 W vaut 0 dBW, 100 W valent 20 dBW.\n\n## Les antennes\nUne antenne parabolique de diamètre $D$ concentre l'énergie avec un **gain**\n$$G = η (π D/λ)^2$$\noù $η$ ≈ 0,55-0,7 est le rendement et $λ = c/f$ la longueur d'onde. Plus elle est grande devant $λ$, plus elle est directive : l'ouverture du faisceau vaut environ $70 λ/D$ degrés. Une antenne de 3 m en bande X a un faisceau de moins d'un degré : il faut la pointer avec précision.\n\n## Le bilan\nLa puissance émise rayonnée (PIRE) vaut $P_t G_t$. En s'éloignant, l'onde se dilue sur une sphère : c'est la perte en **espace libre**\n$$L = (4π d/λ)^2$$\nLa puissance reçue vaut alors\n$$P_r = P_t G_t G_r/L$$\nElle se compare au **bruit** thermique du récepteur, $N = k T B$, avec $k = 1,381 × 10^{-23}$ J/K, $T$ la température de bruit (quelques dizaines de kelvins pour une grande antenne refroidie) et $B$ la bande. On raisonne souvent en $P_r/N_0$ (en dB·Hz, avec $N_0 = k T$), puis en énergie par bit : $E_b/N_0 = P_r/(N_0 R_b)$. Un code correcteur moderne fonctionne avec quelques dB d'$E_b/N_0$ ; on ajoute une marge de 3 dB.\n\n## La limite de Shannon\nQuel que soit le codage, le débit d'un canal est borné :\n$$C = B log_2(1 + S/N)$$\nLes codes modernes (turbo-codes, LDPC) s'approchent à moins d'un dB de cette limite.\n\n## L'espace lointain\nVoyager 1, à plus de 24 milliards de km, émet avec une vingtaine de watts. Le Deep Space Network de la NASA la capte avec des antennes de 70 m, à un débit d'environ 160 bit/s. Ses trois complexes (Goldstone, Madrid, Canberra) sont espacés d'environ 120° en longitude pour garder les sondes en vue malgré la rotation terrestre ; l'ESA a son propre réseau (dont Malargüe, Cebreros, New Norcia).\n\nLa liaison sert aussi à **naviguer** : la mesure du temps aller-retour donne la distance à quelques mètres près, et le décalage Doppler donne la vitesse radiale à quelques dixièmes de mm/s. Avec Mars, le délai aller simple va de 3 à 22 minutes : aucun pilotage en direct, les rovers sont autonomes.\n\n> À retenir : $G = η(π D/λ)^2$, $L = (4π d/λ)^2$, $N = k T B$, raisonner en dB ; doubler la distance coûte 6 dB.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Longueur d'onde à 8,4 GHz, en cm (c = $2,998 × 10^{8}$ m/s)",
+   "r": 3.569,
+   "calc": "2.998e8/8.4e9*100",
+   "u": "cm"
+  },
+  {
+   "t": "num",
+   "q": "Perte en espace libre à 8,4 GHz pour 1,5 UA ($2,25 × 10^{11}$ m), en dB",
+   "r": 278.0,
+   "calc": "20*log10(4*pi*2.25e11/(2.998e8/8.4e9))",
+   "u": "dB",
+   "tol": 0.003
+  },
+  {
+   "t": "num",
+   "q": "Gain d'une antenne de 70 m à 8,4 GHz (rendement 0,6), en dBi",
+   "r": 73.58,
+   "calc": "10*log10(0.6*(pi*70/(2.998e8/8.4e9))**2)",
+   "u": "dBi",
+   "tol": 0.01
+  },
+  {
+   "t": "num",
+   "q": "Densité de bruit $N_0 = k T$ pour T = 20 K, en dBW/Hz (k = $1,381 × 10^{-23}$)",
+   "r": -215.6,
+   "calc": "10*log10(1.381e-23*20)",
+   "u": "dBW/Hz",
+   "tol": 0.003
+  },
+  {
+   "t": "num",
+   "q": "Avec $P_r/N_0$ = 77,4 dB·Hz et un $E_b/N_0$ requis de 6 dB (marge comprise), débit maximal en Mbit/s ?",
+   "r": 13.8,
+   "calc": "10**((77.4-6)/10)/1e6",
+   "u": "Mbit/s"
+  },
+  {
+   "t": "num",
+   "q": "Limite de Shannon pour B = 1 MHz et S/N = 15 (linéaire), en Mbit/s",
+   "r": 4.0,
+   "calc": "1*log(1+15)/log(2)",
+   "u": "Mbit/s"
+  },
+  {
+   "t": "num",
+   "q": "Délai aller simple d'un signal Mars-Terre à 2,5 UA, en minutes",
+   "r": 20.79,
+   "calc": "2.5*1.496e11/2.998e8/60",
+   "u": "min"
+  },
+  {
+   "t": "qcm",
+   "q": "Doubler la distance d'une liaison…",
+   "c": [
+    "fait perdre 6 dB (puissance reçue divisée par 4)",
+    "fait perdre 3 dB",
+    "fait perdre 10 dB",
+    "ne change rien dans le vide"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Passer de la bande X à la bande Ka (fréquence ×4) avec les mêmes paraboles…",
+   "c": [
+    "gagne environ 12 dB au total : chaque antenne gagne 12 dB, l'espace libre en perd 12",
+    "ne change rien, car l'espace libre perd autant que gagnent les antennes",
+    "réduit le débit",
+    "rend le pointage plus facile"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Ouverture du faisceau d'une parabole de 3 m à 8,4 GHz ($70 λ/D$), en degrés",
+   "r": 0.8328,
+   "calc": "70*(2.998e8/8.4e9)/3",
+   "u": "°"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi le Deep Space Network a-t-il trois complexes (Goldstone, Madrid, Canberra) ?",
+   "c": [
+    "Espacés d'environ 120° en longitude, ils gardent une sonde en vue malgré la rotation terrestre",
+    "Pour couvrir trois bandes de fréquence",
+    "Pour voter en cas d'erreur",
+    "Un par continent, par diplomatie"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le bruit thermique d'un récepteur vaut…",
+   "c": [
+    "$N = k T B$",
+    "$N = P/B$",
+    "$N = 4π d/λ$",
+    "$N = G/T$"
+   ],
+   "r": 0
+  }
+ ]
+}

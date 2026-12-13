@@ -1,0 +1,211 @@
+{
+ "nom": "Donner son avis",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "À mon avis, c'est une mauvaise idée.",
+   "r": "In my opinion, it's a bad idea.",
+   "ok": [
+    "(in my opinion|i think|i believe|personally|to me) (it is|this is|that is) a bad idea"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis d'accord avec toi.",
+   "r": "I agree with you."
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne suis pas du tout d'accord.",
+   "r": "I completely disagree.",
+   "ok": [
+    "i (completely|totally|strongly) disagree",
+    "i disagree (completely|totally)",
+    "i do not agree at all"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça dépend de la situation.",
+   "r": "It depends on the situation.",
+   "ok": [
+    "(it|that) depends on the situation"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu as raison.",
+   "r": "You're right."
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'en suis pas sûr.",
+   "r": "I'm not sure about that.",
+   "ok": [
+    "i am not (sure|so sure) [about that|about it|of that|of it]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça vaut le coup d'essayer.",
+   "r": "It's worth a try.",
+   "ok": [
+    "it is worth (a try|trying|a shot|trying it)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Franchement, j'ai été déçu.",
+   "r": "Honestly, I was disappointed.",
+   "ok": [
+    "(honestly|frankly|to be honest) i was disappointed"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça m'est égal.",
+   "r": "I don't mind.",
+   "ok": [
+    "i do not (mind|care)",
+    "it is all the same to me",
+    "it (does not matter|makes no difference) to me"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je préfère le thé au café.",
+   "r": "I prefer tea to coffee.",
+   "ok": [
+    "i prefer tea (to|over) coffee",
+    "i like tea better than coffee"
+   ],
+   "n": "Prefer A to B (et pas than)."
+  },
+  {
+   "t": "trad",
+   "fr": "C'est trop cher pour ce que c'est.",
+   "r": "It's too expensive for what it is.",
+   "ok": [
+    "(it is|that is) too expensive for what it is"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je pense que tu devrais accepter.",
+   "r": "I think you should accept.",
+   "ok": [
+    "i think [that] you should (accept|accept it|say yes|take it)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ce n'est pas la question.",
+   "r": "That's not the point.",
+   "ok": [
+    "(that|it|this) is not the point"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vois ce que tu veux dire.",
+   "r": "I see what you mean.",
+   "ok": [
+    "i (see|understand|get) what you mean"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça m'étonnerait.",
+   "r": "I doubt it.",
+   "ok": [
+    "i doubt (it|that)",
+    "i would be surprised"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On ne peut pas comparer les deux.",
+   "r": "You can't compare the two.",
+   "ok": [
+    "(you|we|one) can not compare (the two|them|both)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est mieux que rien.",
+   "r": "It's better than nothing.",
+   "ok": [
+    "(it is|that is|this is) better than nothing"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ce film m'a vraiment plu.",
+   "r": "I really enjoyed this film.",
+   "ok": [
+    "i really (enjoyed|liked|loved) (this|that|the) (film|movie)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il a l'air sympa.",
+   "r": "He seems nice.",
+   "ok": [
+    "he (seems|looks|sounds) (nice|friendly|kind|cool)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je trouve ça un peu exagéré.",
+   "r": "I find that a bit over the top.",
+   "ok": [
+    "i (find|think) (that|it|this) [is] (a bit|a little|slightly|somewhat) (over the top|exaggerated|excessive|much)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça ne me dérange pas du tout.",
+   "r": "It doesn't bother me at all.",
+   "ok": [
+    "(it|that) does not bother me at all",
+    "i do not mind at all"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quel est ton point de vue ?",
+   "r": "What's your point of view?",
+   "ok": [
+    "what is your (point of view|view|opinion|take|position)",
+    "what do you think"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis plutôt pour.",
+   "r": "I'm rather in favour.",
+   "ok": [
+    "i am (rather|quite|mostly|generally|kind of) (in favour|in favour of it|for it)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il n'y a pas de quoi s'inquiéter.",
+   "r": "There's nothing to worry about.",
+   "ok": [
+    "there is nothing to worry about",
+    "there is no need to worry",
+    "no need to worry"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je me suis trompé.",
+   "r": "I was wrong.",
+   "ok": [
+    "i (was wrong|made a mistake|got it wrong)"
+   ]
+  }
+ ]
+}

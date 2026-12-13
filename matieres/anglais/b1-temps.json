@@ -1,0 +1,210 @@
+{
+ "nom": "Rendez-vous et temps",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "On se retrouve à quelle heure ?",
+   "r": "What time shall we meet?",
+   "ok": [
+    "what time (shall we meet|should we meet|do we meet|are we meeting|will we meet)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis libre jeudi après-midi.",
+   "r": "I'm free on Thursday afternoon.",
+   "ok": [
+    "i am (free|available) [on] thursday afternoon"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Désolé, je vais être en retard.",
+   "r": "Sorry, I'm going to be late.",
+   "ok": [
+    "[i am] sorry (i am going to be late|i will be late|i am running late)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça te va, demain à midi ?",
+   "r": "Does tomorrow at noon work for you?",
+   "ok": [
+    "(does|would) tomorrow at (noon|midday|12) (work for you|suit you|be ok|be okay|be good for you)",
+    "is tomorrow at (noon|midday|12) (ok|okay|good|fine) [for you]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On peut décaler la réunion ?",
+   "r": "Can we reschedule the meeting?",
+   "ok": [
+    "(can|could) we (reschedule|move|postpone|push back|change) the meeting",
+    "(can|could) we push the meeting back"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je t'attends depuis une demi-heure.",
+   "r": "I've been waiting for you for half an hour.",
+   "ok": [
+    "i have been waiting [for you] for (half an hour|thirty minutes|30 minutes)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il est presque minuit.",
+   "r": "It's almost midnight.",
+   "ok": [
+    "it is (almost|nearly) midnight"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "À la semaine prochaine !",
+   "r": "See you next week!",
+   "ok": [
+    "see you next week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis arrivé il y a dix minutes.",
+   "r": "I arrived ten minutes ago.",
+   "ok": [
+    "i (arrived|got here) (ten|10) minutes ago"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On se voit dans une heure.",
+   "r": "See you in an hour.",
+   "ok": [
+    "[i will] see you in an hour",
+    "we will see each other in an hour"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "La boutique ouvre à neuf heures.",
+   "r": "The shop opens at nine.",
+   "ok": [
+    "the (shop|store) opens at (nine|9) [o'clock|am]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai annulé le rendez-vous.",
+   "r": "I cancelled the appointment.",
+   "ok": [
+    "i (cancelled|have cancelled) the (appointment|meeting)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut que je sois rentré avant vingt heures.",
+   "r": "I need to be home by 8 pm.",
+   "ok": [
+    "i (need to|have to|must) be (home|back home|back) (by|before) (8 pm|eight pm|8|eight|8 o'clock|eight o'clock|20 00)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quelle est la date aujourd'hui ?",
+   "r": "What's the date today?",
+   "ok": [
+    "what is (the date today|today's date|the date)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On est mardi.",
+   "r": "It's Tuesday.",
+   "ok": [
+    "(it is|today is) tuesday"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon anniversaire est le 3 mars.",
+   "r": "My birthday is on the 3rd of March.",
+   "ok": [
+    "my birthday is [on] (the 3rd of march|the third of march|march 3rd|march third|march 3|3 march|3rd march)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je serai en vacances tout le mois d'août.",
+   "r": "I'll be on holiday all of August.",
+   "ok": [
+    "i will be (on holiday|on vacation|away) (all of august|all august|for all of august|the whole of august|for the whole of august|the whole month of august|all through august)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça fait longtemps !",
+   "r": "It's been a long time!",
+   "ok": [
+    "it has been (a long time|a while|ages)",
+    "long time no see"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je te rappelle dans cinq minutes.",
+   "r": "I'll call you back in five minutes.",
+   "ok": [
+    "i will (call|ring|phone) you back in (five|5) minutes"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu es dispo ce week-end ?",
+   "r": "Are you free this weekend?",
+   "ok": [
+    "are you (free|available|around) this weekend"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On s'est rencontrés il y a deux ans.",
+   "r": "We met two years ago.",
+   "ok": [
+    "we [first] met (two|2) years ago"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le cours commence dans un quart d'heure.",
+   "r": "The class starts in a quarter of an hour.",
+   "ok": [
+    "the (class|lesson|course|lecture) (starts|begins|is starting) in (a quarter of an hour|fifteen minutes|15 minutes)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai pas le temps aujourd'hui.",
+   "r": "I don't have time today.",
+   "ok": [
+    "(i do not have (time|the time|any time)|i have no time|i have not got time) today"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça prendra au moins deux heures.",
+   "r": "It'll take at least two hours.",
+   "ok": [
+    "it will take at least (two|2) hours"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mets un rappel dans ton agenda.",
+   "r": "Put a reminder in your calendar.",
+   "ok": [
+    "(put|set|add) a reminder (in|on|to) your (calendar|diary|agenda)"
+   ]
+  }
+ ]
+}

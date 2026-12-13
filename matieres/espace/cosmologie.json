@@ -1,0 +1,104 @@
+{
+ "nom": "Expansion de l'Univers et modèle ΛCDM",
+ "niveau": "Master",
+ "cours": "## Le principe cosmologique\nÀ grande échelle (au-delà de quelques centaines de mégaparsecs), l'Univers est **homogène** et **isotrope** : il a le même aspect partout et dans toutes les directions. Avec la relativité générale, cette hypothèse suffit à écrire la géométrie de l'Univers entier : la métrique de **Friedmann-Lemaître-Robertson-Walker** (FLRW), où toutes les distances entre galaxies sont multipliées par un même **facteur d'échelle** $a(t)$, égal à 1 aujourd'hui.\n\n## La loi de Hubble-Lemaître\nLemaître (1927) puis Hubble (1929) constatent que les galaxies s'éloignent d'autant plus vite qu'elles sont loin :\n$$v = H_0 d$$\navec $H_0$ ≈ 67 à 73 km/s/Mpc selon la méthode (voir la « tension » au chapitre suivant). Ce n'est pas une explosion dans un espace préexistant : c'est l'espace lui-même qui s'étire, sans centre. La lumière, étirée avec lui, arrive décalée vers le rouge :\n$$1 + z = 1/a(t_{émission})$$\nUne galaxie vue à $z$ = 1 a émis sa lumière quand l'Univers était deux fois plus petit.\n\nL'inverse $1/H_0$, le **temps de Hubble**, vaut environ 14 milliards d'années : un ordre de grandeur de l'âge de l'Univers (13,8 milliards d'années dans le modèle standard).\n\n## Les équations de Friedmann\nL'évolution de $a(t)$ dépend du contenu :\n$$H^2 = (8π G/3) ρ - k c^2/a^2 + Λ c^2/3$$\navec $H = ȧ/a$. Pour un Univers plat ($k$ = 0) sans Λ, la densité doit valoir exactement la **densité critique**\n$$ρ_c = 3 H^2/(8π G)$$\nenviron $9 × 10^{-27}$ kg/m³, l'équivalent de cinq atomes d'hydrogène par mètre cube. On exprime chaque composante en fraction de cette densité : $Ω_i = ρ_i/ρ_c$.\n\nChaque composante se dilue différemment avec l'expansion :\n- **matière** : $ρ ∝ a^{-3}$ (le volume grandit) ;\n- **rayonnement** : $ρ ∝ a^{-4}$ (le volume grandit et chaque photon perd de l'énergie) ;\n- **constante cosmologique** : $ρ$ constante.\nLe rayonnement a donc dominé au début (jusqu'à $z$ ≈ 3 400), puis la matière, et depuis environ 3 à 4 milliards d'années ($z$ ≈ 0,3), l'énergie noire.\n\n## Le modèle ΛCDM\nLe modèle standard, ajusté sur le fond diffus cosmologique, les supernovae et la répartition des galaxies, donne à peu près :\n\n| Composante | Part de l'énergie aujourd'hui |\n|---|---|\n| Énergie noire (Λ) | ≈ 69 % |\n| Matière noire froide (CDM) | ≈ 26 % |\n| Matière ordinaire (baryons) | ≈ 5 % |\n| Rayonnement | ≈ 0,01 % |\n\nLa géométrie est plate à mieux que 1 % près.\n\n## La matière noire\nLes preuves sont nombreuses et indépendantes :\n- les étoiles au bord des galaxies tournent trop vite (Vera Rubin, années 1970) ;\n- les galaxies des amas bougent trop vite pour être retenues par la matière visible (Zwicky, 1933) ;\n- les lentilles gravitationnelles révèlent plus de masse que de lumière, et dans l'amas du Boulet, la masse est séparée du gaz chaud ;\n- le fond diffus et la formation des structures exigent une matière qui n'interagit pas avec la lumière.\nSa nature reste inconnue : aucune particule candidate n'a encore été détectée directement.\n\n## L'énergie noire\nEn 1998, deux équipes mesurant des supernovae de type Ia découvrent qu'elles sont plus faibles que prévu : l'expansion **accélère** (prix Nobel 2011 : Perlmutter, Schmidt, Riess). L'équation d'accélération\n$$ä/a = -(4π G/3)(ρ + 3p/c^2) + Λ c^2/3$$\nmontre qu'il faut une composante à pression négative. La constante cosmologique en est l'explication la plus simple, mais sa valeur reste un mystère.\n\n## Jusqu'où voit-on ?\nLa lumière la plus ancienne a voyagé 13,8 milliards d'années, mais pendant ce temps l'espace s'est étiré : les objets qui l'ont émise sont aujourd'hui à environ **46 milliards d'années-lumière**. C'est le rayon (comobile) de l'Univers observable. L'Univers entier est peut-être bien plus grand, voire infini.\n\n> À retenir : $v = H_0 d$ ; $1 + z = 1/a$ ; $ρ_c = 3H^2/(8π G)$ ; matière en $a^{-3}$, rayonnement en $a^{-4}$ ; 69 % énergie noire, 26 % matière noire, 5 % baryons.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Temps de Hubble pour $H_0$ = 70 km/s/Mpc, en milliards d'années (1 Mpc = $3,086 × 10^{19}$ km, 1 Ga = $3,156 × 10^{16}$ s)",
+   "r": 13.97,
+   "calc": "3.086e19/70/3.156e16",
+   "u": "Ga"
+  },
+  {
+   "t": "num",
+   "q": "Densité critique pour $H_0$ = 70 km/s/Mpc (G = $6,674 × 10^{-11}$), en kg/m³",
+   "r": 9.202e-27,
+   "calc": "3*(70/3.086e19)**2/(8*pi*6.674e-11)",
+   "u": "kg/m³"
+  },
+  {
+   "t": "num",
+   "q": "Densité critique ($H_0$ = 70 km/s/Mpc) exprimée en protons par m³ ($m_p$ = $1,673 × 10^{-27}$ kg)",
+   "r": 5.501,
+   "calc": "3*(70/3.086e19)**2/(8*pi*6.674e-11)/1.673e-27"
+  },
+  {
+   "t": "num",
+   "q": "Vitesse de récession d'une galaxie à 100 Mpc ($H_0$ = 70), en km/s",
+   "r": 7000.0,
+   "calc": "70*100",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Facteur d'échelle quand la lumière d'une galaxie à z = 1 a été émise",
+   "r": 0.5,
+   "calc": "1/(1+1)"
+  },
+  {
+   "t": "num",
+   "q": "Combien de fois la densité de matière était-elle plus forte à z = 3 qu'aujourd'hui ?",
+   "r": 64.0,
+   "calc": "(1+3)**3"
+  },
+  {
+   "t": "num",
+   "q": "Redshift auquel matière et énergie noire avaient la même densité ($Ω_m$ = 0,31, $Ω_Λ$ = 0,69)",
+   "r": 0.3057,
+   "calc": "(0.69/0.31)**(1/3)-1",
+   "tol": 0.05
+  },
+  {
+   "t": "num",
+   "q": "Redshift approximatif de l'égalité matière-rayonnement ($Ω_m$ = 0,31, $Ω_r$ = $9,1 × 10^{-5}$)",
+   "r": 3406.0,
+   "calc": "0.31/9.1e-5-1",
+   "tol": 0.05
+  },
+  {
+   "t": "qcm",
+   "q": "Les galaxies lointaines s'éloignent parce que…",
+   "c": [
+    "l'espace lui-même s'étire entre elles",
+    "elles ont été projetées par une explosion depuis un centre",
+    "la lumière se « fatigue » en chemin",
+    "la Voie lactée les repousse"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Laquelle de ces observations n'est PAS une preuve de la matière noire ?",
+   "c": [
+    "le décalage vers le rouge des galaxies proches",
+    "la rotation trop rapide du bord des galaxies",
+    "les lentilles gravitationnelles des amas",
+    "la vitesse des galaxies dans les amas"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Comment l'accélération de l'expansion a-t-elle été découverte en 1998 ?",
+   "c": [
+    "Des supernovae de type Ia lointaines étaient moins lumineuses que prévu",
+    "Par le fond diffus cosmologique",
+    "Par les ondes gravitationnelles",
+    "Par la mesure de la masse de la Voie lactée"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le rayon (comobile) de l'Univers observable vaut environ…",
+   "c": [
+    "46 milliards d'années-lumière",
+    "13,8 milliards d'années-lumière exactement",
+    "4,6 milliards d'années-lumière",
+    "il est infini"
+   ],
+   "r": 0
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "nom": "La famille et la maison",
+ "niveau": "A1",
+ "cours": "## De ou het ?\nLe néerlandais a deux articles définis :\n- **de** pour la plupart des noms (masculins et féminins confondus) : *de vader, de moeder, de keuken* ;\n- **het** pour les noms neutres : *het huis, het kind*, et **tous les diminutifs en -je** : *het meisje* (la fille), *het huisje*.\n- Au **pluriel**, c'est toujours **de** : *de kinderen, de huizen*.\nL'article indéfini est *een* pour tous. Il n'y a pas de règle simple pour deviner de ou het : on apprend chaque nom avec son article.\n\n## La famille\n*de vader* (père), *de moeder* (mère), *de ouders* (parents), *de broer* (frère), *de zus* (sœur), *de zoon* (fils), *de dochter* (fille), *het kind / de kinderen* (enfant/s), *de man* (homme, mari), *de vrouw* (femme, épouse).\n\n## La maison\n*het huis* (maison), *de keuken* (cuisine), *de woonkamer* (salon), *de slaapkamer* (chambre), *de badkamer* (salle de bain), *de tuin* (jardin).\n\n## Les possessifs\n| | Possessif |\n|---|---|\n| je / tu / vous (poli) | *mijn / jouw (je) / uw* |\n| il / elle | *zijn / haar* |\n| nous | *ons* (devant un mot en het) / *onze* (devant un mot en de ou un pluriel) |\n| vous (pluriel) / ils | *jullie / hun* |\nExemples : *ons huis* (het huis), *onze dochter* (de dochter), *onze kinderen*.\n\n## Il y a\n*Er is* + singulier, *er zijn* + pluriel : *Er is een tuin. Er zijn drie slaapkamers.*\n\n> À retenir : de / het, pluriel toujours de, diminutifs toujours het ; *ons huis* mais *onze dochter*.",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "J'ai un frère et une sœur.",
+   "r": "Ik heb een broer en een zus.",
+   "ok": [
+    "Ik heb een broer en een (zus|zuster)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mes parents habitent à Bruxelles.",
+   "r": "Mijn ouders wonen in Brussel."
+  },
+  {
+   "t": "trad",
+   "fr": "Ma mère s'appelle Anne.",
+   "r": "Mijn moeder heet Anne."
+  },
+  {
+   "t": "trad",
+   "fr": "Nous avons deux enfants.",
+   "r": "We hebben twee kinderen.",
+   "ok": [
+    "(We|Wij) hebben twee kinderen"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "La maison a un jardin.",
+   "r": "Het huis heeft een tuin."
+  },
+  {
+   "t": "trad",
+   "fr": "La cuisine est petite.",
+   "r": "De keuken is klein."
+  },
+  {
+   "t": "qcm",
+   "q": "Article défini de « huis » (maison) ?",
+   "c": [
+    "het",
+    "de",
+    "die",
+    "aucun"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Article défini de « kinderen » (enfants) ?",
+   "c": [
+    "de, comme tous les pluriels",
+    "het",
+    "het ou de selon le cas",
+    "aucun"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Article défini de « meisje » (fille) ?",
+   "c": [
+    "het, comme tous les diminutifs en -je",
+    "de",
+    "die",
+    "een"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Notre maison » se dit…",
+   "c": [
+    "ons huis",
+    "onze huis",
+    "onzer huis",
+    "ons de huis"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Notre fille » (de dochter) se dit…",
+   "c": [
+    "onze dochter",
+    "ons dochter",
+    "onzen dochter",
+    "uw dochter"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Il y a trois chambres.",
+   "r": "Er zijn drie slaapkamers.",
+   "ok": [
+    "Er zijn drie (slaapkamers|kamers)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon mari travaille à Gand.",
+   "r": "Mijn man werkt in Gent."
+  },
+  {
+   "t": "trad",
+   "fr": "Son père (à elle) est médecin.",
+   "r": "Haar vader is arts.",
+   "ok": [
+    "Haar vader is (arts|dokter)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Où est la salle de bain ?",
+   "r": "Waar is de badkamer?"
+  }
+ ]
+}

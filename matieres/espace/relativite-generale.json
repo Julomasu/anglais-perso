@@ -1,0 +1,110 @@
+{
+ "nom": "Relativité générale et trous noirs",
+ "niveau": "Master",
+ "cours": "## Le principe d'équivalence\nTous les corps tombent de la même façon dans un champ de gravité : la masse qui résiste à l'accélération (inerte) est égale à la masse qui subit la gravité (grave). Le satellite français MICROSCOPE l'a vérifié à $10^{-15}$ près (2022). Einstein en tire une idée : localement, on ne peut pas distinguer un champ de gravité d'une accélération. Dans une cabine en chute libre, la gravité disparaît ; c'est l'impesanteur de l'ISS.\n\n## La gravité est une géométrie\nEn 1915, Einstein décrit la gravité non comme une force mais comme une **courbure de l'espace-temps** produite par la matière et l'énergie. Les corps libres suivent les « lignes les plus droites » possibles de cet espace-temps courbe, les **géodésiques**. La matière dit à l'espace-temps comment se courber, et l'espace-temps dit à la matière comment se mouvoir. Les équations d'Einstein s'écrivent\n$$G_{μν} + Λ g_{μν} = (8π G/c^4) T_{μν}$$\nÀ gauche la géométrie (avec la constante cosmologique $Λ$), à droite le contenu en matière-énergie.\n\n## Autour d'un astre sphérique : Schwarzschild\nLa solution pour un astre sphérique sans rotation (Schwarzschild, 1916) fait apparaître le rayon $r_s = 2GM/c^2$. Le temps propre d'une horloge immobile à la distance $r$ s'écoule plus lentement que celui d'une horloge lointaine :\n$$dτ/dt = sqrt(1 - r_s/r) ≈ 1 - GM/(r c^2)$$\nUne horloge au sol bat donc moins vite qu'une horloge en altitude.\n\n## Les tests\n- **Avance du périhélie de Mercure** : 43 secondes d'arc par siècle inexpliquées par Newton, exactement prédites (1915).\n- **Déviation de la lumière** : 1,75″ au bord du Soleil, deux fois la valeur « newtonienne », mesurée lors de l'éclipse de 1919. C'est le principe des **lentilles gravitationnelles**, qui servent aujourd'hui à cartographier la matière noire.\n- **Décalage gravitationnel vers le rouge** : mesuré en laboratoire sur 22,5 m de hauteur (Pound et Rebka, 1959), de l'ordre de $g h/c^2$ ≈ $2,5 × 10^{-15}$.\n- **Retard de Shapiro** : un signal radio qui frôle le Soleil arrive en retard (mesuré avec Cassini à $10^{-5}$ près).\n- **Entraînement de l'espace-temps** par la rotation de la Terre (Gravity Probe B).\n- **Le GPS** : en orbite, les horloges avancent de 45,7 µs par jour (gravité plus faible) et retardent de 7,2 µs (vitesse). Bilan : +38 µs par jour. Non corrigé, cela ferait dériver les positions d'une dizaine de kilomètres par jour.\n\n## Les ondes gravitationnelles\nDes masses accélérées font onduler l'espace-temps. Le 14 septembre 2015, les interféromètres LIGO ont détecté la fusion de deux trous noirs de 36 et 29 masses solaires, à plus d'un milliard d'années-lumière (GW150914, prix Nobel 2017). L'onde a déformé les bras de 4 km d'une fraction de la taille d'un proton : une déformation relative de l'ordre de $10^{-21}$. En 2017, la fusion de deux étoiles à neutrons a été vue à la fois en ondes gravitationnelles et en lumière.\n\n## Les trous noirs\nSi un objet est plus petit que son rayon de Schwarzschild, rien, pas même la lumière, ne peut ressortir de l'**horizon des événements**.\n- Vu de loin, un objet qui tombe semble ralentir et rougir indéfiniment près de l'horizon ; pour lui, il le franchit en un temps fini.\n- À $1,5 r_s$, la **sphère des photons** : la lumière peut y orbiter. C'est elle qui dessine l'anneau des images de l'Event Horizon Telescope (M87* en 2019, Sgr A* en 2022).\n- À $3 r_s$, la dernière orbite circulaire stable (**ISCO**) pour un trou noir sans rotation : la limite intérieure des disques d'accrétion, où la matière rayonne avant de plonger.\n- Les trous noirs réels tournent (solution de Kerr, 1963), ce qui rapproche l'ISCO et permet d'extraire de l'énergie de la rotation.\n\n> À retenir : principe d'équivalence ; gravité = courbure ; $r_s = 2GM/c^2$ ; horloges plus lentes en bas ; GPS +38 µs/jour ; ondes gravitationnelles depuis 2015.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Avance par jour d'une horloge GPS (r = 26 561 km) sur une horloge au sol (R = 6 371 km), effet gravitationnel seul, en µs. μ = $3,986 × 10^{14}$ m³/s²",
+   "r": 45.72,
+   "calc": "3.986e14/2.998e8**2*(1/6.371e6-1/2.6561e7)*86400*1e6",
+   "u": "µs"
+  },
+  {
+   "t": "num",
+   "q": "Bilan relativiste quotidien d'une horloge GPS (gravitation − vitesse, la vitesse coûtant 7,2 µs), en µs",
+   "r": 38.52,
+   "calc": "3.986e14/2.998e8**2*(1/6.371e6-1/2.6561e7)*86400*1e6-7.2",
+   "u": "µs"
+  },
+  {
+   "t": "num",
+   "q": "Déviation de la lumière au bord du Soleil, $4GM/(c^2 R)$, en secondes d'arc (μ⊙ = $1,327 × 10^{20}$, R = $6,957 × 10^{8}$ m)",
+   "r": 1.751,
+   "calc": "4*1.32712e20/(2.998e8**2*6.957e8)*206265",
+   "u": "″"
+  },
+  {
+   "t": "num",
+   "q": "Décalage gravitationnel relatif $g h/c^2$ sur 22,5 m (Pound-Rebka)",
+   "r": 2.456e-15,
+   "calc": "9.81*22.5/2.998e8**2"
+  },
+  {
+   "t": "num",
+   "q": "Rayon de l'horizon de M87* (6,5 milliards de masses solaires), en UA",
+   "r": 128.3,
+   "calc": "2*1.32712e20*6.5e9/2.998e8**2/1.496e11",
+   "u": "UA"
+  },
+  {
+   "t": "num",
+   "q": "ISCO d'un trou noir sans rotation de 10 masses solaires ($3 r_s$), en km",
+   "r": 88.59,
+   "calc": "3*2*1.32712e20*10/2.998e8**2/1000",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Bras de 4 km, déformation relative $10^{-21}$ : variation de longueur, en mètres",
+   "r": 4e-18,
+   "calc": "4e3*1e-21",
+   "u": "m"
+  },
+  {
+   "t": "qcm",
+   "q": "Le principe d'équivalence affirme que…",
+   "c": [
+    "masse inerte et masse grave sont égales : localement, gravité et accélération sont indiscernables",
+    "toutes les planètes ont la même gravité",
+    "l'énergie égale la masse",
+    "la lumière n'est pas affectée par la gravité"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Quel phénomène Newton n'expliquait-il pas et que la relativité générale a résolu en 1915 ?",
+   "c": [
+    "l'avance du périhélie de Mercure (43″ par siècle)",
+    "les marées",
+    "la loi des aires",
+    "la chute des corps"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Une horloge au sol, comparée à une horloge identique en altitude, …",
+   "c": [
+    "bat plus lentement",
+    "bat plus vite",
+    "bat au même rythme",
+    "s'arrête"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Première détection directe d'ondes gravitationnelles",
+   "c": [
+    "2015 : fusion de deux trous noirs (GW150914), LIGO",
+    "1919 : éclipse observée par Eddington",
+    "2019 : image de M87* par l'EHT",
+    "1974 : pulsar binaire de Hulse et Taylor"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pour un observateur lointain, un objet qui tombe vers un trou noir…",
+   "c": [
+    "semble ralentir et rougir indéfiniment près de l'horizon, sans le franchir",
+    "disparaît d'un coup en franchissant l'horizon",
+    "accélère visiblement jusqu'à la vitesse de la lumière",
+    "rebondit sur l'horizon"
+   ],
+   "r": 0
+  }
+ ]
+}

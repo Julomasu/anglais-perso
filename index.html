@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Cursus</title>
+    <meta name="description" content="Mon école perso : espace et univers, comptabilité, anglais, néerlandais. Cours et révisions espacées, gratuit, sans pub, sans compte." />
+    <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icones/icone.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icones/icone-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Cursus" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="app" aria-live="polite">
+      <p class="chargement">Chargement…</p>
+    </main>
+
+    <dialog id="reglages" aria-labelledby="reglages-titre">
+      <form method="dialog" class="reglages">
+        <h2 id="reglages-titre">Réglages</h2>
+
+        <div id="r-voix" class="voix"></div>
+        <label class="champ">
+          <span>Vitesse de lecture</span>
+          <select id="r-vitesse">
+            <option value="0.8">Lente</option>
+            <option value="0.95">Normale</option>
+            <option value="1.1">Rapide</option>
+          </select>
+        </label>
+        <label class="case">
+          <input type="checkbox" id="r-auto" />
+          <span>Lire la bonne réponse à voix haute après chaque carte</span>
+        </label>
+        <div class="rangee debut"><button type="button" class="lien" id="r-tester-en">Écouter l'anglais</button><button type="button" class="lien" id="r-tester-nl">Écouter le néerlandais</button></div>
+
+        <h3>Sauvegarde</h3>
+        <p class="aide">Ta progression (toutes matières) reste sur cet appareil. Sur iPhone, ajoute l'app à l'écran d'accueil (Partager → Sur l'écran d'accueil), sinon Safari peut l'effacer après quelques jours sans visite. Garde aussi une sauvegarde de temps en temps.</p>
+        <div class="rangee">
+          <button type="button" class="secondaire" id="r-exporter">Télécharger une sauvegarde</button>
+          <label class="secondaire bouton-fichier">
+            Restaurer
+            <input type="file" id="r-importer" accept="application/json,.json" />
+          </label>
+        </div>
+        <p class="aide" id="r-message" role="status"></p>
+
+        <div class="rangee fin">
+          <button value="fermer" class="primaire">Fermer</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

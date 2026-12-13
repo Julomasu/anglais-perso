@@ -1,0 +1,128 @@
+{
+ "nom": "Manger, boire et faire les courses",
+ "niveau": "A1",
+ "cours": "## Les essentiels\n*het brood* (pain), *de kaas* (fromage), *de melk* (lait), *het water*, *de koffie*, *de thee*, *het bier*, *de wijn* (vin), *de appel* (pomme), *de groente* (légume), *het vlees* (viande), *de vis* (poisson).\n\n## Commander et payer\n- *Ik wil graag een koffie.* / *Mag ik een koffie?* (je voudrais un café)\n- *Ik neem de vis.* (je prends le poisson)\n- *Wat kost dat? / Hoeveel kost het?* (combien ça coûte ?)\n- *De rekening, alstublieft.* (l'addition, s'il vous plaît)\n- *Kan ik met de kaart betalen?* (puis-je payer par carte ?). Aux Pays-Bas, on dit aussi *pinnen* (payer par carte, ou retirer au distributeur).\n- *Het is lekker!* (c'est bon !)\n\n## « Graag » : aimer faire\n*Graag* veut dire « volontiers ». Placé après un verbe, il exprime ce qu'on aime faire : *Ik zwem graag* (j'aime nager), *Ik eet graag kaas* (j'aime manger du fromage). Pour aimer une chose ou une personne : *Ik hou van kaas.*\n\n## Niet ou geen ?\n- **geen** remplace *een* ou l'absence d'article devant un nom : *Ik eet geen vlees* (je ne mange pas de viande), *Ik heb geen auto.*\n- **niet** nie tout le reste (verbe, adjectif, nom avec article défini) : *Ik werk niet. Het is niet duur.*\n\n## Avoir faim, avoir soif\n*Ik heb honger. Ik heb dorst.* Comme en français, avec *hebben*.\n\n> À retenir : *Ik wil graag… / Mag ik… / De rekening, alstublieft.* ; *geen* + nom, *niet* pour le reste.",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Je voudrais un café, s'il vous plaît.",
+   "r": "Ik wil graag een koffie, alstublieft.",
+   "ok": [
+    "(Ik wil graag|Mag ik) een (koffie|kopje koffie)[,] [alstublieft|alsjeblieft]",
+    "Ik zou graag een (koffie|kopje koffie) (willen|hebben)[,] [alstublieft|alsjeblieft]",
+    "Een (koffie|kopje koffie)[,] (alstublieft|alsjeblieft)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Combien ça coûte ?",
+   "r": "Hoeveel kost het?",
+   "ok": [
+    "(Hoeveel|Wat) kost (het|dat|dit)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "L'addition, s'il vous plaît.",
+   "r": "De rekening, alstublieft.",
+   "ok": [
+    "De rekening[,] (alstublieft|alsjeblieft)",
+    "Mag ik de rekening[,] [alstublieft]",
+    "Mag ik afrekenen"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'aime le fromage.",
+   "r": "Ik hou van kaas.",
+   "ok": [
+    "Ik (hou|houd) van kaas",
+    "Ik eet graag kaas",
+    "Ik vind kaas lekker"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne mange pas de viande.",
+   "r": "Ik eet geen vlees."
+  },
+  {
+   "t": "trad",
+   "fr": "Je bois de l'eau.",
+   "r": "Ik drink water."
+  },
+  {
+   "t": "trad",
+   "fr": "Est-ce que je peux payer par carte ?",
+   "r": "Kan ik met de kaart betalen?",
+   "ok": [
+    "(Kan|Mag) ik (met de kaart|met mijn kaart|met de bankkaart|met de pinpas|met pin) betalen",
+    "(Kan|Mag) ik pinnen"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est délicieux !",
+   "r": "Het is lekker!",
+   "ok": [
+    "(Het|Dit|Dat) is (lekker|heerlijk|erg lekker|heel lekker)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je prends le poisson.",
+   "r": "Ik neem de vis."
+  },
+  {
+   "t": "trad",
+   "fr": "Un pain et du lait, s'il vous plaît.",
+   "r": "Een brood en melk, alstublieft.",
+   "ok": [
+    "Een brood en [wat ]melk[,] (alstublieft|alsjeblieft)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai faim.",
+   "r": "Ik heb honger."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai soif.",
+   "r": "Ik heb dorst."
+  },
+  {
+   "t": "qcm",
+   "q": "« geen » s'emploie pour…",
+   "c": [
+    "nier un nom sans article défini (pas de, aucun)",
+    "nier un verbe",
+    "dire oui",
+    "poser une question"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Ik zwem graag » signifie…",
+   "c": [
+    "J'aime nager.",
+    "Je nage vite.",
+    "Je veux nager.",
+    "Je nage souvent."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« pinnen » (Pays-Bas) signifie…",
+   "c": [
+    "payer par carte (ou retirer au distributeur)",
+    "épingler une note",
+    "laisser un pourboire",
+    "payer en espèces"
+   ],
+   "r": 0
+  }
+ ]
+}

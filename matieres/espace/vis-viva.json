@@ -1,0 +1,108 @@
+{
+ "nom": "Énergie et équation vis-viva",
+ "niveau": "Prépa",
+ "cours": "## L'énergie d'une orbite\nEn divisant par la masse du satellite, l'énergie mécanique (cinétique + potentielle) d'une orbite vaut\n$$ε = v^2/2 - μ/r = -μ/(2a)$$\nElle est constante tout au long de l'orbite et ne dépend que du demi-grand axe. C'est un résultat très puissant : deux orbites de même $a$, quelle que soit leur forme, ont la même énergie et la même période.\n\n## L'équation vis-viva\nEn réarrangeant, on obtient la formule la plus utile de la mécanique orbitale :\n$$v^2 = μ (2/r - 1/a)$$\nElle donne la vitesse en n'importe quel point d'une orbite connue. Cas particuliers :\n- orbite circulaire ($a = r$) : $v = sqrt(μ/r)$ ;\n- parabole ($a → ∞$) : $v = sqrt(2μ/r)$, la vitesse de libération ;\n- hyperbole : $v^2 = v_∞^2 + 2μ/r$, où $v_∞$ est la vitesse qui reste « à l'infini ».\n\n## Un exemple complet : l'orbite de transfert géostationnaire\nUn lanceur dépose souvent un satellite sur une **GTO** : périgée à 300 km (rayon 6 678 km), apogée à l'altitude géostationnaire (rayon 42 164 km).\n- Demi-grand axe : $a$ = (6 678 + 42 164)/2 = 24 421 km.\n- Au périgée : $v_p = sqrt(398600 (2/6678 - 1/24421))$ ≈ 10,15 km/s.\n- À l'apogée : $v_a$ ≈ 1,61 km/s.\n- Or la vitesse circulaire géostationnaire est de 3,07 km/s. Le satellite doit donc fournir environ 1,47 km/s à l'apogée pour circulariser (davantage s'il faut aussi corriger l'inclinaison).\n\n## Lire une orbite à partir d'un état\nSi on connaît $r$ et $v$ en un point, on connaît l'énergie, donc $a = 1/(2/r - v^2/μ)$. On sait immédiatement :\n- si $v < sqrt(2μ/r)$ : orbite fermée (ellipse) ;\n- si $v = sqrt(2μ/r)$ : parabole ;\n- si $v > sqrt(2μ/r)$ : hyperbole, le véhicule s'échappe.\n\n## Vitesse d'excès hyperbolique et C3\nPour une mission interplanétaire, on ne vise pas « une vitesse » mais une vitesse résiduelle une fois sorti de l'influence terrestre : $v_∞$. Les ingénieurs de mission parlent de **C3** = $v_∞^2$ (en km²/s²), l'énergie caractéristique de lancement. Les catalogues de lanceurs donnent la masse emportable en fonction du C3 : plus on vise loin, moins on emporte.\n\n## L'angle de trajectoire\nHors du périgée et de l'apogée, la vitesse n'est pas perpendiculaire au rayon. L'angle $γ$ entre la vitesse et l'horizontale locale vérifie $h = r v cos γ$. Il est positif quand le satellite monte vers l'apogée, négatif quand il redescend.\n\n> À retenir : $v^2 = μ(2/r - 1/a)$. L'énergie ne dépend que de $a$. $C3 = v_∞^2$.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "GTO (périgée 6 678 km, apogée 42 164 km, rayons) : vitesse au périgée ? (μ = 398 600 km³/s²)",
+   "r": 10.15,
+   "calc": "sqrt(398600*(2/6678-1/24421))",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "GTO (périgée 6 678 km, apogée 42 164 km, rayons) : vitesse à l'apogée ? (μ = 398 600 km³/s²)",
+   "r": 1.608,
+   "calc": "sqrt(398600*(2/42164-1/24421))",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Vitesse circulaire en orbite géostationnaire (r = 42 164 km)",
+   "r": 3.075,
+   "calc": "sqrt(398600/42164)",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Δv pour circulariser à l'apogée d'une GTO (périgée 6 678 km, apogée 42 164 km), sans changement de plan",
+   "r": 1.467,
+   "calc": "sqrt(398600/42164)-sqrt(398600*(2/42164-1/24421))",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Énergie spécifique d'une orbite de demi-grand axe 7 000 km (km²/s²)",
+   "r": -28.47,
+   "calc": "-398600/(2*7000)",
+   "u": "km²/s²"
+  },
+  {
+   "t": "qcm",
+   "q": "Un satellite à r = 7 000 km a une vitesse de 10 km/s. Son orbite est…",
+   "c": [
+    "elliptique",
+    "circulaire",
+    "parabolique",
+    "hyperbolique"
+   ],
+   "r": 0,
+   "n": "$v_{lib} = sqrt(2μ/r)$ ≈ 10,67 km/s > 10 km/s : énergie négative, donc ellipse (non circulaire, car $v_c$ ≈ 7,55 km/s)."
+  },
+  {
+   "t": "num",
+   "q": "Satellite à r = 7 000 km allant à 10 km/s : demi-grand axe de son orbite (km), μ = 398 600 km³/s²",
+   "r": 28710.0,
+   "calc": "1/(2/7000-100/398600)",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Une sonde part de 200 km d'altitude (r = 6 571 km) avec $v_∞$ = 3 km/s. Vitesse au départ ?",
+   "r": 11.42,
+   "calc": "sqrt(3**2+2*398600/6571)",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "C3 d'un départ avec $v_∞$ = 3 km/s (km²/s²)",
+   "r": 9.0,
+   "calc": "3**2",
+   "u": "km²/s²"
+  },
+  {
+   "t": "qcm",
+   "q": "Où un satellite en orbite elliptique va-t-il le plus vite ?",
+   "c": [
+    "au périgée",
+    "à l'apogée",
+    "aux nœuds",
+    "partout à la même vitesse"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Que devient le demi-grand axe si on augmente la vitesse en un point de l'orbite ?",
+   "c": [
+    "Il augmente, car l'énergie devient moins négative",
+    "Il diminue",
+    "Il ne change pas",
+    "Il devient aussitôt négatif"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Deux orbites ont le même demi-grand axe mais des excentricités différentes. Leurs périodes sont…",
+   "c": [
+    "égales",
+    "plus longue pour la plus excentrique",
+    "plus courte pour la plus excentrique",
+    "impossibles à comparer"
+   ],
+   "r": 0
+  }
+ ]
+}

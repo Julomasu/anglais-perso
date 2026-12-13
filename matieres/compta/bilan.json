@@ -1,0 +1,98 @@
+{
+ "nom": "Les comptes de bilan : capitaux et immobilisations",
+ "niveau": "Débutant",
+ "cours": "## Les capitaux (classe 1)\nCe sont les ressources durables de l'entreprise : l'argent apporté par les associés, les bénéfices gardés, les emprunts.\n\n| France | Intitulé | Belgique |\n|---|---|---|\n| 101 | Capital | 100 Capital souscrit |\n| 1061 | Réserve légale | 130 Réserve légale |\n| 110 | Report à nouveau (solde créditeur) | 140 Bénéfice reporté |\n| 120 / 129 | Résultat de l'exercice (bénéfice / perte) | (affecté via la classe 6/7, comptes 69/79) |\n| 164 | Emprunts auprès des établissements de crédit | 173 Établissements de crédit (dettes à plus d'un an) |\n\nDétails utiles :\n- La **réserve légale** : en France, les sociétés (SARL, SA, SAS) doivent mettre de côté 5 % du bénéfice jusqu'à atteindre 10 % du capital.\n- Le **report à nouveau** garde la part du bénéfice que les associés n'ont ni distribuée ni mise en réserve.\n- En France, le résultat de l'exercice apparaît au bilan dans le compte **120** (bénéfice) ou **129** (perte).\n- Un emprunt bancaire va en **164** en France. En Belgique, il est classé selon l'échéance : **173** pour la partie à plus d'un an, et la partie qui échoit dans l'année passe en **42**.\n\n## Les immobilisations (classe 2)\nCe sont les biens destinés à rester durablement dans l'entreprise.\n\n| France | Intitulé | Belgique |\n|---|---|---|\n| 205 | Concessions, brevets, licences, logiciels | 21 Immobilisations incorporelles |\n| 207 | Fonds commercial | 21 (goodwill) |\n| 211 | Terrains | 22 Terrains et constructions |\n| 213 | Constructions | 22 |\n| 2154 | Matériel industriel | 23 Installations, machines et outillage |\n| 2182 | Matériel de transport | 24 Mobilier et matériel roulant |\n| 2183 | Matériel de bureau et informatique | 24 |\n| 2184 | Mobilier | 24 |\n\nLe **compte 28** (amortissements des immobilisations) enregistre, en France, la perte de valeur progressive de ces biens : une voiture achetée 30 000 € et amortie sur 5 ans perd 6 000 € par an. En Belgique, les amortissements sont enregistrés dans un sous-compte du même compte d'immobilisation (par exemple 2409 pour du mobilier).\n\n## Les stocks (classe 3)\n- France : **31** matières premières, **37** stocks de marchandises.\n- Belgique : **30** approvisionnements – matières premières, **34** marchandises.\n\n## Un repère pratique\nLes logiciels et les liasses fiscales utilisent les numéros français, et les cabinets parlent par numéro : « passe-le en 2183 », « c'est du 607 ». Connaître une vingtaine de comptes suffit à lire la plupart des écritures courantes.\n\n> À retenir : 101 capital, 1061 réserve légale, 164 emprunts, 2183 informatique, 2182 véhicules, 28 amortissements, 37 stock de marchandises.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Numéro du compte « Capital » dans le PCG",
+   "r": "101",
+   "n": "Belgique : 100 Capital souscrit."
+  },
+  {
+   "t": "txt",
+   "q": "Numéro du compte « Réserve légale » dans le PCG",
+   "r": "1061",
+   "n": "Belgique : 130."
+  },
+  {
+   "t": "txt",
+   "q": "Compte des emprunts auprès des établissements de crédit (PCG)",
+   "r": "164",
+   "n": "Belgique : 173 pour la partie à plus d'un an."
+  },
+  {
+   "t": "txt",
+   "q": "Compte du résultat de l'exercice quand c'est un bénéfice (PCG)",
+   "r": "120",
+   "n": "129 si c'est une perte."
+  },
+  {
+   "t": "txt",
+   "q": "Compte du résultat de l'exercice quand c'est une perte (PCG)",
+   "r": "129"
+  },
+  {
+   "t": "txt",
+   "q": "Compte du matériel de bureau et informatique (PCG)",
+   "r": "2183",
+   "n": "Belgique : 24 Mobilier et matériel roulant."
+  },
+  {
+   "t": "txt",
+   "q": "Compte du matériel de transport (PCG)",
+   "r": "2182"
+  },
+  {
+   "t": "txt",
+   "q": "Compte des terrains (PCG)",
+   "r": "211",
+   "n": "Belgique : 22 Terrains et constructions."
+  },
+  {
+   "t": "txt",
+   "q": "Compte des logiciels, brevets et licences (PCG)",
+   "r": "205"
+  },
+  {
+   "t": "txt",
+   "q": "Compte des amortissements des immobilisations (PCG, deux chiffres)",
+   "r": "28"
+  },
+  {
+   "t": "txt",
+   "q": "Compte des stocks de marchandises (PCG)",
+   "r": "37",
+   "n": "Belgique : 34."
+  },
+  {
+   "t": "qcm",
+   "q": "Un emprunt bancaire sur 5 ans en Belgique va d'abord en…",
+   "c": [
+    "173, dettes à plus d'un an envers des établissements de crédit",
+    "164",
+    "401",
+    "550"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Quel compte belge correspond au compte français 101 ?",
+   "c": [
+    "100",
+    "101",
+    "130",
+    "140"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Une voiture de 30 000 € est amortie sur 5 ans (linéaire). Dotation annuelle ?",
+   "r": 6000.0,
+   "calc": "30000/5",
+   "u": "€"
+  }
+ ]
+}

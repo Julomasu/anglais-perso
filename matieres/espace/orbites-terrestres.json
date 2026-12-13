@@ -1,0 +1,120 @@
+{
+ "nom": "Orbites terrestres : LEO, MEO, GEO, héliosynchrone",
+ "niveau": "Ingénieur",
+ "cours": "## La carte des orbites\n| Orbite | Altitude | Période | Usages |\n|---|---|---|---|\n| Basse (LEO) | 160 à 2 000 km | 88 à 127 min | ISS, observation, constellations internet |\n| Moyenne (MEO) | 2 000 à 35 786 km | 2 à 24 h | navigation (GPS, Galileo à ~20 000-23 000 km) |\n| Géostationnaire (GEO) | 35 786 km | 23 h 56 min | télécoms, météo |\n| Très elliptique (HEO) | périgée bas, apogée haut | 12 h (Molniya) | couverture des hautes latitudes |\n\nEn dessous de 160 km environ, la traînée fait retomber un satellite en quelques jours.\n\n## La Terre n'est pas une sphère : J2\nLa rotation a renflé la Terre à l'équateur : le rayon équatorial dépasse le rayon polaire de 21 km. Ce bourrelet ajoute au champ de gravité un terme dont le coefficient, $J_2 = 1,083 × 10^{-3}$, est la principale perturbation en orbite basse. Ses deux effets séculaires :\n- **la précession des nœuds** : le plan de l'orbite tourne autour de l'axe terrestre,\n$$dΩ/dt = -(3/2) n J_2 (R/p)^2 cos i$$\nvers l'ouest pour une orbite prograde, vers l'est pour une orbite rétrograde ;\n- **la rotation de la ligne des apsides** (le périgée tourne dans le plan), qui s'annule à l'**inclinaison critique** de 63,4°.\n\n## L'orbite héliosynchrone\nOn choisit l'inclinaison (légèrement rétrograde, autour de 97-99°) pour que le plan de l'orbite tourne exactement d'un tour par an, soit 0,9856° par jour, comme la direction du Soleil. Le satellite survole alors chaque lieu **à la même heure solaire locale**, avec un éclairage comparable d'un passage à l'autre. C'est l'orbite standard de l'observation de la Terre (Sentinel-2 passe vers 10 h 30 locale). À 700 km, elle impose $i$ ≈ 98,2°.\n\n## L'orbite Molniya\nLes Soviétiques ne pouvaient pas couvrir le Grand Nord avec des satellites géostationnaires, vus trop bas sur l'horizon. Solution : une orbite très elliptique de 12 h, inclinée à 63,4° pour que J2 ne fasse pas dériver l'apogée. Le satellite passe 8 heures par tour quasi immobile au-dessus de l'hémisphère nord.\n\n## L'orbite géostationnaire en pratique\nTrois satellites suffisent à couvrir toute la Terre sauf les pôles. Le prix : la latence. Un signal sol → satellite → sol parcourt au moins 71 600 km, soit près d'un quart de seconde. Les constellations en orbite basse (quelques centaines de km) ramènent la latence à quelques dizaines de millisecondes, au prix de milliers de satellites. Le maintien à poste en GEO coûte environ 50 m/s par an, surtout pour contrer l'inclinaison que créent la Lune et le Soleil.\n\n## Traînée et durée de vie\nLa haute atmosphère, dont la densité varie fortement avec l'activité solaire, freine les satellites bas. L'ISS perd en moyenne de l'ordre de 2 km d'altitude par mois et doit être « remontée » régulièrement. Paradoxe : la traînée fait **accélérer** un satellite, car en descendant il passe sur une orbite plus basse, donc plus rapide.\n\n## Les débris\nPlus de 30 000 objets de plus de 10 cm sont suivis, et l'on estime à plus d'un million les débris de plus de 1 cm. À 10 km/s, un éclat de 1 cm frappe comme un objet lourd lancé à grande vitesse. Le **syndrome de Kessler** désigne une réaction en chaîne de collisions qui rendrait certaines orbites inutilisables. Les règles actuelles imposent de désorbiter un satellite en fin de vie (la France l'impose par sa loi sur les opérations spatiales).\n\n> À retenir : J2 fait tourner les nœuds ; l'héliosynchrone exploite cette rotation ; 63,4° fige l'apogée ; la GEO est à 35 786 km.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Inclinaison héliosynchrone à 700 km d'altitude (R = 6 378 km, J2 = $1,0826 × 10^{-3}$, μ = 398 600 km³/s², orbite circulaire), en degrés",
+   "r": 98.19,
+   "calc": "deg(acos(-2*pi/(365.2422*86400)/(1.5*sqrt(398600/7078**3)*1.0826e-3*(6378/7078)**2)))",
+   "u": "°",
+   "tol": 0.005
+  },
+  {
+   "t": "qcm",
+   "q": "Une orbite héliosynchrone sert surtout à…",
+   "c": [
+    "survoler chaque lieu à la même heure solaire locale",
+    "rester au-dessus d'un même point",
+    "éviter les ceintures de radiations",
+    "économiser du carburant au lancement"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les orbites Molniya sont-elles inclinées à 63,4° ?",
+   "c": [
+    "À cette inclinaison, J2 ne fait pas tourner le périgée : l'apogée reste au-dessus du Nord",
+    "C'est la latitude de Moscou",
+    "Pour être héliosynchrones",
+    "Pour éviter la Lune"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Temps pour un signal sol → satellite géostationnaire → sol, à la verticale (35 786 km), en ms",
+   "r": 238.7,
+   "calc": "2*35786e3/2.998e8*1000",
+   "u": "ms"
+  },
+  {
+   "t": "num",
+   "q": "Demi-grand axe d'une orbite de période 43 082 s, celle du GPS (km)",
+   "r": 26560.0,
+   "calc": "cbrt(398600*43082**2/(4*pi**2))",
+   "u": "km"
+  },
+  {
+   "t": "qcm",
+   "q": "Le coefficient J2 représente…",
+   "c": [
+    "l'aplatissement de la Terre, principale perturbation en orbite basse",
+    "la deuxième loi de Kepler",
+    "l'attraction de Jupiter",
+    "la pression de radiation solaire"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Sur une orbite prograde (i < 90°), J2 fait dériver le nœud ascendant…",
+   "c": [
+    "vers l'ouest (Ω diminue)",
+    "vers l'est (Ω augmente)",
+    "nulle part",
+    "alternativement à l'est et à l'ouest sans dérive"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le syndrome de Kessler désigne…",
+   "c": [
+    "une cascade de collisions entre débris rendant une orbite inutilisable",
+    "une maladie des astronautes",
+    "la dérive d'un satellite géostationnaire",
+    "une perte de signal au-dessus de l'Atlantique sud"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Distance à l'horizon (le long de la ligne de visée) depuis 500 km d'altitude, avec R = 6 371 km",
+   "r": 2573.0,
+   "calc": "sqrt((6371+500)**2-6371**2)",
+   "u": "km"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi faut-il régulièrement remonter l'ISS ?",
+   "c": [
+    "La traînée de la haute atmosphère fait baisser son orbite",
+    "La Lune l'attire vers le haut",
+    "Ses panneaux solaires la poussent vers le bas",
+    "J2 la fait descendre"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Combien de satellites géostationnaires suffisent pour couvrir la Terre hors régions polaires ?",
+   "c": [
+    "3",
+    "1",
+    "12",
+    "24"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Vitesse de rotation du plan d'une orbite héliosynchrone, en degrés par jour",
+   "r": 0.9856,
+   "calc": "360/365.2422",
+   "u": "°/j"
+  }
+ ]
+}

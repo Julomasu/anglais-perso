@@ -1,0 +1,109 @@
+{
+ "nom": "Tiers et trésorerie : clients, fournisseurs, TVA, banque",
+ "niveau": "Débutant",
+ "cours": "## Les tiers (classe 4)\nCe sont les comptes des personnes avec qui l'entreprise a des créances ou des dettes à court terme.\n\n| France | Intitulé | Belgique |\n|---|---|---|\n| 401 | Fournisseurs | 440 Fournisseurs |\n| 404 | Fournisseurs d'immobilisations | 440 (ou sous-compte dédié) |\n| 411 | Clients | 400 Clients |\n| 421 | Personnel – rémunérations dues | 455 Rémunérations |\n| 431 | Sécurité sociale (URSSAF) | 454 Office national de sécurité sociale (ONSS) |\n| 44566 | TVA déductible sur autres biens et services | 411 TVA à récupérer |\n| 44562 | TVA déductible sur immobilisations | 411 |\n| 44571 | TVA collectée | 451 TVA à payer |\n| 44551 | TVA à décaisser | 451 |\n\n**Le piège : 411 et 400.** En France, 411 = clients. En Belgique, 411 = TVA à récupérer, et les clients sont en **400**. De même, les fournisseurs passent de **401** (France) à **440** (Belgique). C'est l'erreur classique quand on travaille des deux côtés de la frontière.\n\n## Le mécanisme de la TVA\nL'entreprise collecte la TVA sur ses ventes (dette envers l'État) et récupère celle payée sur ses achats (créance sur l'État). Elle ne reverse que la différence.\n- Sur une vente : on crédite **44571** TVA collectée.\n- Sur un achat : on débite **44566** TVA déductible (ou **44562** pour une immobilisation).\n- À la déclaration : TVA collectée − TVA déductible = **TVA à décaisser (44551)** si c'est positif, crédit de TVA sinon.\n\nTaux en France : 20 % (normal), 10 %, 5,5 % et 2,1 %. En Belgique : 21 %, 12 % et 6 %.\n\n## La trésorerie (classe 5)\n| France | Intitulé | Belgique |\n|---|---|---|\n| 512 | Banque | 550 Établissements de crédit – comptes courants |\n| 530 | Caisse | 570 Caisses – espèces |\n\n## Débit et crédit, sans s'embrouiller\nChaque compte a deux colonnes : **débit** à gauche, **crédit** à droite. Une règle suffit pour démarrer :\n- un compte d'**actif** (banque, client, stock, immobilisation) **augmente au débit** ;\n- un compte de **passif** (fournisseur, emprunt, capital, TVA collectée) **augmente au crédit** ;\n- une **charge** s'enregistre au débit, un **produit** au crédit.\n\nLe vocabulaire bancaire est inversé : quand votre relevé dit « crédit », c'est que la banque vous doit de l'argent, donc pour la banque c'est une dette. Pour votre comptabilité, l'argent sur votre compte (512) est un actif : il est au débit.\n\n> À retenir : 401 fournisseurs, 411 clients, 421 salaires, 431 URSSAF, 44566 TVA déductible, 44571 TVA collectée, 512 banque, 530 caisse. Belgique : 400 clients, 440 fournisseurs, 550 banque.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Compte « Fournisseurs » dans le PCG",
+   "r": "401",
+   "n": "Belgique : 440."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Clients » dans le PCG",
+   "r": "411",
+   "n": "Attention : en Belgique, les clients sont en 400 et le 411 est la TVA à récupérer."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Banque » dans le PCG",
+   "r": "512",
+   "n": "Belgique : 550."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Caisse » dans le PCG",
+   "r": "530",
+   "n": "Belgique : 570."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « TVA collectée » dans le PCG",
+   "r": "44571",
+   "n": "Belgique : 451 TVA à payer."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « TVA déductible sur autres biens et services » dans le PCG",
+   "r": "44566",
+   "n": "Belgique : 411 TVA à récupérer."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « TVA déductible sur immobilisations » dans le PCG",
+   "r": "44562"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « TVA à décaisser » dans le PCG",
+   "r": "44551"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Personnel – rémunérations dues » dans le PCG",
+   "r": "421"
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Sécurité sociale » (URSSAF) dans le PCG",
+   "r": "431",
+   "n": "Belgique : 454 ONSS."
+  },
+  {
+   "t": "txt",
+   "q": "Compte « Fournisseurs d'immobilisations » dans le PCG",
+   "r": "404"
+  },
+  {
+   "t": "qcm",
+   "q": "En Belgique, le compte 411 correspond à…",
+   "c": [
+    "la TVA à récupérer",
+    "les clients",
+    "les fournisseurs",
+    "la banque"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En Belgique, les clients sont au compte…",
+   "c": [
+    "400",
+    "411",
+    "440",
+    "550"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Un compte d'actif, comme la banque, augmente…",
+   "c": [
+    "au débit",
+    "au crédit",
+    "ni l'un ni l'autre",
+    "selon le mois"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Ventes : 10 000 € HT à 20 %. Achats : 6 000 € HT à 20 %. TVA à décaisser ?",
+   "r": 800.0,
+   "calc": "10000*0.2-6000*0.2",
+   "u": "€"
+  }
+ ]
+}

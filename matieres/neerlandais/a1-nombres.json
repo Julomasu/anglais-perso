@@ -1,0 +1,112 @@
+{
+ "nom": "Nombres, heure et jours",
+ "niveau": "A1",
+ "cours": "## Compter\n| 1 een | 2 twee | 3 drie | 4 vier | 5 vijf |\n|---|---|---|---|---|\n| 6 zes | 7 zeven | 8 acht | 9 negen | 10 tien |\n| 11 elf | 12 twaalf | 13 dertien | 14 veertien | 15 vijftien |\n| 16 zestien | 17 zeventien | 18 achttien | 19 negentien | 20 twintig |\n\nDizaines : *dertig* (30), *veertig* (40), *vijftig*, *zestig*, *zeventig*, *tachtig* (80), *negentig*, *honderd* (100), *duizend* (1 000).\n\nComme en allemand, **l'unité vient avant la dizaine**, reliée par *en* : 21 = *eenentwintig* (« un-et-vingt »), 45 = *vijfenveertig*. Après une voyelle *e*, on met un tréma : 22 = *tweeëntwintig*.\n\n## L'heure\n- *Hoe laat is het?* (quelle heure est-il ?) — *Het is acht uur.*\n- *kwart over twee* = 2 h 15 ; *kwart voor drie* = 2 h 45.\n- **Attention** : *half drie* = **2 h 30** (« la moitié vers trois »), pas 3 h 30.\n- *tien over drie* = 3 h 10 ; *vijf voor half vier* = 3 h 25.\n\n## Les jours\n*maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag* (sans majuscule). « Lundi » se dit *maandag* ou *op maandag* ; « le lundi » (habitude) : *'s maandags*.\n\n## Le verbe en deuxième position\n*Maandag werk ik.* Si la phrase commence par autre chose que le sujet (ici, le jour), le verbe reste en **deuxième position** et le sujet passe derrière. C'est la règle la plus importante du néerlandais ; on la retrouve partout.\n\n> À retenir : unité + *en* + dizaine ; *half drie* = 2 h 30 ; verbe toujours en 2e position.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Écris en lettres : 21",
+   "r": "eenentwintig"
+  },
+  {
+   "t": "txt",
+   "q": "Écris en lettres : 45",
+   "r": "vijfenveertig"
+  },
+  {
+   "t": "txt",
+   "q": "Écris en lettres : 80",
+   "r": "tachtig"
+  },
+  {
+   "t": "txt",
+   "q": "Écris en lettres : 13",
+   "r": "dertien"
+  },
+  {
+   "t": "qcm",
+   "q": "« half vier » signifie…",
+   "c": [
+    "3 h 30",
+    "4 h 30",
+    "4 h 15",
+    "3 h 45"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« kwart voor zes » signifie…",
+   "c": [
+    "5 h 45",
+    "6 h 15",
+    "5 h 15",
+    "6 h 45"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Quelle heure est-il ?",
+   "r": "Hoe laat is het?"
+  },
+  {
+   "t": "trad",
+   "fr": "Il est huit heures.",
+   "r": "Het is acht uur."
+  },
+  {
+   "t": "trad",
+   "fr": "Il est deux heures et quart.",
+   "r": "Het is kwart over twee."
+  },
+  {
+   "t": "trad",
+   "fr": "Lundi, je travaille.",
+   "r": "Maandag werk ik.",
+   "ok": [
+    "(Maandag|Op maandag) werk ik",
+    "Ik werk [op ]maandag"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le week-end, je fais du sport.",
+   "r": "In het weekend sport ik.",
+   "ok": [
+    "In het weekend (sport ik|doe ik aan sport)",
+    "Ik (sport|doe aan sport) in het weekend",
+    "Ik doe in het weekend aan sport"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Quel jour vient après « dinsdag » ?",
+   "r": "woensdag"
+  },
+  {
+   "t": "txt",
+   "q": "Comment dit-on « dimanche » ?",
+   "r": "zondag"
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai vingt-deux ans.",
+   "r": "Ik ben tweeëntwintig jaar.",
+   "ok": [
+    "Ik ben (tweeëntwintig|22)[ jaar][ oud]"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on 1 000 ?",
+   "c": [
+    "duizend",
+    "honderd",
+    "miljoen",
+    "tienduizend"
+   ],
+   "r": 0
+  }
+ ]
+}

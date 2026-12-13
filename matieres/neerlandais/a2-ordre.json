@@ -1,0 +1,123 @@
+{
+ "nom": "L'ordre des mots",
+ "niveau": "A2",
+ "cours": "## Règle 1 : le verbe conjugué en deuxième position\nDans une phrase principale, le verbe conjugué occupe **toujours la 2e place**. Si on commence par autre chose que le sujet, le sujet passe derrière le verbe (inversion) :\n- *Ik ga morgen naar Gent.*\n- *Morgen ga ik naar Gent.*\n\n## Règle 2 : les autres verbes à la fin\nInfinitifs et participes vont **en fin de phrase** : *Ik heb gisteren een boek gelezen. Ik wil morgen naar Gent gaan.*\n\n## Règle 3 : dans une subordonnée, tous les verbes à la fin\nAprès *dat* (que), *omdat* (parce que), *als* (si, quand), *wanneer* (quand), *terwijl* (pendant que), *hoewel* (bien que), *of* (si, interrogation indirecte), le verbe conjugué part **à la fin** :\n- *Ik denk dat hij morgen **komt**.*\n- *Ik blijf thuis omdat ik ziek **ben**.*\n- *Ik weet niet of hij **komt**.*\nSi la subordonnée vient en premier, la principale commence par son verbe : *Als het regent, **neem** ik de bus.*\n\n**Want** (car) est une conjonction de coordination : elle ne change rien à l'ordre. *Ik blijf thuis, want ik **ben** ziek.*\n\n## Les verbes séparables\nBeaucoup de verbes ont une particule accentuée : *opbellen* (téléphoner), *opstaan* (se lever), *aankomen* (arriver), *meenemen* (emporter), *uitgaan* (sortir).\n- Conjugués en phrase principale, ils se séparent et la particule va à la fin : *Ik **bel** je morgen **op**.*\n- À l'infinitif ou en fin de subordonnée, ils se recollent : *Ik wil je **opbellen**. … omdat ik je **opbel**.*\n- Au participe, *ge-* se glisse au milieu : *opgebeld, aangekomen, meegenomen.*\n\n> À retenir : verbe conjugué en 2e position ; infinitifs et participes à la fin ; subordonnée = tout à la fin ; *want* ne change rien ; *ik bel je op*.",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Demain, je vais à Gand.",
+   "r": "Morgen ga ik naar Gent."
+  },
+  {
+   "t": "trad",
+   "fr": "Je pense qu'il vient demain.",
+   "r": "Ik denk dat hij morgen komt."
+  },
+  {
+   "t": "trad",
+   "fr": "Je reste à la maison parce que je suis malade. (avec « omdat »)",
+   "r": "Ik blijf thuis omdat ik ziek ben."
+  },
+  {
+   "t": "trad",
+   "fr": "Je reste à la maison, car je suis malade. (avec « want »)",
+   "r": "Ik blijf thuis, want ik ben ziek."
+  },
+  {
+   "t": "trad",
+   "fr": "Je t'appelle demain. (opbellen)",
+   "r": "Ik bel je morgen op.",
+   "ok": [
+    "Ik bel (je|jou) morgen op",
+    "Morgen bel ik (je|jou) op"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je me lève à sept heures. (opstaan)",
+   "r": "Ik sta om zeven uur op.",
+   "ok": [
+    "Ik sta om zeven uur op",
+    "Om zeven uur sta ik op"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le train arrive à dix heures. (aankomen)",
+   "r": "De trein komt om tien uur aan."
+  },
+  {
+   "t": "trad",
+   "fr": "Prends ton parapluie ! (meenemen)",
+   "r": "Neem je paraplu mee!",
+   "ok": [
+    "Neem (je|jouw) paraplu mee"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je sais qu'elle a raison.",
+   "r": "Ik weet dat ze gelijk heeft.",
+   "ok": [
+    "Ik weet dat (ze|zij) gelijk heeft"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quand il pleut, je prends le bus.",
+   "r": "Als het regent, neem ik de bus.",
+   "ok": [
+    "(Als|Wanneer) het regent[,] neem ik de bus"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Dans une phrase principale, le verbe conjugué est…",
+   "c": [
+    "toujours en deuxième position",
+    "toujours en première position",
+    "toujours à la fin",
+    "à une place libre"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Après « omdat », le verbe conjugué va…",
+   "c": [
+    "à la fin de la subordonnée",
+    "en deuxième position",
+    "en première position",
+    "juste après omdat"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correcte ?",
+   "c": [
+    "Gisteren heb ik een boek gelezen.",
+    "Gisteren ik heb een boek gelezen.",
+    "Gisteren heb ik gelezen een boek.",
+    "Ik gisteren heb een boek gelezen."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Participe passé de « opbellen »",
+   "c": [
+    "opgebeld",
+    "geopbeld",
+    "opbelgd",
+    "gebeld op"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne sais pas s'il vient.",
+   "r": "Ik weet niet of hij komt."
+  }
+ ]
+}

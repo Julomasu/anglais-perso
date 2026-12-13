@@ -1,0 +1,110 @@
+{
+ "nom": "Manœuvres orbitales : Hohmann, plan, Oberth",
+ "niveau": "Ingénieur",
+ "cours": "## L'hypothèse impulsionnelle\nUn moteur chimique change la vitesse en quelques minutes, contre des heures pour l'orbite. On modélise donc une manœuvre comme un saut instantané de vitesse, $Δv$, sans changement de position. Cette hypothèse est excellente pour la propulsion chimique, fausse pour l'électrique (voir la fin).\n\n## Le transfert de Hohmann\nPour passer d'une orbite circulaire de rayon $r_1$ à une autre de rayon $r_2$ (même plan), le transfert le plus économique à deux impulsions (Hohmann, 1925) utilise une ellipse tangente aux deux cercles, de demi-grand axe $a_t = (r_1 + r_2)/2$.\n$$Δv_1 = sqrt(μ/r_1) (sqrt(2r_2/(r_1+r_2)) - 1)$$\n$$Δv_2 = sqrt(μ/r_2) (1 - sqrt(2r_1/(r_1+r_2)))$$\nLa durée du transfert est une demi-période de l'ellipse : $t = π sqrt(a_t^3/μ)$.\n\nExemple : de l'orbite basse à 300 km à l'orbite géostationnaire, $Δv_1$ ≈ 2,43 km/s, $Δv_2$ ≈ 1,47 km/s, soit 3,89 km/s en 5 h 16 min (sans compter le changement de plan).\n\n## Le bi-elliptique\nParadoxalement, monter **plus haut** que la cible, puis redescendre, peut coûter moins cher. Le transfert bi-elliptique (trois impulsions) bat Hohmann dès que $r_2/r_1$ dépasse 11,94 selon le choix du point intermédiaire, et toujours au-delà de 15,58. Il est en revanche bien plus long.\n\n## Changer de plan, la manœuvre chère\nFaire tourner le plan de l'orbite d'un angle $Δi$ à vitesse constante coûte\n$$Δv = 2 v sin(Δi/2)$$\nEn orbite basse, tourner de 28,5° coûte 3,8 km/s : presque autant que monter en géostationnaire. Deux règles en découlent :\n- **changer de plan là où la vitesse est faible**, donc à l'apogée ;\n- **combiner** le changement de plan avec une autre impulsion. Par le théorème d'Al-Kashi, $Δv = sqrt(v_1^2 + v_2^2 - 2 v_1 v_2 cos Δi)$, bien moins que la somme des deux manœuvres séparées.\n\nC'est pourquoi la latitude du port spatial compte tant : un satellite lancé depuis Kourou (5° N) arrive presque dans le plan équatorial, alors qu'un lancement depuis Cap Canaveral (28,5° N) laisse 28,5° d'inclinaison à corriger, qui coûtent des centaines de m/s en plus.\n\n## L'effet Oberth\nLe gain d'énergie spécifique produit par un $Δv$ appliqué à la vitesse $v$ vaut\n$$Δε = v Δv + Δv^2/2$$\nIl est d'autant plus grand que $v$ est grande. Il faut donc pousser **là où l'on va vite** : au périgée, au fond d'un puits de gravité. C'est pour cela qu'une sonde vers les planètes géantes s'échappe depuis l'orbite basse plutôt que depuis une orbite haute, et qu'on peut même plonger vers le Soleil pour y allumer le moteur (*Oberth solaire*).\n\n## Phasage et rendez-vous\nPour rejoindre une station, il faut le bon endroit **et** le bon moment. On ajuste la période de son orbite (un peu plus basse = un peu plus rapide) pour rattraper la cible : c'est le phasage. Les capsules modernes rejoignent l'ISS entre 3 h et 2 jours après le lancement, selon la stratégie choisie.\n\n## Faible poussée\nAvec la propulsion électrique, la poussée dure des mois et l'orbite spirale lentement. Pour une spirale entre deux orbites circulaires coplanaires, le Δv vaut simplement la différence des vitesses circulaires : $|v_1 - v_2|$. C'est plus que Hohmann, mais avec une Isp dix fois meilleure, la masse d'ergols reste bien plus faible.\n\n> À retenir : Hohmann = deux impulsions tangentes. Changer de plan coûte $2 v sin(Δi/2)$ : à faire à l'apogée et combiné. Oberth : pousser là où on va vite.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Hohmann de 6 678 km à 42 164 km (rayons) : première impulsion ? (μ = 398 600 km³/s²)",
+   "r": 2.426,
+   "calc": "sqrt(398600/6678)*(sqrt(2*42164/(6678+42164))-1)",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Hohmann de 6 678 km à 42 164 km (rayons) : seconde impulsion ? (μ = 398 600 km³/s²)",
+   "r": 1.467,
+   "calc": "sqrt(398600/42164)*(1-sqrt(2*6678/(6678+42164)))",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Durée d'un Hohmann de 6 678 km à 42 164 km (rayons), en heures (μ = 398 600 km³/s²)",
+   "r": 5.275,
+   "calc": "pi*sqrt(((6678+42164)/2)**3/398600)/3600",
+   "u": "h"
+  },
+  {
+   "t": "num",
+   "q": "Changement de plan pur de 28,5° en orbite géostationnaire (v = 3,075 km/s)",
+   "r": 1.514,
+   "calc": "2*3.075*sin(rad(28.5/2))",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Changement de plan pur de 28,5° en orbite basse (v = 7,73 km/s)",
+   "r": 3.806,
+   "calc": "2*7.73*sin(rad(28.5/2))",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Circularisation et rotation de 28,5° combinées à l'apogée de la GTO (de 1,608 à 3,075 km/s)",
+   "r": 1.83,
+   "calc": "sqrt(1.608**2+3.075**2-2*1.608*3.075*cos(rad(28.5)))",
+   "u": "km/s",
+   "n": "Environ 1,83 km/s, contre 2,98 km/s pour les deux manœuvres séparées."
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi faire le changement de plan à l'apogée ?",
+   "c": [
+    "La vitesse y est la plus faible, donc la faire tourner coûte moins",
+    "La gravité y est nulle",
+    "Le satellite y est plus léger",
+    "L'atmosphère y freine moins"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "L'effet Oberth dit qu'une poussée est plus efficace…",
+   "c": [
+    "là où la vitesse est grande, au fond du puits de gravité",
+    "là où la vitesse est faible",
+    "loin de toute planète",
+    "seulement en orbite circulaire"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Le transfert bi-elliptique bat Hohmann quand…",
+   "c": [
+    "le rapport des rayons dépasse environ 12 (toujours au-delà de 15,6)",
+    "les deux orbites sont proches",
+    "on doit aussi changer de plan",
+    "jamais"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Effet Oberth : Δv = 1 km/s appliqué à 10 km/s. Gain d'énergie spécifique (km²/s²) ?",
+   "r": 10.5,
+   "calc": "10*1+1**2/2",
+   "u": "km²/s²",
+   "n": "Le même Δv appliqué à 1 km/s ne donnerait que 1,5 km²/s²."
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi lancer vers l'orbite géostationnaire depuis Kourou plutôt que depuis Cap Canaveral ?",
+   "c": [
+    "Il reste beaucoup moins d'inclinaison à annuler (5° contre 28,5°)",
+    "Il y a moins de vent",
+    "La gravité est plus faible en Guyane",
+    "C'est imposé par les traités"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Spirale électrique de 7,73 à 3,075 km/s de vitesse circulaire : Δv requis ?",
+   "r": 4.655,
+   "calc": "7.73-3.075",
+   "u": "km/s",
+   "n": "Plus que Hohmann (3,9 km/s), mais avec une Isp de 1 500 à 3 000 s."
+  }
+ ]
+}

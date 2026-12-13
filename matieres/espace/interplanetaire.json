@@ -1,0 +1,107 @@
+{
+ "nom": "Voyages interplanétaires",
+ "niveau": "Ingénieur",
+ "cours": "## Les coniques raccordées\nLe problème à $N$ corps n'a pas de solution générale. La méthode des **coniques raccordées** découpe le voyage en tronçons où un seul astre domine :\n1. départ : hyperbole autour de la Terre ;\n2. croisière : ellipse autour du Soleil ;\n3. arrivée : hyperbole autour de la planète cible.\nOn raccorde les vitesses à la frontière de la **sphère d'influence**, de rayon $r_{SOI} = a (m/M)^{2/5}$ : environ 925 000 km pour la Terre. Les trajectoires réelles se calculent ensuite par intégration numérique, mais les coniques raccordées donnent le bon ordre de grandeur en quelques lignes.\n\n## Terre → Mars par Hohmann\nL'ellipse de transfert va de 1 UA à 1,524 UA.\n- La Terre file à 29,78 km/s ; au périhélie du transfert, il faut 32,7 km/s : la sonde doit sortir de la sphère d'influence terrestre avec $v_∞$ ≈ 2,9 km/s, dans le sens du mouvement de la Terre.\n- Depuis une orbite basse à 300 km, cela coûte $sqrt(v_∞^2 + 2μ/r) - sqrt(μ/r)$ ≈ 3,6 km/s.\n- Le voyage dure une demi-ellipse : environ 259 jours.\n- À l'arrivée, la sonde va moins vite que Mars, qui la « rattrape » avec $v_∞$ ≈ 2,6 km/s.\n\n## Les fenêtres de tir\nMars doit être au rendez-vous à l'arrivée : la configuration Terre-Mars favorable se répète tous les **26 mois** environ, la période synodique $1/(1/T_1 - 1/T_2)$. D'où les grappes de missions martiennes lancées la même année. Les trajectoires réelles ne sont pas exactement des Hohmann : on trace des « porkchop plots » (C3 de départ et $v_∞$ d'arrivée en fonction des dates) pour choisir le meilleur compromis.\n\n## L'assistance gravitationnelle\nDans le repère de la planète, un survol est une hyperbole : la sonde repart avec la **même** vitesse $v_∞$, seulement déviée d'un angle $δ$ tel que\n$$sin(δ/2) = 1/e$$  $$e = 1 + r_p v_∞^2/μ$$\nMais dans le repère du Soleil, on ajoute la vitesse de la planète : en changeant la direction de $v_∞$, la sonde gagne (ou perd) jusqu'à $2 v_∞ sin(δ/2)$. La planète, elle, perd une quantité d'énergie imperceptible. Voyager 2 a enchaîné Jupiter, Saturne, Uranus et Neptune ; Cassini a utilisé Vénus deux fois, la Terre puis Jupiter pour atteindre Saturne.\n\n## Les points de Lagrange\nDans le système Soleil-Terre, cinq points permettent à un petit corps de rester fixe par rapport aux deux autres.\n- **L1** et **L2**, sur l'axe Soleil-Terre, à environ 1,5 million de km de la Terre ($r ≈ a (m/3M)^{1/3}$). Ils sont instables : il faut corriger l'orbite régulièrement. SOHO observe le Soleil depuis L1 ; JWST et Gaia sont en orbite autour de L2, où Soleil, Terre et Lune restent du même côté.\n- **L3**, derrière le Soleil, sans intérêt pratique.\n- **L4** et **L5**, à 60° devant et derrière la planète, stables quand la masse principale dépasse 25 fois celle de la secondaire. Les astéroïdes troyens de Jupiter s'y accumulent.\n\n## Au-delà : énergie et temps\nAtteindre Pluton directement (New Horizons) a demandé le plus fort C3 jamais fourni par un lanceur (≈ 158 km²/s²) et une assistance de Jupiter. Aller vers le Soleil est paradoxalement très coûteux : il faut annuler les 30 km/s de la Terre. Parker Solar Probe y parvient avec sept survols de Vénus.\n\n> À retenir : coniques raccordées, $v_∞$ et C3 ; Hohmann Terre-Mars ≈ 259 jours, fenêtres tous les 26 mois ; une assistance garde $|v_∞|$ et en change la direction.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Hohmann Terre → Mars : $v_∞$ de départ ? (μ⊙ = $1,32712 × 10^{11}$ km³/s², 1 UA = $1,496 × 10^{8}$ km, Mars à 1,524 UA)",
+   "r": 2.946,
+   "calc": "sqrt(1.32712e11*(2/1.496e8-2/(1.496e8*2.524)))-sqrt(1.32712e11/1.496e8)",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Durée d'un Hohmann Terre → Mars (1 → 1,524 UA), en jours (μ⊙ = $1,32712 × 10^{11}$ km³/s², 1 UA = $1,496 × 10^{8}$ km)",
+   "r": 258.9,
+   "calc": "pi*sqrt((1.496e8*2.524/2)**3/1.32712e11)/86400",
+   "u": "j"
+  },
+  {
+   "t": "num",
+   "q": "Période synodique Terre-Mars en jours (Mars : 1,881 an)",
+   "r": 779.8,
+   "calc": "365.25/(1-1/1.881)",
+   "u": "j"
+  },
+  {
+   "t": "num",
+   "q": "Δv depuis une orbite basse de 6 678 km de rayon pour obtenir $v_∞$ = 2,96 km/s (μ = 398 600 km³/s²)",
+   "r": 3.594,
+   "calc": "sqrt(2.96**2+2*398600/6678)-sqrt(398600/6678)",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Rayon de la sphère d'influence de la Terre (km). Masses : Terre $5,972 × 10^{24}$ kg, Soleil $1,989 × 10^{30}$ kg",
+   "r": 924500.0,
+   "calc": "1.496e8*(5.972e24/1.989e30)**0.4",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Distance Terre-L2 en km, par $a (m/3M)^{1/3}$",
+   "r": 1496000.0,
+   "calc": "1.496e8*(5.972e24/(3*1.989e30))**(1/3)",
+   "u": "km"
+  },
+  {
+   "t": "qcm",
+   "q": "Lors d'une assistance gravitationnelle, dans le repère de la planète…",
+   "c": [
+    "$v_∞$ garde la même norme, seule sa direction change",
+    "la sonde gagne de l'énergie par rapport à la planète",
+    "la sonde perd toujours de la vitesse",
+    "la sonde s'arrête au périapse"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Survol de Jupiter (μ = $1,267 × 10^{8}$ km³/s²) avec $v_∞$ = 10 km/s et un périapse de 357 460 km. Angle de déviation δ (degrés) ?",
+   "r": 102.5,
+   "calc": "deg(2*asin(1/(1+357460*10**2/1.26687e8)))",
+   "u": "°"
+  },
+  {
+   "t": "num",
+   "q": "Survol de Jupiter avec $v_∞$ = 10 km/s, périapse 357 460 km (μ = $1,267 × 10^{8}$ km³/s²) : gain de vitesse héliocentrique maximal $2 v_∞ sin(δ/2)$",
+   "r": 15.6,
+   "calc": "2*10/(1+357460*10**2/1.26687e8)",
+   "u": "km/s"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi JWST est-il en orbite autour de L2 ?",
+   "c": [
+    "Soleil, Terre et Lune restent du même côté : un seul pare-soleil suffit pour rester très froid",
+    "Il n'y a aucune gravité en L2",
+    "C'est plus proche que l'orbite géostationnaire",
+    "Aucune correction d'orbite n'y est jamais nécessaire"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "La méthode des coniques raccordées consiste à…",
+   "c": [
+    "découper le trajet en tronçons où un seul astre attire, et raccorder les vitesses aux sphères d'influence",
+    "résoudre exactement le problème à trois corps",
+    "ne tenir compte que du Soleil",
+    "utiliser uniquement des paraboles"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Les points L4 et L5…",
+   "c": [
+    "sont stables si le rapport de masses est suffisant, comme pour les troyens de Jupiter",
+    "sont instables comme L1 et L2",
+    "sont situés entre la Terre et la Lune",
+    "n'existent pas dans le système Soleil-Terre"
+   ],
+   "r": 0
+  }
+ ]
+}

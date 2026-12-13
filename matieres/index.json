@@ -1,0 +1,46 @@
+{
+  "matieres": [
+    {
+      "id": "espace",
+      "nom": "Espace et univers",
+      "description": "Du bac au niveau ingénieur : mécanique orbitale, ingénierie spatiale, astrophysique, relativité et cosmologie.",
+      "parties": [
+        { "nom": "Fondations", "modules": ["outils", "newton", "kepler"] },
+        { "nom": "Mécanique orbitale", "modules": ["coniques", "vis-viva", "tsiolkovsky", "manoeuvres", "orbites-terrestres", "interplanetaire"] },
+        { "nom": "Ingénierie spatiale", "modules": ["propulsion", "rentree", "satellite", "telecom"] },
+        { "nom": "Astrophysique", "modules": ["rayonnement", "etoiles", "exoplanetes"] },
+        { "nom": "Relativité et cosmologie", "modules": ["relativite-restreinte", "relativite-generale", "cosmologie", "univers-primordial"] }
+      ]
+    },
+    {
+      "id": "compta",
+      "nom": "Comptes du grand livre",
+      "description": "Les comptes du plan comptable général français, comparés au plan comptable belge (PCMN).",
+      "parties": [
+        { "nom": "Les bases", "modules": ["classes", "bilan", "tiers", "gestion", "ecritures"] }
+      ]
+    },
+    {
+      "id": "anglais",
+      "nom": "Anglais",
+      "description": "Niveau C1 : structures avancées, collocations, idiomes, registre soutenu, anglais professionnel.",
+      "lang": "en",
+      "parties": [
+        { "nom": "C1 · Grammaire avancée", "modules": ["c1-inversion", "c1-conditionnels"] },
+        { "nom": "C1 · Vocabulaire", "modules": ["c1-collocations", "c1-phrasal", "c1-idiomes", "c1-faux-amis"] },
+        { "nom": "C1 · Registre et monde pro", "modules": ["c1-registre", "c1-business"] },
+        { "nom": "Révisions B1 (phrases du quotidien)", "modules": ["b1-moi", "b1-jour", "b1-taf", "b1-voyage", "b1-resto", "b1-temps", "b1-avis", "b1-mail", "b1-phrasal", "b1-faux", "b1-expr", "b1-pieges"] }
+      ]
+    },
+    {
+      "id": "neerlandais",
+      "nom": "Néerlandais",
+      "description": "Niveaux A1 et A2, avec les variantes de Flandre quand elles diffèrent.",
+      "lang": "nl",
+      "parties": [
+        { "nom": "A1", "modules": ["a1-bonjour", "a1-nombres", "a1-famille", "a1-courses", "a1-verbes", "a1-questions"] },
+        { "nom": "A2", "modules": ["a2-perfectum", "a2-ordre", "a2-ville", "a2-travail", "a2-comparer"] }
+      ]
+    }
+  ]
+}

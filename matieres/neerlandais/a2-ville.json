@@ -1,0 +1,126 @@
+{
+ "nom": "En ville et dans les transports",
+ "niveau": "A2",
+ "cours": "## S'orienter\n| Néerlandais | Français |\n|---|---|\n| het station | la gare |\n| de bushalte | l'arrêt de bus |\n| het centrum | le centre-ville |\n| de straat | la rue |\n| links / rechts | à gauche / à droite |\n| rechtdoor | tout droit |\n| linksaf / rechtsaf | tourner à gauche / à droite |\n| ver / dichtbij | loin / près |\nPour demander son chemin : *Waar is het station? Hoe kom ik in het centrum?* Réponses : *Ga rechtdoor en dan de tweede straat links. Het is vijf minuten lopen.*\n\n## Prendre le train\n- *een enkele reis* (aller simple) / *een retour* (aller-retour, aux Pays-Bas ; en Belgique, *een heen-en-terug*).\n- *Hoe laat vertrekt de volgende trein?* (à quelle heure part le prochain train ?)\n- *De trein heeft vertraging.* (le train a du retard)\n- *Ik moet in Utrecht overstappen.* (je dois changer à Utrecht) : *overstappen* est séparable.\n- Les compagnies : NS aux Pays-Bas, NMBS (la SNCB) en Belgique ; bus et trams de De Lijn en Flandre.\n\n## Le vélo, une institution\n*de fiets* (le vélo), *fietsen* (faire du vélo). *Ik ga met de fiets naar mijn werk* ou simplement *Ik fiets naar mijn werk.* Aux Pays-Bas, il y a plus de vélos que d'habitants.\n\n## « Met » et « naar »\n*met de trein / de bus / de fiets* (en train, en bus, à vélo) ; *naar* + destination (*naar Brussel, naar huis*) ; *in* + ville où l'on est (*in Gent*).\n\n> À retenir : *links, rechts, rechtdoor* ; *enkele reis / retour* ; *vertraging* ; *met de fiets naar…*",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Où est la gare ?",
+   "r": "Waar is het station?"
+  },
+  {
+   "t": "trad",
+   "fr": "Comment aller au centre ?",
+   "r": "Hoe kom ik in het centrum?",
+   "ok": [
+    "Hoe kom ik (in het centrum|naar het centrum|bij het centrum)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tournez à gauche.",
+   "r": "Ga naar links.",
+   "ok": [
+    "(Ga|Gaat u|Sla|Slaat u) (naar links|linksaf)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Allez tout droit.",
+   "r": "Ga rechtdoor.",
+   "ok": [
+    "(Ga|Gaat u|Loop|Loopt u|Rijd|Rijdt u) rechtdoor"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Un aller simple pour Bruxelles, s'il vous plaît.",
+   "r": "Een enkele reis naar Brussel, alstublieft.",
+   "ok": [
+    "Een (enkele reis|enkeltje) naar Brussel[,] (alstublieft|alsjeblieft)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le train a du retard.",
+   "r": "De trein heeft vertraging."
+  },
+  {
+   "t": "trad",
+   "fr": "Je dois changer à Utrecht.",
+   "r": "Ik moet in Utrecht overstappen."
+  },
+  {
+   "t": "trad",
+   "fr": "Je vais au travail à vélo.",
+   "r": "Ik ga met de fiets naar mijn werk.",
+   "ok": [
+    "Ik ga met de fiets naar (mijn werk|het werk|werk)",
+    "Ik fiets naar (mijn werk|het werk|werk)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est loin ?",
+   "r": "Is het ver?",
+   "ok": [
+    "Is (het|dat) ver[ weg]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est à cinq minutes à pied.",
+   "r": "Het is vijf minuten lopen.",
+   "ok": [
+    "Het is vijf minuten (lopen|wandelen|te voet)",
+    "Het is op vijf minuten (lopen|wandelen)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Où est l'arrêt de bus ?",
+   "r": "Waar is de bushalte?"
+  },
+  {
+   "t": "trad",
+   "fr": "À quelle heure part le prochain train ?",
+   "r": "Hoe laat vertrekt de volgende trein?",
+   "ok": [
+    "(Hoe laat|Wanneer) vertrekt de volgende trein"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "« rechts » signifie…",
+   "c": [
+    "à droite",
+    "tout droit",
+    "à gauche",
+    "en face"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Aux Pays-Bas, un « retour » est…",
+   "c": [
+    "un billet aller-retour",
+    "un remboursement",
+    "un retard",
+    "un aller simple"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« de fiets » est…",
+   "c": [
+    "le vélo",
+    "la voiture",
+    "le piéton",
+    "la rue"
+   ],
+   "r": 0
+  }
+ ]
+}

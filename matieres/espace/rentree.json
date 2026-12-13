@@ -1,0 +1,119 @@
+{
+ "nom": "Rentrée atmosphérique et environnement spatial",
+ "niveau": "Ingénieur",
+ "cours": "## Une énergie colossale à dissiper\nUn engin qui revient d'orbite basse arrive à 7,8 km/s : son énergie cinétique vaut $v^2/2$ ≈ 30 MJ par kilo, l'équivalent de sept fois l'énergie d'un kilo de TNT. Depuis la Lune (11 km/s), c'est le double. Tout doit être converti en chaleur, et l'essentiel doit partir dans l'air, pas dans l'engin.\n\n## Le nez émoussé\nIntuitivement, on profilerait l'engin. C'est l'inverse : Allen et Eggers (1951) ont montré qu'une forme **émoussée** crée une onde de choc détachée, qui chauffe l'air devant l'engin et tient le gaz le plus chaud à distance. Le flux de chaleur au point d'arrêt suit à peu près la relation de Sutton-Graves :\n$$q ≈ k sqrt(ρ/R_n) v^3$$\nIl décroît avec le rayon de nez $R_n$ et explose avec la vitesse. D'où les boucliers larges et arrondis des capsules.\n\n## Décélération et trajectoire\nLe **coefficient balistique** $β = m/(C_D A)$ dit si l'engin freine vite (β faible) ou s'enfonce profondément avant de ralentir (β fort). Pour une rentrée purement balistique, Allen et Eggers ont aussi trouvé que la décélération maximale\n$$a_{max} = v_e^2 sin γ/(2 e H)$$\nne dépend **pas** de β, seulement de la vitesse d'entrée $v_e$, de l'angle $γ$ sous l'horizontale et de la hauteur d'échelle $H$ de l'atmosphère (environ 7 km sur Terre).\n- Trop raide : décélération et chauffage insupportables.\n- Trop rasant : l'engin rebondit sur l'atmosphère.\nEntre les deux, un **corridor de rentrée** de quelques degrés.\n\nLes capsules habitées volent avec un léger angle d'attaque qui crée de la **portance** (finesse L/D ≈ 0,3) : en orientant cette portance, elles allongent la rentrée, limitent la décélération à 4-5 g et visent leur point d'arrivée. Une rentrée balistique de secours dépasse 8 g.\n\n## Les protections thermiques\n- **Ablatives** : le matériau se décompose et emporte la chaleur (PICA, Avcoat). Usage unique, très performantes.\n- **Réutilisables** : tuiles de silice de la navette, qui rayonnent la chaleur et isolent, mais restent fragiles.\nPendant la phase la plus chaude, le plasma autour de l'engin bloque les ondes radio : c'est le **black-out**.\n\nSur Mars, l'atmosphère est 100 fois moins dense : elle chauffe, mais freine mal. Il faut enchaîner bouclier, parachute supersonique et rétrofusées (la « grue céleste » de Curiosity et Perseverance).\n\n## L'environnement spatial\nUn satellite doit survivre à un milieu hostile.\n- **Vide** : les matériaux dégazent (et polluent les optiques), les lubrifiants s'évaporent, deux métaux propres peuvent se souder à froid.\n- **Thermique** : alternance soleil / ombre, de −150 °C à +120 °C pour une surface non protégée.\n- **Radiations** :\n  - les **ceintures de Van Allen** piègent des protons (ceinture interne) et des électrons (externe) dans le champ magnétique terrestre ;\n  - l'**anomalie de l'Atlantique sud** est une zone où la ceinture interne descend jusqu'aux orbites basses ;\n  - les **rayons cosmiques galactiques**, très énergétiques, difficiles à arrêter ;\n  - les **éruptions solaires**, qui envoient des bouffées de protons.\n  Effets : dose cumulée qui dégrade l'électronique et les panneaux, et **événements singuliers** (SEU) où une seule particule fait basculer un bit, voire détruit un composant.\n- **Oxygène atomique** en orbite basse, qui érode les polymères.\n- **Micrométéorites et débris**, qui frappent à 10 km/s en moyenne.\n\nPour les astronautes, la dose reçue sur l'ISS est de l'ordre de 0,5 mSv par jour, environ cent fois plus qu'au sol. Un aller-retour vers Mars dépasserait la limite de carrière admise par certaines agences : c'est l'un des verrous des vols habités lointains.\n\n> À retenir : 30 MJ/kg depuis l'orbite basse ; nez émoussé ; corridor de rentrée ; ablatif ou réutilisable ; radiations = dose cumulée + événements singuliers.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Énergie cinétique spécifique d'un engin à 7,8 km/s, en MJ/kg",
+   "r": 30.42,
+   "calc": "7800**2/2/1e6",
+   "u": "MJ/kg"
+  },
+  {
+   "t": "num",
+   "q": "L'énergie cinétique d'un engin à 7,8 km/s suffirait à porter à ébullition puis vaporiser combien de kg d'eau à 20 °C, par kg d'engin ? (chauffage 0,335 MJ/kg, vaporisation 2,26 MJ/kg)",
+   "r": 11.72,
+   "calc": "7800**2/2/1e6/(0.335+2.26)",
+   "u": "kg"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les capsules ont-elles un bouclier large et émoussé ?",
+   "c": [
+    "Une onde de choc détachée tient le gaz le plus chaud à distance et réduit le flux de chaleur",
+    "Pour mieux pénétrer l'atmosphère",
+    "Pour réduire la traînée",
+    "Pour des raisons de fabrication uniquement"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Décélération maximale d'Allen-Eggers pour 7,8 km/s, un angle de 2° et H = 7,2 km, en g",
+   "r": 5.531,
+   "calc": "7800**2*sin(rad(2))/(2*e*7200)/9.80665",
+   "u": "g"
+  },
+  {
+   "t": "qcm",
+   "q": "Selon Allen et Eggers, la décélération maximale d'une rentrée balistique…",
+   "c": [
+    "ne dépend pas du coefficient balistique",
+    "est proportionnelle à la masse",
+    "est plus faible pour un engin lourd",
+    "ne dépend que de la forme"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Capsule de 3 000 kg, diamètre 3,9 m, $C_D$ = 1,3. Coefficient balistique (kg/m²) ?",
+   "r": 193.2,
+   "calc": "3000/(1.3*pi*1.95**2)",
+   "u": "kg/m²"
+  },
+  {
+   "t": "qcm",
+   "q": "Le black-out radio pendant la rentrée est dû…",
+   "c": [
+    "au plasma ionisé autour de l'engin, qui bloque les ondes",
+    "à la fonte des antennes",
+    "à une consigne de silence",
+    "à la rotation de la capsule"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Une rentrée trop rasante risque…",
+   "c": [
+    "de rebondir sur l'atmosphère",
+    "de subir une décélération extrême",
+    "de détruire immédiatement le bouclier",
+    "rien de particulier"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Les ceintures de Van Allen contiennent…",
+   "c": [
+    "des particules chargées piégées par le champ magnétique terrestre",
+    "des débris spatiaux",
+    "de la poussière lunaire",
+    "de l'oxygène atomique"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Un SEU (single event upset), c'est…",
+   "c": [
+    "le basculement d'un bit d'électronique causé par une particule énergétique",
+    "une panne de propulsion",
+    "l'impact d'une micrométéorite",
+    "une éruption solaire"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi faut-il un parachute et des rétrofusées pour se poser sur Mars ?",
+   "c": [
+    "L'atmosphère, 100 fois moins dense que sur Terre, freine trop peu",
+    "Il n'y a pas d'atmosphère du tout",
+    "La gravité martienne est plus forte",
+    "Le sol est trop chaud"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Débris de 1 g à 10 km/s : énergie cinétique en kJ",
+   "r": 50.0,
+   "calc": "0.5*0.001*10000**2/1000",
+   "u": "kJ"
+  }
+ ]
+}

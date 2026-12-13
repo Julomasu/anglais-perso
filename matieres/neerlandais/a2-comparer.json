@@ -1,0 +1,110 @@
+{
+ "nom": "Comparer et décrire",
+ "niveau": "A2",
+ "cours": "## Le comparatif : -er… dan\nOn ajoute **-er** à l'adjectif, et « que » se dit **dan** :\n- *klein → kleiner* : *Gent is kleiner dan Brussel.*\n- *snel → sneller* : *De trein is sneller dan de bus.*\n- Après un **r**, on ajoute **-der** : *duur → duurder* (plus cher), *ver → verder*.\n- L'orthographe suit les règles du radical : *groot → groter* (voyelle longue en syllabe ouverte).\n\n## Le superlatif : -st\n*het grootst / de grootste* (le plus grand) : *Het is de grootste stad van het land.*\n\n## Les irréguliers\n| Adjectif | Comparatif | Superlatif |\n|---|---|---|\n| goed (bon, bien) | beter | best |\n| veel (beaucoup) | meer | meest |\n| weinig (peu) | minder | minst |\n| graag (volontiers) | liever | liefst |\n*Ik drink liever thee* = je préfère le thé.\n\n## L'égalité\n*even… als* ou *net zo… als* : *Hij is even groot als ik.* (il est aussi grand que moi)\n\n## L'accord de l'adjectif devant le nom\nL'adjectif prend un **-e** devant le nom, sauf dans un cas : **un mot en het, au singulier, après *een* (ou sans article)**.\n- *de grote stad, een grote stad* (de-woord : toujours -e)\n- *het grote huis* (het-woord avec *het* : -e)\n- *een groot huis* (het-woord avec *een* : pas de -e)\nAprès le verbe, jamais de -e : *Het huis is groot.*\n\n> À retenir : -er + dan ; goed / beter / best ; *liever* = préférer ; *een groot huis* mais *het grote huis*.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Comparatif de « groot »",
+   "r": "groter"
+  },
+  {
+   "t": "txt",
+   "q": "Comparatif de « goed »",
+   "r": "beter"
+  },
+  {
+   "t": "txt",
+   "q": "Comparatif de « duur »",
+   "r": "duurder"
+  },
+  {
+   "t": "txt",
+   "q": "Comparatif de « veel »",
+   "r": "meer"
+  },
+  {
+   "t": "trad",
+   "fr": "Gand est plus petite que Bruxelles.",
+   "r": "Gent is kleiner dan Brussel."
+  },
+  {
+   "t": "trad",
+   "fr": "Je préfère le thé.",
+   "r": "Ik drink liever thee.",
+   "ok": [
+    "Ik (drink|heb|neem) liever thee",
+    "Ik vind thee lekkerder"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il est aussi grand que moi.",
+   "r": "Hij is even groot als ik.",
+   "ok": [
+    "Hij is (even|net zo) groot als ik"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est le meilleur restaurant de la ville.",
+   "r": "Het is het beste restaurant van de stad.",
+   "ok": [
+    "(Het|Dit|Dat) is het beste restaurant (van|in) de stad"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "une grande maison",
+   "r": "een groot huis"
+  },
+  {
+   "t": "trad",
+   "fr": "la grande maison",
+   "r": "het grote huis"
+  },
+  {
+   "t": "trad",
+   "fr": "une grande ville",
+   "r": "een grote stad"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi « een groot huis » sans -e ?",
+   "c": [
+    "Après « een », un adjectif devant un mot en het singulier ne prend pas de -e",
+    "C'est une exception propre à « groot »",
+    "Parce que « huis » est au pluriel",
+    "C'est une forme flamande"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Comparatif de « graag »",
+   "c": [
+    "liever",
+    "graager",
+    "meer graag",
+    "beter"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Le train est plus rapide que le bus.",
+   "r": "De trein is sneller dan de bus."
+  },
+  {
+   "t": "qcm",
+   "q": "« Hij werkt meer dan ik. »",
+   "c": [
+    "Il travaille plus que moi.",
+    "Il travaille mieux que moi.",
+    "Il travaille moins que moi.",
+    "Il travaille autant que moi."
+   ],
+   "r": 0
+  }
+ ]
+}

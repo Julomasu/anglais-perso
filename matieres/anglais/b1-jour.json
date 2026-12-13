@@ -1,0 +1,212 @@
+{
+ "nom": "Vie quotidienne",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Je me lève à sept heures tous les jours.",
+   "r": "I get up at seven every day.",
+   "ok": [
+    "i (get up|wake up) at (seven|7) [o'clock|am] every day",
+    "every day i (get up|wake up) at (seven|7) [o'clock|am]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je prends une douche et je m'habille.",
+   "r": "I take a shower and get dressed.",
+   "ok": [
+    "i (take|have) a shower and [i] get dressed",
+    "i shower and [i] get dressed"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je prends le métro pour aller au travail.",
+   "r": "I take the metro to work.",
+   "ok": [
+    "i take the (metro|underground|tube|subway) to (work|go to work|get to work)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai pas eu le temps de prendre un petit-déjeuner.",
+   "r": "I didn't have time for breakfast.",
+   "ok": [
+    "i did not have [the] time (for breakfast|to have breakfast|to eat breakfast)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut que je fasse les courses ce soir.",
+   "r": "I need to do the shopping tonight.",
+   "ok": [
+    "i (need to|have to|must) (do the shopping|go shopping|go grocery shopping|buy groceries|do the groceries) (tonight|this evening)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je fais la vaisselle après le dîner.",
+   "r": "I do the washing-up after dinner.",
+   "ok": [
+    "i (do the washing up|do the dishes|wash the dishes|wash up) after dinner"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Peux-tu sortir les poubelles ?",
+   "r": "Can you take the bins out?",
+   "ok": [
+    "(can|could) you take (the (bins|trash|garbage|rubbish) out|out the (bins|trash|garbage|rubbish))"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis crevé, je vais me coucher.",
+   "r": "I'm exhausted, I'm going to bed.",
+   "ok": [
+    "i am (exhausted|shattered|knackered|worn out|so tired|really tired|dead tired) i am (going to bed|going to sleep|off to bed)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le week-end, je fais la grasse matinée.",
+   "r": "At the weekend, I have a lie-in.",
+   "ok": [
+    "(at|on) (the weekend|weekends) i (have a lie in|sleep in|lie in)",
+    "i (have a lie in|sleep in|lie in) (at|on) (the weekend|weekends)"
+   ],
+   "n": "Faire la grasse matinée = have a lie-in (UK) ou sleep in (US)."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai oublié mes clés chez moi.",
+   "r": "I left my keys at home.",
+   "ok": [
+    "i (left|forgot) my keys at home"
+   ],
+   "n": "Oublier un objet quelque part se dit leave : I left my keys at home."
+  },
+  {
+   "t": "trad",
+   "fr": "La machine à laver est en panne.",
+   "r": "The washing machine is broken.",
+   "ok": [
+    "the washing machine (is broken|is not working|has broken down|is out of order|does not work)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je dois passer à la banque.",
+   "r": "I need to stop by the bank.",
+   "ok": [
+    "i (need to|have to|must) (stop by|go to|drop by|pop into|stop at|call in at) the bank"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On mange quoi ce soir ?",
+   "r": "What are we having for dinner tonight?",
+   "ok": [
+    "what are we (having|eating) [for dinner] (tonight|this evening)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je regarde une série avant de dormir.",
+   "r": "I watch a series before going to sleep.",
+   "ok": [
+    "i watch (a series|a show|a tv show|an episode) before (going to sleep|sleeping|bed|going to bed|i go to sleep|i go to bed)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Mon téléphone n'a plus de batterie.",
+   "r": "My phone is out of battery.",
+   "ok": [
+    "my phone (is out of battery|is dead|has died|has run out of battery|has no battery left|is flat)",
+    "my phone battery is (dead|flat)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il pleut encore, prends un parapluie.",
+   "r": "It's raining again, take an umbrella.",
+   "ok": [
+    "it is raining again (take|bring|grab) an umbrella"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai rendez-vous chez le dentiste demain.",
+   "r": "I have a dentist appointment tomorrow.",
+   "ok": [
+    "i have (a dentist appointment|a dentist's appointment|an appointment (with|at) the dentist|an appointment at the dentist's) tomorrow",
+    "i have got (a dentist appointment|an appointment with the dentist) tomorrow"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je range ma chambre une fois par semaine.",
+   "r": "I tidy my room once a week.",
+   "ok": [
+    "i (tidy|tidy up|clean) my (room|bedroom) once (a|per) week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vais faire un tour à pied.",
+   "r": "I'm going for a walk.",
+   "ok": [
+    "i am going (for a walk|to go for a walk|for a stroll)",
+    "i will go for a walk"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne trouve pas mes lunettes.",
+   "r": "I can't find my glasses."
+  },
+  {
+   "t": "trad",
+   "fr": "Mes voisins font beaucoup de bruit.",
+   "r": "My neighbours are very noisy.",
+   "ok": [
+    "my neighbours (are (very|really|so) noisy|make (a lot of|lots of) noise|are making (a lot of|lots of) noise)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai oublié de mettre mon réveil.",
+   "r": "I forgot to set my alarm.",
+   "ok": [
+    "i forgot to set my alarm [clock]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je cuisine rarement en semaine.",
+   "r": "I rarely cook during the week.",
+   "ok": [
+    "i (rarely|seldom|hardly ever) cook (during the week|on weekdays|in the week)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu peux baisser le son, s'il te plaît ?",
+   "r": "Can you turn the volume down, please?",
+   "ok": [
+    "(can|could) you turn (it|the (volume|sound|music)) down [please]",
+    "(can|could) you turn down the (volume|sound|music) [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il est temps de partir.",
+   "r": "It's time to go.",
+   "ok": [
+    "it is time to (go|leave)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "nom": "Le passé composé (perfectum)",
+ "niveau": "A2",
+ "cours": "## La construction\nComme en français : **hebben** ou **zijn** au présent + **participe passé**, mais le participe part **à la fin** de la phrase : *Ik heb gisteren gewerkt.* (j'ai travaillé hier)\n\n## Le participe des verbes réguliers\n**ge- + radical + -t ou -d.** Le choix entre -t et -d suit la règle de **'t kofschip** : si le radical se termine par une consonne du mot *'t kofschip* (t, k, f, s, ch, p), on ajoute **-t** ; sinon **-d**.\n- *werken* → *gewerkt* (k) ; *koken* → *gekookt* ; *fietsen* → *gefietst*.\n- *wonen* → *gewoond* ; *spelen* → *gespeeld*.\n- Piège : quand le radical s'écrit avec f ou s mais que l'infinitif a un v ou un z, on regarde l'infinitif : *leven* → *geleefd*, *reizen* → *gereisd*.\n- Pas de *ge-* pour les verbes qui commencent par *be-, ge-, her-, ont-, ver-, er-* : *betalen* → *betaald*, *vertalen* → *vertaald*.\n\n## Les participes irréguliers à connaître\n| Infinitif | Participe |\n|---|---|\n| zijn (être) | geweest |\n| hebben (avoir) | gehad |\n| gaan (aller) | gegaan |\n| komen (venir) | gekomen |\n| doen (faire) | gedaan |\n| eten / drinken | gegeten / gedronken |\n| zien (voir) | gezien |\n| lezen / schrijven | gelezen / geschreven |\n| blijven (rester) | gebleven |\n| beginnen (commencer) | begonnen |\n\n## Hebben ou zijn ?\nLa plupart des verbes prennent **hebben**. **Zijn** s'emploie pour un déplacement vers un but ou un changement d'état : *gaan, komen, blijven, worden, beginnen, vertrekken*, et *zijn* lui-même (*ik ben ziek geweest*).\nSubtilité : *Ik heb gefietst* (j'ai fait du vélo) mais *Ik ben naar huis gefietst* (je suis rentré à vélo : il y a une destination).\n\n> À retenir : auxiliaire en 2e position, participe à la fin ; 't kofschip → -t, sinon -d ; zijn pour aller quelque part ou changer d'état.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Participe passé de « werken »",
+   "r": "gewerkt"
+  },
+  {
+   "t": "txt",
+   "q": "Participe passé de « wonen »",
+   "r": "gewoond"
+  },
+  {
+   "t": "txt",
+   "q": "Participe passé de « betalen »",
+   "r": "betaald"
+  },
+  {
+   "t": "txt",
+   "q": "Participe passé de « eten »",
+   "r": "gegeten"
+  },
+  {
+   "t": "txt",
+   "q": "Participe passé de « zijn »",
+   "r": "geweest"
+  },
+  {
+   "t": "txt",
+   "q": "Participe passé de « gaan »",
+   "r": "gegaan"
+  },
+  {
+   "t": "qcm",
+   "q": "Auxiliaire de « gaan » au perfectum ?",
+   "c": [
+    "zijn",
+    "hebben",
+    "worden",
+    "les deux, sans différence"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai travaillé hier.",
+   "r": "Ik heb gisteren gewerkt.",
+   "ok": [
+    "Ik heb gisteren gewerkt",
+    "Gisteren heb ik gewerkt"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Nous sommes allés à Amsterdam.",
+   "r": "We zijn naar Amsterdam gegaan.",
+   "ok": [
+    "(We|Wij) zijn naar Amsterdam gegaan"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu as mangé ?",
+   "r": "Heb je gegeten?",
+   "ok": [
+    "(Heb je|Heb jij|Heeft u|Hebt u) [al ]gegeten"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Elle est restée à la maison.",
+   "r": "Ze is thuis gebleven.",
+   "ok": [
+    "(Ze|Zij) is (thuis gebleven|thuisgebleven)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai vu ce film.",
+   "r": "Ik heb die film gezien.",
+   "ok": [
+    "Ik heb (die|deze|de) film gezien"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il a été malade.",
+   "r": "Hij is ziek geweest."
+  },
+  {
+   "t": "trad",
+   "fr": "Le film a commencé à huit heures.",
+   "r": "De film is om acht uur begonnen.",
+   "ok": [
+    "De film is om acht uur begonnen",
+    "De film begon om acht uur"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi « gewerkt » se termine-t-il par un t ?",
+   "c": [
+    "Le radical werk finit par k, une consonne de « 't kofschip »",
+    "Tous les verbes prennent -t",
+    "Parce que werken est irrégulier",
+    "Pour éviter deux d"
+   ],
+   "r": 0
+  }
+ ]
+}

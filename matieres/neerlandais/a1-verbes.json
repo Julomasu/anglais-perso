@@ -1,0 +1,113 @@
+{
+ "nom": "Zijn, hebben et le présent",
+ "niveau": "A1",
+ "cours": "## Conjuguer au présent\nOn part du **radical** = l'infinitif sans *-en* : *werken* → *werk*.\n| Personne | werken |\n|---|---|\n| ik | werk |\n| jij / je, u, hij, zij, het | werkt |\n| wij, jullie, zij | werken |\nQuand *jij / je* suit le verbe (question, inversion), le **-t tombe** : *Werk jij hier?* (mais *u werkt* garde le t : *Werkt u hier?*).\n\n## L'orthographe du radical\n- Voyelle longue écrite double : *lopen* → *ik loop*, *maken* → *ik maak*.\n- Consonne double simplifiée : *zitten* → *ik zit*, *bakken* → *ik bak*.\n- Pas de *v* ni de *z* en fin de mot : *leven* → *ik leef*, *reizen* → *ik reis*.\n\n## Les deux verbes essentiels\n| | zijn (être) | hebben (avoir) |\n|---|---|---|\n| ik | ben | heb |\n| jij / je | bent | hebt |\n| u | bent | heeft / hebt |\n| hij / zij / het | is | heeft |\n| wij / jullie / zij | zijn | hebben |\n\n## Les verbes modaux\n*kunnen* (pouvoir : *ik kan, jij kunt/kan*), *willen* (vouloir : *ik wil*), *moeten* (devoir : *ik moet*), *mogen* (avoir le droit : *ik mag*). L'infinitif qui suit part **à la fin de la phrase** : *Ik moet morgen werken.*\n\n## Le futur proche\n*gaan* + infinitif, comme en français : *We gaan eten.* (nous allons manger)\n\n> À retenir : radical + t (sauf *ik* et le pluriel) ; *ik ben / hij is, ik heb / hij heeft* ; modal + infinitif à la fin.",
+ "cartes": [
+  {
+   "t": "txt",
+   "q": "Conjugue « werken » : jij ___",
+   "r": "werkt"
+  },
+  {
+   "t": "txt",
+   "q": "Conjugue « zijn » : hij ___",
+   "r": "is"
+  },
+  {
+   "t": "txt",
+   "q": "Conjugue « hebben » : hij ___",
+   "r": "heeft"
+  },
+  {
+   "t": "txt",
+   "q": "Conjugue « zijn » : jij ___",
+   "r": "bent"
+  },
+  {
+   "t": "txt",
+   "q": "Conjugue « lopen » : ik ___",
+   "r": "loop"
+  },
+  {
+   "t": "txt",
+   "q": "Conjugue « zitten » : ik ___",
+   "r": "zit"
+  },
+  {
+   "t": "txt",
+   "q": "Conjugue « leven » : ik ___",
+   "r": "leef"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi dit-on « Werk jij hier? » sans t ?",
+   "c": [
+    "Quand jij/je suit le verbe, le -t tombe",
+    "C'est une faute courante",
+    "C'est une forme flamande",
+    "Parce que la phrase est une question négative"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Je dois travailler demain.",
+   "r": "Ik moet morgen werken.",
+   "ok": [
+    "Ik moet morgen werken",
+    "Morgen moet ik werken"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu peux m'aider ?",
+   "r": "Kun je me helpen?",
+   "ok": [
+    "(Kun je|Kan je|Kun jij|Kan jij|Kunt u) (me|mij) helpen"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Nous allons manger.",
+   "r": "We gaan eten.",
+   "ok": [
+    "(We|Wij) gaan eten"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Elle veut apprendre le néerlandais.",
+   "r": "Ze wil Nederlands leren.",
+   "ok": [
+    "(Ze|Zij) wil Nederlands leren"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ils sont fatigués.",
+   "r": "Ze zijn moe.",
+   "ok": [
+    "(Ze|Zij) zijn moe"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Vous avez une voiture ? (vouvoiement)",
+   "r": "Heeft u een auto?",
+   "ok": [
+    "(Heeft|Hebt) u een auto"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "Avec un verbe modal (kunnen, willen, moeten), l'infinitif se place…",
+   "c": [
+    "à la fin de la phrase",
+    "juste après le modal",
+    "en début de phrase",
+    "n'importe où"
+   ],
+   "r": 0
+  }
+ ]
+}

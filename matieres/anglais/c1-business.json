@@ -1,0 +1,139 @@
+{
+ "nom": "Anglais professionnel",
+ "niveau": "C1",
+ "cours": "## Le vocabulaire des réunions\n| Expression | Sens |\n|---|---|\n| to walk someone through something | présenter en détail, pas à pas |\n| to get back to someone | revenir vers quelqu'un |\n| to touch base | faire un point rapide |\n| to follow up (on) | relancer, assurer le suivi |\n| to be on the same page | être sur la même longueur d'onde |\n| a ballpark figure | un ordre de grandeur |\n| the bottom line | l'essentiel, en résumé (et, au sens propre, le résultat net) |\n| to push back (on) | contester, s'opposer à |\n| to sign off on | valider, approuver |\n| to escalate | faire remonter (à la hiérarchie) |\n| to bring forward / to push back | avancer / repousser (une date) |\n| to be behind / ahead of schedule | être en retard / en avance |\n| stakeholders | parties prenantes |\n| deliverables | livrables |\n| lead time | délai (de livraison, de production) |\n\n## Négocier\n- *What sort of figure did you have in mind?*\n- *We can't go any lower than this price.*\n- *If you can commit to a two-year contract, we could look at the price.*\n- *Let's meet halfway.* (couper la poire en deux)\n- *That's a deal-breaker for us.* (un point rédhibitoire)\n\n## Écrire un mail qui sonne juste\n- Commencer : *I hope this finds you well* reste courant ; *Thanks for getting back to me* est plus naturel quand on répond.\n- Mettre quelqu'un en copie : *I'm copying in my colleague.*\n- Relancer : *Just following up on my email from last week.*\n- Conclure : *Let me know if you have any questions.* / *Best regards.*\n\n> À retenir : *walk me through, get back to you, touch base, ballpark figure, bottom line, sign off on, escalate, bring forward.*",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Pourriez-vous me présenter le projet en détail ?",
+   "r": "Could you walk me through the project?",
+   "ok": [
+    "(Could|Would|Can) you (walk|take) me through the project[ in detail]",
+    "(Could|Would|Can) you give me a detailed (overview|presentation) of the project"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je reviens vers vous d'ici vendredi.",
+   "r": "I'll get back to you by Friday.",
+   "ok": [
+    "I will get back to you (by|before) Friday"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Donnez-moi un ordre de grandeur.",
+   "r": "Give me a ballpark figure.",
+   "ok": [
+    "(Give|Can you give|Could you give) me a (ballpark figure|ballpark|rough figure|rough estimate|ballpark estimate)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Assurons-nous que nous sommes sur la même longueur d'onde.",
+   "r": "Let's make sure we're on the same page.",
+   "ok": [
+    "Let us make sure we are on the same (page|wavelength)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je fais le point avec l'équipe et je reviens vers vous.",
+   "r": "I'll check with the team and get back to you.",
+   "ok": [
+    "I will (check|touch base|catch up|sync) with the team and (get back to you|come back to you)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pouvons-nous avancer la réunion à 14 h ?",
+   "r": "Can we bring the meeting forward to 2 pm?",
+   "ok": [
+    "(Can|Could) we (bring|move) the meeting forward to (2 pm|2 p.m.|14:00|two pm|2 o'clock|two o'clock)",
+    "(Can|Could) we move the meeting [up ]to (2 pm|2 p.m.|14:00|two pm|2 o'clock|two o'clock)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "En résumé, le projet est rentable.",
+   "r": "The bottom line is that the project is profitable.",
+   "ok": [
+    "(The bottom line is|In short|To sum up|In a nutshell|All in all)[,] [that ]the project is profitable"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut faire remonter le problème à la direction.",
+   "r": "We need to escalate the issue to management.",
+   "ok": [
+    "We (need|have) to (escalate|raise|take) (the|this) (issue|problem) (to|with) [senior |the ]management"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vous mets en copie.",
+   "r": "I'm copying you in.",
+   "ok": [
+    "I am (copying you in|copying you|cc'ing you|cc'ing you in)"
+   ]
+  },
+  {
+   "t": "txt",
+   "q": "Complète : « Let's ___ base next week. » (faire un point rapide)",
+   "r": "touch"
+  },
+  {
+   "t": "qcm",
+   "q": "« to push back on a proposal »",
+   "c": [
+    "contester une proposition",
+    "reporter une proposition",
+    "accepter une proposition",
+    "renvoyer une proposition à son auteur"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« stakeholders »",
+   "c": [
+    "les parties prenantes",
+    "les actionnaires uniquement",
+    "les fournisseurs",
+    "les concurrents"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Could you sign off on the budget? »",
+   "c": [
+    "Pourriez-vous valider le budget ?",
+    "Pourriez-vous réduire le budget ?",
+    "Pourriez-vous présenter le budget ?",
+    "Pourriez-vous annuler le budget ?"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« We're running behind schedule. »",
+   "c": [
+    "On a pris du retard.",
+    "On est en avance.",
+    "On court après les clients.",
+    "On respecte le planning."
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Nous ne pouvons pas descendre en dessous de ce prix.",
+   "r": "We can't go any lower than this price.",
+   "ok": [
+    "We (can not|could not) go (any lower than|lower than|below) (this|that) price",
+    "This is our (lowest|best|final) price"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "nom": "L'Univers primordial et les questions ouvertes",
+ "niveau": "Master",
+ "cours": "## Remonter le temps\nEn remontant l'expansion, l'Univers devient plus dense et plus chaud : $T ∝ 1 + z$. Cette « soupe » primordiale a laissé des traces mesurables qui font du Big Bang chaud une théorie solide. Les grandes étapes :\n\n| Époque | Âge | Ce qui se passe |\n|---|---|---|\n| Inflation (hypothèse) | ~$10^{-36}$ à $10^{-32}$ s | expansion exponentielle, fluctuations primordiales |\n| Quarks → protons et neutrons | ~$10^{-5}$ s | confinement des quarks |\n| Découplage des neutrinos | ~1 s | fond cosmologique de neutrinos (1,95 K aujourd'hui) |\n| Nucléosynthèse primordiale | 3 à 20 min | formation de l'hélium |\n| Recombinaison | ~380 000 ans | atomes neutres, fond diffus cosmologique |\n| Âges sombres, premières étoiles | 100 à 400 millions d'années | |\n| Réionisation | z ≈ 6 à 10 | les premières galaxies ionisent le gaz |\n\n## La nucléosynthèse primordiale\nPendant les premières minutes, l'Univers est un réacteur nucléaire qui se refroidit vite. Quand la fusion devient possible, il reste environ **un neutron pour sept protons**. Presque tous les neutrons finissent dans des noyaux d'hélium 4, d'où une fraction de masse en hélium\n$$Y = 2 (n/p)/(1 + n/p) ≈ 0,25$$\nRésultat : environ 75 % d'hydrogène et 25 % d'hélium en masse, avec des traces de deutérium, d'hélium 3 et de lithium 7, conformes aux observations (sauf le lithium, trois fois moins abondant que prévu : le « problème du lithium »). L'abondance du deutérium mesure très précisément la densité de baryons.\n\n## Le fond diffus cosmologique\nAvant 380 000 ans, la matière est un plasma où les photons rebondissent sans cesse sur les électrons libres (diffusion Thomson) : l'Univers est opaque. Vers 3 000 K ($z$ ≈ 1 090), électrons et noyaux se combinent en atomes neutres, et la lumière s'échappe. Étirée depuis d'un facteur 1 100, elle nous parvient sous forme de micro-ondes : le **fond diffus cosmologique** (CMB), découvert en 1965 par Penzias et Wilson.\n- C'est le corps noir le plus parfait connu, à 2,7255 K (COBE, 1990).\n- Il porte des **anisotropies** de $10^{-5}$ (COBE 1992, WMAP, Planck), les germes des galaxies.\n- Leur spectre présente des pics acoustiques : les ondes sonores du plasma primordial. La taille angulaire du premier pic, environ 1°, montre que l'Univers est **plat**.\n- Ces mêmes ondes ont laissé une échelle préférée d'environ 150 Mpc dans la répartition des galaxies : les **oscillations acoustiques baryoniques** (BAO), une règle étalon cosmique.\n\n## L'inflation\nLe modèle de Big Bang chaud laisse des énigmes :\n- **l'horizon** : des régions du ciel opposées n'ont jamais pu échanger de signal, et pourtant le CMB y a la même température à $10^{-5}$ près ;\n- **la platitude** : la densité devait être réglée de façon incroyablement fine au départ ;\n- l'origine des **fluctuations** initiales.\nL'**inflation** (Guth, Linde, Starobinsky, vers 1980) propose une phase très brève d'expansion exponentielle, d'un facteur au moins $e^{60}$ ≈ $10^{26}$. Elle étire une région minuscule et homogène, aplatit la géométrie, et transforme des fluctuations quantiques en fluctuations de densité presque invariantes d'échelle. Planck mesure un indice spectral $n_s$ ≈ 0,965, comme prévu. On cherche encore sa signature directe : les **modes B** de polarisation du CMB, laissés par des ondes gravitationnelles primordiales.\n\n## Les questions ouvertes\n- **La tension de Hubble** : le CMB et le modèle ΛCDM donnent $H_0$ = 67,4 ± 0,5 km/s/Mpc ; l'échelle des distances locale (céphéides et supernovae, équipe SH0ES) donne environ 73 ± 1. L'écart dépasse 5 écarts-types. Erreur de mesure ou nouvelle physique ? JWST a confirmé les mesures de céphéides, mais d'autres méthodes locales trouvent des valeurs intermédiaires : le débat reste ouvert.\n- **L'énergie noire évolue-t-elle ?** Les mesures de BAO du relevé DESI (2024-2025) suggèrent, combinées à d'autres données, que l'énergie noire pourrait varier dans le temps. C'est une indication, pas encore une découverte.\n- **La nature de la matière noire**, de l'énergie noire, et l'**asymétrie matière-antimatière** (il reste environ un baryon pour un milliard de photons).\n- **Les premières galaxies** : JWST en trouve de plus brillantes et plus précoces que prévu.\n\n> À retenir : 25 % d'hélium en masse ; CMB à 2,7255 K émis vers 380 000 ans ($z$ ≈ 1 090) ; anisotropies $10^{-5}$ ; l'inflation résout horizon et platitude ; tension de Hubble 67 contre 73.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Fraction de masse d'hélium Y si n/p = 1/7 au moment de la nucléosynthèse",
+   "r": 0.25,
+   "calc": "2*(1/7)/(1+1/7)"
+  },
+  {
+   "t": "num",
+   "q": "Longueur d'onde du pic du CMB aujourd'hui (2,7255 K), en mm",
+   "r": 1.063,
+   "calc": "2.898e-3/2.7255*1000",
+   "u": "mm"
+  },
+  {
+   "t": "num",
+   "q": "Température du rayonnement à z = 1 090, avec 2,7255 K aujourd'hui",
+   "r": 2974.0,
+   "calc": "2.7255*(1+1090)",
+   "u": "K"
+  },
+  {
+   "t": "num",
+   "q": "Écart de la tension de Hubble en écarts-types : 73,0 ± 1,0 contre 67,4 ± 0,5",
+   "r": 5.009,
+   "calc": "(73.0-67.4)/sqrt(1.0**2+0.5**2)",
+   "u": "σ"
+  },
+  {
+   "t": "num",
+   "q": "Facteur d'expansion de $e^{60}$ pendant l'inflation (ordre de grandeur)",
+   "r": 1.142e+26,
+   "calc": "exp(60)",
+   "tol": 0.05
+  },
+  {
+   "t": "qcm",
+   "q": "Le problème de l'horizon, c'est que…",
+   "c": [
+    "des régions qui n'ont jamais pu échanger de signal ont la même température à $10^{-5}$ près",
+    "on ne voit pas l'horizon terrestre depuis l'espace",
+    "l'Univers a un bord",
+    "le CMB est trop chaud"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi la lumière n'a-t-elle pas pu voyager librement avant 380 000 ans ?",
+   "c": [
+    "Les photons diffusaient sans cesse sur les électrons libres du plasma",
+    "Il n'y avait pas encore de lumière",
+    "L'Univers était trop grand",
+    "La gravité retenait la lumière"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "La position du premier pic acoustique du CMB, vers 1°, indique que…",
+   "c": [
+    "la géométrie de l'Univers est plate",
+    "l'Univers est fermé comme une sphère",
+    "il n'y a pas de matière noire",
+    "l'expansion ralentit"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "La tension de Hubble oppose…",
+   "c": [
+    "le $H_0$ déduit du CMB avec ΛCDM (~67) à celui mesuré localement (~73)",
+    "deux mesures du CMB entre elles",
+    "matière noire et énergie noire",
+    "Hubble et Lemaître sur la paternité de la loi"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Composition en masse de la matière ordinaire sortie du Big Bang",
+   "c": [
+    "environ 75 % d'hydrogène, 25 % d'hélium, des traces de deutérium et de lithium",
+    "50 % d'hydrogène, 50 % d'hélium",
+    "100 % d'hydrogène",
+    "surtout du carbone et de l'oxygène"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Que cherche-t-on avec les « modes B » de polarisation du CMB ?",
+   "c": [
+    "la trace d'ondes gravitationnelles primordiales laissées par l'inflation",
+    "la matière noire",
+    "des exoplanètes",
+    "les premières étoiles"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Les oscillations acoustiques baryoniques (BAO) servent de…",
+   "c": [
+    "règle étalon d'environ 150 Mpc pour mesurer l'expansion",
+    "chandelle standard comme les supernovae",
+    "source d'énergie noire",
+    "preuve directe de l'inflation"
+   ],
+   "r": 0
+  }
+ ]
+}

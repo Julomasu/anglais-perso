@@ -1,0 +1,155 @@
+{
+ "nom": "Expressions idiomatiques",
+ "niveau": "C1",
+ "cours": "## Comprendre sans traduire mot à mot\nLes idiomes sont partout dans la conversation, les séries et la presse. Les traduire mot à mot ne mène nulle part ; il faut connaître l'équivalent français.\n\n| Expression | Équivalent |\n|---|---|\n| to cut corners | bâcler pour gagner du temps ou de l'argent |\n| to be on the fence | hésiter, ne pas avoir pris parti |\n| the elephant in the room | le problème évident que personne n'ose aborder |\n| to get the ball rolling | lancer les choses |\n| a blessing in disguise | un mal pour un bien |\n| to bite off more than you can chew | avoir les yeux plus gros que le ventre |\n| to pull someone's leg | faire marcher quelqu'un |\n| to beat around the bush | tourner autour du pot |\n| the ball is in your court | c'est à toi de jouer |\n| to cost an arm and a leg | coûter les yeux de la tête |\n| don't count your chickens before they hatch | ne pas vendre la peau de l'ours avant de l'avoir tué |\n| it's raining cats and dogs | il pleut des cordes |\n| to be in the same boat | être dans le même bateau |\n| to let the cat out of the bag / to spill the beans | vendre la mèche |\n| it's not the end of the world | ce n'est pas la mer à boire, ce n'est pas grave |\n\n## Un conseil d'usage\nÀ l'oral, un idiome bien placé fait très naturel ; dans un écrit formel, on l'évite. *It's raining cats and dogs* est d'ailleurs un peu vieillot : les Britanniques disent plutôt *it's pouring (down)* ou *it's bucketing down*.\n\n> À retenir : apprendre l'équivalent français, pas la traduction littérale.",
+ "cartes": [
+  {
+   "t": "qcm",
+   "q": "« to cut corners »",
+   "c": [
+    "bâcler pour gagner du temps ou de l'argent",
+    "prendre un raccourci",
+    "couper court à une discussion",
+    "réduire le personnel"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« to be on the fence »",
+   "c": [
+    "hésiter, ne pas avoir pris parti",
+    "être en danger",
+    "surveiller les autres",
+    "être mis à l'écart"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« the elephant in the room »",
+   "c": [
+    "le problème évident que personne n'ose aborder",
+    "une personne encombrante",
+    "un projet énorme",
+    "un invité surprise"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« to get the ball rolling »",
+   "c": [
+    "lancer les choses",
+    "perdre du temps",
+    "jouer collectif",
+    "prendre un risque"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« a blessing in disguise »",
+   "c": [
+    "un mal pour un bien",
+    "un cadeau empoisonné",
+    "une fausse bonne idée",
+    "un secret bien gardé"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« to bite off more than you can chew »",
+   "c": [
+    "avoir les yeux plus gros que le ventre",
+    "parler la bouche pleine",
+    "s'en mordre les doigts",
+    "manger sur le pouce"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« to pull someone's leg »",
+   "c": [
+    "faire marcher quelqu'un",
+    "aider quelqu'un",
+    "faire trébucher quelqu'un",
+    "critiquer quelqu'un"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« to beat around the bush »",
+   "c": [
+    "tourner autour du pot",
+    "chercher partout",
+    "travailler très dur",
+    "se cacher"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« the ball is in your court »",
+   "c": [
+    "c'est à toi de jouer",
+    "tu as perdu",
+    "c'est ton tour de payer",
+    "tu as gagné"
+   ],
+   "r": 0
+  },
+  {
+   "t": "trad",
+   "fr": "Ça coûte les yeux de la tête.",
+   "r": "It costs an arm and a leg.",
+   "ok": [
+    "It costs (an arm and a leg|a fortune|the earth)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ne vends pas la peau de l'ours avant de l'avoir tué.",
+   "r": "Don't count your chickens before they hatch.",
+   "ok": [
+    "Do not count your chickens [before they (hatch|have hatched|are hatched)]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il pleut des cordes.",
+   "r": "It's pouring down.",
+   "ok": [
+    "It is (raining cats and dogs|pouring|pouring down|pouring with rain|bucketing down|raining heavily)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On est dans le même bateau.",
+   "r": "We're in the same boat.",
+   "ok": [
+    "We are [all ]in the same boat"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il a vendu la mèche.",
+   "r": "He let the cat out of the bag.",
+   "ok": [
+    "He (let the cat out of the bag|spilled the beans|spilt the beans|gave the game away)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ce n'est pas la mer à boire.",
+   "r": "It's not the end of the world.",
+   "ok": [
+    "It is not (the end of the world|rocket science|that hard|that difficult)",
+    "It is no big deal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "nom": "La lumière, messagère de l'Univers",
+ "niveau": "Prépa",
+ "cours": "## Presque tout ce que l'on sait vient de la lumière\nSauf quelques météorites, échantillons et sondes, l'astronomie n'a que des photons (et depuis peu des neutrinos et des ondes gravitationnelles). Il faut donc savoir tout leur faire dire : température, composition, vitesse, distance.\n\n## Photons et spectre\nLa lumière est une onde électromagnétique de longueur d'onde $λ$ et de fréquence $ν = c/λ$, transportée par des photons d'énergie\n$$E = h ν = h c/λ$$\navec $h = 6,626 × 10^{-34}$ J·s. Du plus énergétique au moins énergétique : gamma, X, ultraviolet, visible (400-700 nm), infrarouge, micro-ondes, radio. L'atmosphère ne laisse passer que le visible, une partie de l'infrarouge et la radio : pour le reste, il faut aller dans l'espace.\n\n## Le corps noir\nUn corps chaud émet un spectre continu qui ne dépend que de sa température (loi de Planck). Deux conséquences :\n- **loi de Wien** : le pic d'émission est à $λ_{max} = b/T$ avec $b = 2,898 × 10^{-3}$ m·K. Le Soleil (5 772 K) culmine vers 500 nm, dans le vert ; le corps humain (310 K) vers 9 µm, dans l'infrarouge. Une étoile bleue est plus chaude qu'une étoile rouge ;\n- **loi de Stefan-Boltzmann** : la puissance émise par unité de surface vaut $σ T^4$. Une étoile de rayon $R$ a donc une luminosité\n$$L = 4π R^2 σ T^4$$\nLe Soleil : $L_⊙ = 3,83 × 10^{26}$ W. À la distance $d$, ce flux se dilue : $F = L/(4π d^2)$, soit 1 361 W/m² à la Terre.\n\n## Les raies spectrales\nLes atomes n'absorbent et n'émettent qu'à des longueurs d'onde précises, leurs **raies**. Le spectre d'une étoile est un corps noir troué de raies d'absorption : chacune signe un élément. L'hélium a été découvert ainsi dans le Soleil (1868) avant d'être trouvé sur Terre.\n\n## L'effet Doppler\nSi la source s'éloigne à la vitesse radiale $v$ (petite devant $c$), ses raies sont décalées vers le rouge :\n$$Δλ/λ = v/c$$\nC'est ainsi qu'on mesure la rotation des galaxies, les étoiles doubles, les exoplanètes, et l'expansion de l'Univers. On note $z = Δλ/λ$ le **décalage spectral**.\n\n## Les magnitudes\nHéritage d'Hipparque : plus une étoile est brillante, plus sa magnitude est **petite**. L'échelle est logarithmique, 5 magnitudes valant un facteur 100 en flux :\n$$m_1 - m_2 = -2,5 log_{10}(F_1/F_2)$$\nUne magnitude d'écart = facteur 2,512. La **magnitude absolue** $M$ est celle qu'aurait l'astre à 10 parsecs, d'où le **module de distance** :\n$$m - M = 5 log_{10}(d/10 pc)$$\n\n## L'échelle des distances\n- **Parallaxe** : en six mois, la Terre se déplace de 2 UA, et les étoiles proches semblent bouger sur le fond du ciel. Une parallaxe de $p$ secondes d'arc donne $d = 1/p$ parsecs. Gaia l'a mesurée pour plus d'un milliard d'étoiles.\n- **Céphéides** : ces étoiles pulsantes ont une période liée à leur luminosité (relation de Leavitt, 1912). On mesure la période, on en déduit $M$, et le module de distance donne $d$ jusqu'à des dizaines de mégaparsecs.\n- **Supernovae de type Ia** : des explosions de luminosité quasi standard, visibles à des milliards d'années-lumière.\nChaque échelon est étalonné sur le précédent : c'est l'« échelle des distances cosmiques ».\n\n> À retenir : $λ_{max} T = 2,898 × 10^{-3}$ m·K ; $L = 4π R^2 σ T^4$ ; $Δλ/λ = v/c$ ; 5 magnitudes = ×100 ; $d(pc) = 1/p(″)$.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Longueur d'onde du pic d'émission du Soleil (5 772 K), en nm",
+   "r": 502.1,
+   "calc": "2.898e-3/5772*1e9",
+   "u": "nm"
+  },
+  {
+   "t": "num",
+   "q": "Luminosité du Soleil : R = $6,957 × 10^{8}$ m, T = 5 772 K, σ = $5,670 × 10^{-8}$ (W)",
+   "r": 3.828e+26,
+   "calc": "4*pi*6.957e8**2*5.670e-8*5772**4",
+   "u": "W"
+  },
+  {
+   "t": "num",
+   "q": "Flux solaire à 1 UA ($1,496 × 10^{11}$ m) pour L = $3,828 × 10^{26}$ W",
+   "r": 1361.0,
+   "calc": "3.828e26/(4*pi*1.496e11**2)",
+   "u": "W/m²"
+  },
+  {
+   "t": "num",
+   "q": "Parallaxe de Proxima du Centaure : 0,7685″. Distance en années-lumière (1 pc = 3,2616 al) ?",
+   "r": 4.244,
+   "calc": "1/0.7685*3.2616",
+   "u": "al"
+  },
+  {
+   "t": "num",
+   "q": "Étoile de magnitude absolue 4,83 vue à la magnitude 10. Distance en parsecs ?",
+   "r": 108.1,
+   "calc": "10**((10-4.83+5)/5)",
+   "u": "pc"
+  },
+  {
+   "t": "num",
+   "q": "Rapport de flux entre deux étoiles séparées d'une magnitude",
+   "r": 2.512,
+   "calc": "10**0.4"
+  },
+  {
+   "t": "num",
+   "q": "La raie Hα (656,28 nm au repos) est observée à 656,50 nm. Vitesse radiale en km/s ?",
+   "r": 100.5,
+   "calc": "(656.50-656.28)/656.28*2.998e5",
+   "u": "km/s",
+   "n": "Positive : la source s'éloigne."
+  },
+  {
+   "t": "num",
+   "q": "Énergie d'un photon de 500 nm, en électronvolts (1 eV = $1,602 × 10^{-19}$ J)",
+   "r": 2.48,
+   "calc": "6.626e-34*2.998e8/500e-9/1.602e-19",
+   "u": "eV"
+  },
+  {
+   "t": "num",
+   "q": "Pic d'émission d'un objet à 300 K, en micromètres",
+   "r": 9.66,
+   "calc": "2.898e-3/300*1e6",
+   "u": "µm",
+   "n": "Infrarouge thermique : c'est ce que voient les caméras thermiques et, pour des objets bien plus froids, JWST."
+  },
+  {
+   "t": "qcm",
+   "q": "Une étoile bleue et une étoile rouge : la bleue est…",
+   "c": [
+    "plus chaude en surface",
+    "plus froide",
+    "plus proche",
+    "forcément plus grosse"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Une étoile de magnitude 1, comparée à une étoile de magnitude 6, est…",
+   "c": [
+    "100 fois plus brillante",
+    "5 fois plus brillante",
+    "100 fois moins brillante",
+    "6 fois plus brillante"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Les céphéides servent à mesurer les distances parce que…",
+   "c": [
+    "leur période de pulsation donne leur luminosité réelle",
+    "elles sont toutes à la même distance",
+    "elles n'ont pas de raies spectrales",
+    "elles sont visibles en plein jour"
+   ],
+   "r": 0
+  }
+ ]
+}

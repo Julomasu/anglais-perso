@@ -1,0 +1,106 @@
+{
+ "nom": "L'équation de la fusée et le budget Δv",
+ "niveau": "Prépa",
+ "cours": "## L'équation de Tsiolkovski\nUne fusée avance en éjectant de la masse. En écrivant la conservation de la quantité de mouvement entre $t$ et $t + dt$, on trouve $m dv = -v_e dm$, puis en intégrant :\n$$Δv = v_e ln(m_0/m_f)$$\n- $v_e$ est la vitesse d'éjection effective des gaz ;\n- $m_0$ la masse au départ, $m_f$ la masse à la fin de la poussée ;\n- $m_0/m_f$ est le **rapport de masse**.\n\nOn exprime souvent la performance d'un moteur par son **impulsion spécifique** $I_{sp}$ en secondes, avec $v_e = I_{sp} g_0$ et $g_0$ = 9,80665 m/s². Une Isp de 450 s correspond à 4,4 km/s.\n\n## La tyrannie du logarithme\nÀ l'envers, l'équation devient $m_0/m_f = e^{Δv/v_e}$ : la masse nécessaire croît **exponentiellement** avec le Δv demandé. Pour atteindre l'orbite basse (environ 9,4 km/s) avec un moteur kérosène-oxygène d'Isp 330 s, il faudrait un rapport de masse de 18 : 94 % d'ergols, 6 % pour la structure, les moteurs et la charge utile. Impossible avec un seul étage réaliste.\n\n## Pourquoi plusieurs étages\nUn étage vide est une masse morte qu'il faut continuer d'accélérer. En la larguant, l'étage suivant repart avec un meilleur rapport de masse. Les Δv des étages s'additionnent. Résultat typique : la charge utile ne pèse que 2 à 4 % de la masse au décollage pour l'orbite basse, et souvent moins de 2 % pour l'orbite de transfert géostationnaire.\n\n## Le budget Δv\nLes ingénieurs de mission raisonnent en Δv, comme un budget qu'on dépense étape par étape :\n\n| Étape | Δv typique |\n|---|---|\n| Sol → orbite basse | 9,3 à 10 km/s |\n| Orbite basse → GTO | 2,4 km/s |\n| GTO → orbite géostationnaire | 1,5 km/s (plus selon l'inclinaison) |\n| Orbite basse → injection vers la Lune | 3,1 km/s |\n| Orbite basse → transfert vers Mars | 3,6 km/s |\n| Orbite lunaire basse → surface | ≈ 1,9 km/s |\n\nPourquoi 9,4 km/s pour une orbite qui n'en demande que 7,8 ? Il faut ajouter :\n- les **pertes par gravité** : tant que la fusée monte, une partie de sa poussée sert à lutter contre la pesanteur (de 1 à 1,5 km/s) ;\n- les **pertes aérodynamiques** (traînée, de 0,1 à 0,3 km/s) et de pilotage ;\n- et retrancher l'aide de la **rotation terrestre**, jusqu'à 465 m/s à l'équateur pour un lancement vers l'est.\n\nPour réduire les pertes par gravité, une fusée bascule rapidement vers l'horizontale (*gravity turn*) et accélère fort : plus le temps de montée est court, moins elle « paie » la gravité.\n\n## Ordres de grandeur d'Isp\n\n| Propulsion | Isp dans le vide |\n|---|---|\n| Poudre (propergol solide) | 270 à 290 s |\n| Kérosène / oxygène | 310 à 350 s |\n| Méthane / oxygène | 350 à 380 s |\n| Hydrogène / oxygène | 440 à 465 s |\n| Électrique (Hall, ionique) | 1 500 à 4 000 s |\n\nL'électrique a une Isp dix fois meilleure mais une poussée infime : on l'utilise une fois en orbite, jamais pour décoller.\n\n> À retenir : $Δv = I_{sp} g_0 ln(m_0/m_f)$. La masse croît en exponentielle du Δv, d'où les étages et la chasse au gramme.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Isp de 450 s, rapport de masse 5. Δv obtenu ?",
+   "r": 7.102,
+   "calc": "450*9.80665*log(5)/1000",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Rapport de masse nécessaire pour 9,4 km/s avec une Isp de 330 s",
+   "r": 18.26,
+   "calc": "exp(9400/(330*9.80665))"
+  },
+  {
+   "t": "num",
+   "q": "Vitesse d'éjection équivalente à une Isp de 311 s",
+   "r": 3050.0,
+   "calc": "311*9.80665",
+   "u": "m/s"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les fusées ont-elles plusieurs étages ?",
+   "c": [
+    "Pour ne plus accélérer la masse des réservoirs vides",
+    "Parce qu'un moteur ne peut pas fonctionner longtemps",
+    "Pour faciliter le transport",
+    "Uniquement pour réduire la traînée"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Un étage de 100 t contient 90 t d'ergols et brûle à Isp 350 s. Son Δv seul ?",
+   "r": 7.903,
+   "calc": "350*9.80665*log(100/10)/1000",
+   "u": "km/s"
+  },
+  {
+   "t": "qcm",
+   "q": "Budget Δv typique pour atteindre l'orbite basse depuis le sol",
+   "c": [
+    "9,3 à 10 km/s",
+    "exactement 7,8 km/s",
+    "environ 3 km/s",
+    "environ 25 km/s"
+   ],
+   "r": 0,
+   "n": "7,8 km/s de vitesse orbitale, plus 1,5 à 2 km/s de pertes (gravité, traînée, pilotage), moins l'aide de la rotation terrestre."
+  },
+  {
+   "t": "num",
+   "q": "Injection lunaire (Δv = 3,1 km/s) avec une Isp de 450 s : quelle fraction de la masse initiale est brûlée ?",
+   "r": 0.5046,
+   "calc": "1-exp(-3100/(450*9.80665))",
+   "n": "Environ la moitié."
+  },
+  {
+   "t": "qcm",
+   "q": "Les pertes par gravité sont réduites si la fusée…",
+   "c": [
+    "accélère fort et bascule vite vers l'horizontale",
+    "monte le plus verticalement possible",
+    "monte lentement pour économiser",
+    "ajoute des étages"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Propulseur ionique d'Isp 3 000 s : rapport de masse pour Δv = 5 km/s",
+   "r": 1.185,
+   "calc": "exp(5000/(3000*9.80665))"
+  },
+  {
+   "t": "qcm",
+   "q": "Classement des Isp dans le vide, de la plus faible à la plus forte",
+   "c": [
+    "poudre < kérosène < méthane < hydrogène < ionique",
+    "hydrogène < kérosène < poudre < ionique",
+    "ionique < hydrogène < méthane < poudre",
+    "toutes autour de 300 s"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Deux étages ont chacun un rapport de masse de 4 et une vitesse d'éjection de 3 km/s. Δv total ?",
+   "r": 8.318,
+   "calc": "2*3*log(4)",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Vitesse apportée par la rotation terrestre à l'équateur (rayon 6 378 km, jour sidéral 86 164 s)",
+   "r": 465.1,
+   "calc": "2*pi*6378e3/86164",
+   "u": "m/s"
+  }
+ ]
+}

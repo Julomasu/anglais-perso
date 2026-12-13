@@ -1,0 +1,101 @@
+{
+ "nom": "Relativité restreinte",
+ "niveau": "Prépa",
+ "cours": "## Deux postulats\nEn 1905, Einstein part de deux principes :\n1. les lois de la physique sont les mêmes dans tous les référentiels **inertiels** (en mouvement uniforme les uns par rapport aux autres) ;\n2. la vitesse de la lumière dans le vide, $c$, est la même pour tous ces observateurs, quelle que soit la vitesse de la source.\nLe second postulat, confirmé par l'expérience de Michelson et Morley (1887), est incompatible avec l'addition ordinaire des vitesses. Il faut renoncer à un temps et un espace absolus.\n\n## Le facteur de Lorentz\nTout s'exprime avec\n$$γ = 1/sqrt(1 - v^2/c^2)$$\nqui vaut 1 à faible vitesse, 1,15 à 0,5 c, 1,67 à 0,8 c, 7,1 à 0,99 c, et tend vers l'infini quand $v → c$.\n\n## Le temps se dilate, les longueurs se contractent\n- **Dilatation du temps** : une horloge en mouvement bat plus lentement vue par un observateur fixe. Si la durée propre (mesurée par l'horloge elle-même) vaut $Δτ$, l'observateur mesure $Δt = γ Δτ$.\n- **Contraction des longueurs** : un objet en mouvement est raccourci dans le sens du mouvement : $L = L_0/γ$.\n- **Relativité de la simultanéité** : deux événements simultanés pour l'un ne le sont pas forcément pour l'autre.\n\nPreuve quotidienne : les **muons** créés par les rayons cosmiques à 10-15 km d'altitude vivent 2,2 µs en moyenne. Sans relativité, ils ne parcourraient que 660 m. Grâce à la dilatation du temps (γ ≈ 16 à 0,998 c), une bonne partie atteint le sol.\n\n## Ce qui ne change pas : l'intervalle\nLes transformations de Lorentz mélangent temps et espace, mais conservent l'**intervalle d'espace-temps** :\n$$s^2 = c^2 Δt^2 - Δx^2$$\nC'est l'équivalent de la distance dans l'espace-temps de Minkowski. La durée propre d'un voyageur est la « longueur » de sa trajectoire dans cet espace-temps.\n\n## La composition des vitesses\nDeux vitesses ne s'ajoutent plus simplement :\n$$u' = (u + v)/(1 + u v/c^2)$$\n0,6 c + 0,6 c ne donnent pas 1,2 c mais 0,88 c. On ne dépasse jamais $c$.\n\n## Énergie et masse\nL'énergie d'une particule de masse $m$ vaut $E = γ m c^2$, et sa quantité de mouvement $p = γ m v$. Au repos, il reste $E_0 = m c^2$ : la masse est une forme d'énergie. La relation générale\n$$E^2 = (p c)^2 + (m c^2)^2$$\nvaut aussi pour la lumière ($m = 0$, $E = p c$). Accélérer une particule massive jusqu'à $c$ demanderait une énergie infinie. Au LHC, les protons de 6,8 TeV ont un γ supérieur à 7 000.\n\n## Les jumeaux\nUn jumeau part à 0,99 c vers une étoile à 10 années-lumière et revient. Pour son frère resté sur Terre, le voyage dure 20,2 ans ; pour lui, 2,85 ans. Pas de paradoxe : la situation n'est pas symétrique, car le voyageur change de référentiel inertiel au demi-tour.\n\n## Conséquences pour l'espace\n- Les horloges des satellites GPS, qui filent à 3,9 km/s, retardent de 7 µs par jour par rapport au sol à cause de leur vitesse. La relativité générale ajoute un effet inverse, plus fort (voir le chapitre suivant).\n- Le **Doppler relativiste** : une source qui s'éloigne à la vitesse $β c$ voit ses longueurs d'onde multipliées par $sqrt((1+β)/(1-β))$.\n- Une fusée relativiste ne suit plus Tsiolkovski : sa vitesse vaut $c tanh((v_e/c) ln(m_0/m_f))$.\n\n> À retenir : $γ = 1/sqrt(1 - v^2/c^2)$ ; $Δt = γ Δτ$ ; $L = L_0/γ$ ; $E = γ m c^2$ ; l'intervalle est invariant.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Facteur de Lorentz γ pour v = 0,8 c",
+   "r": 1.667,
+   "calc": "1/sqrt(1-0.8**2)"
+  },
+  {
+   "t": "num",
+   "q": "Un muon à 0,998 c vit 2,2 µs (temps propre). Distance moyenne parcourue vue depuis le sol, en km ?",
+   "r": 10.41,
+   "calc": "0.998*2.998e8*2.2e-6/sqrt(1-0.998**2)/1000",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Composition relativiste : 0,6 c + 0,6 c = ? (en fraction de c)",
+   "r": 0.8824,
+   "calc": "(0.6+0.6)/(1+0.6*0.6)",
+   "u": "c"
+  },
+  {
+   "t": "num",
+   "q": "Facteur γ d'un proton de 6,8 TeV (énergie de masse 0,938 GeV)",
+   "r": 7247.0,
+   "calc": "6800/0.93827"
+  },
+  {
+   "t": "num",
+   "q": "Retard quotidien d'une horloge GPS dû à sa vitesse (3,874 km/s), en µs : $v^2/(2c^2)$ × 86 400 s",
+   "r": 7.213,
+   "calc": "3874**2/(2*2.998e8**2)*86400*1e6",
+   "u": "µs"
+  },
+  {
+   "t": "num",
+   "q": "Voyage à 0,99 c vers une étoile à 10 années-lumière : durée pour le voyageur, en années",
+   "r": 1.425,
+   "calc": "10/0.99*sqrt(1-0.99**2)",
+   "u": "ans"
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qui est identique pour tous les observateurs inertiels ?",
+   "c": [
+    "la vitesse de la lumière dans le vide et l'intervalle d'espace-temps",
+    "les durées entre deux événements",
+    "les longueurs des objets",
+    "la simultanéité de deux événements éloignés"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi le paradoxe des jumeaux n'en est-il pas un ?",
+   "c": [
+    "Le voyageur change de référentiel inertiel au demi-tour : les deux situations ne sont pas symétriques",
+    "Les deux jumeaux vieillissent exactement pareil",
+    "C'est une contradiction toujours non résolue",
+    "C'est uniquement un effet de la gravité terrestre"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Une particule de masse non nulle peut-elle atteindre la vitesse de la lumière ?",
+   "c": [
+    "Non : il faudrait une énergie infinie",
+    "Oui, avec assez d'énergie",
+    "Oui, dans le vide parfait",
+    "Seulement les électrons"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Doppler relativiste : facteur sur les longueurs d'onde d'une source qui s'éloigne à 0,5 c",
+   "r": 1.732,
+   "calc": "sqrt(1.5/0.5)"
+  },
+  {
+   "t": "num",
+   "q": "Longueur, vue depuis la Terre, d'un vaisseau de 100 m (longueur propre) filant à 0,6 c",
+   "r": 80.0,
+   "calc": "100*sqrt(1-0.6**2)",
+   "u": "m"
+  },
+  {
+   "t": "num",
+   "q": "Vitesse finale (fraction de c) d'une fusée idéale avec $v_e$ = c et un rapport de masse de 10",
+   "r": 0.9802,
+   "calc": "tanh(log(10))",
+   "u": "c",
+   "n": "0,98 c. Tsiolkovski aurait donné 2,3 c, ce qui est impossible."
+  }
+ ]
+}

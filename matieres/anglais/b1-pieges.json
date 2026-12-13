@@ -1,0 +1,225 @@
+{
+ "nom": "Pièges de grammaire",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "J'habite ici depuis trois ans.",
+   "r": "I've lived here for three years.",
+   "ok": [
+    "i (have lived|have been living) here for (three|3) years"
+   ],
+   "n": "Depuis + durée → present perfect + for."
+  },
+  {
+   "t": "trad",
+   "fr": "Je le connais depuis 2019.",
+   "r": "I've known him since 2019.",
+   "ok": [
+    "i have known him since 2019"
+   ],
+   "n": "Depuis + point de départ → since. Know ne se met pas en -ing."
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis allé à Londres l'été dernier.",
+   "r": "I went to London last summer.",
+   "ok": [
+    "i went to london last summer",
+    "last summer i went to london"
+   ],
+   "n": "Moment passé précis (last summer) → prétérit, pas present perfect."
+  },
+  {
+   "t": "trad",
+   "fr": "Tu es déjà allé aux États-Unis ?",
+   "r": "Have you ever been to the United States?",
+   "ok": [
+    "have you [ever] been to (the united states|the us|the usa|america|the states)"
+   ],
+   "n": "Expérience de vie sans date → present perfect. Been to = être allé à."
+  },
+  {
+   "t": "trad",
+   "fr": "Si j'avais le temps, je viendrais.",
+   "r": "If I had time, I would come.",
+   "ok": [
+    "if i had [the] time i would come",
+    "i would come if i had [the] time"
+   ],
+   "n": "Si + imparfait → if + prétérit. Jamais would juste après if."
+  },
+  {
+   "t": "trad",
+   "fr": "Si tu viens, on ira au cinéma.",
+   "r": "If you come, we'll go to the cinema.",
+   "ok": [
+    "if you come we will go to the (cinema|movies|pictures)"
+   ],
+   "n": "If + présent, puis will dans l'autre partie de la phrase."
+  },
+  {
+   "t": "trad",
+   "fr": "Il est plus grand que moi.",
+   "r": "He's taller than me.",
+   "ok": [
+    "he is taller than (me|i am)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est le meilleur restaurant de la ville.",
+   "r": "It's the best restaurant in town.",
+   "ok": [
+    "(it is|this is|that is) the best restaurant in (town|the city|the town)"
+   ],
+   "n": "Superlatif + in pour un lieu (et pas of)."
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne suis jamais allé au Japon.",
+   "r": "I've never been to Japan."
+  },
+  {
+   "t": "trad",
+   "fr": "Il m'a dit de l'attendre.",
+   "r": "He told me to wait for him.",
+   "ok": [
+    "he told me to wait for him"
+   ],
+   "n": "Tell someone to do something. Attendre quelqu'un = wait FOR someone."
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai beaucoup de travail.",
+   "r": "I have a lot of work.",
+   "ok": [
+    "i (have|have got) (a lot of|lots of|loads of|so much) work"
+   ],
+   "n": "Work est indénombrable : jamais « works » dans ce sens."
+  },
+  {
+   "t": "trad",
+   "fr": "Il me faut des informations.",
+   "r": "I need some information.",
+   "ok": [
+    "i need [some] information"
+   ],
+   "n": "Information est indénombrable : jamais « informations »."
+  },
+  {
+   "t": "trad",
+   "fr": "Les gens sont sympas ici.",
+   "r": "People are nice here.",
+   "ok": [
+    "[the] people are (nice|friendly|kind) here",
+    "[the] people here are (nice|friendly|kind)"
+   ],
+   "n": "People est un pluriel : people ARE."
+  },
+  {
+   "t": "trad",
+   "fr": "Ça fait deux heures que j'attends.",
+   "r": "I've been waiting for two hours.",
+   "ok": [
+    "i have been waiting for (two|2) hours"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai l'habitude de me lever tôt.",
+   "r": "I'm used to getting up early.",
+   "ok": [
+    "i am used to (getting up|waking up) early"
+   ],
+   "n": "Be used to + -ing = avoir l'habitude de. Used to + verbe = autrefois."
+  },
+  {
+   "t": "trad",
+   "fr": "Quand j'étais petit, je jouais au foot.",
+   "r": "When I was little, I used to play football.",
+   "ok": [
+    "when i was (little|a kid|a child|young|small) i (used to play|played|would play) (football|soccer)",
+    "i (used to play|played) (football|soccer) when i was (little|a kid|a child|young|small)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je te le dirai quand il arrivera.",
+   "r": "I'll tell you when he arrives.",
+   "ok": [
+    "i will tell you when he (arrives|gets here|comes)"
+   ],
+   "n": "Après when, pour parler du futur : présent, pas will."
+  },
+  {
+   "t": "trad",
+   "fr": "Elle m'a demandé où j'habitais.",
+   "r": "She asked me where I lived.",
+   "ok": [
+    "she asked me where i (lived|live|was living)"
+   ],
+   "n": "Question indirecte : pas d'inversion (where I lived)."
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut que tu viennes.",
+   "r": "You need to come.",
+   "ok": [
+    "you (need to|have to|must|have got to) come"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai rien dit.",
+   "r": "I didn't say anything.",
+   "ok": [
+    "i (did not say anything|said nothing)"
+   ],
+   "n": "Une seule négation en anglais : not ... anything, ou nothing."
+  },
+  {
+   "t": "trad",
+   "fr": "Personne ne m'a appelé.",
+   "r": "Nobody called me.",
+   "ok": [
+    "(nobody|no one) (called|has called|rang|phoned) me"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il y a deux ans, j'habitais à Nantes.",
+   "r": "Two years ago, I lived in Nantes.",
+   "ok": [
+    "(two|2) years ago i (lived|was living|used to live) in nantes",
+    "i (lived|was living|used to live) in nantes (two|2) years ago"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis en train de cuisiner, je te rappelle.",
+   "r": "I'm cooking, I'll call you back.",
+   "ok": [
+    "i am (cooking|making dinner) i will (call|ring|phone) you back"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il est arrivé hier soir.",
+   "r": "He arrived last night.",
+   "ok": [
+    "he (arrived|got here|got in|came) (last night|yesterday evening)"
+   ],
+   "n": "Hier soir = last night (et pas « yesterday night »)."
+  },
+  {
+   "t": "trad",
+   "fr": "Tu devrais arrêter de t'inquiéter.",
+   "r": "You should stop worrying.",
+   "ok": [
+    "you should stop worrying"
+   ],
+   "n": "Stop + -ing = arrêter de faire. Stop + to = s'arrêter pour faire."
+  }
+ ]
+}

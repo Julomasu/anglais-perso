@@ -1,0 +1,208 @@
+{
+ "nom": "Restaurant et courses",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Une table pour deux, s'il vous plaît.",
+   "r": "A table for two, please.",
+   "ok": [
+    "a table for (two|2) [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vais prendre le poulet.",
+   "r": "I'll have the chicken.",
+   "ok": [
+    "i (will have|will take|would like|am going to have|will go for|would like to have) the chicken",
+    "(can|could) i have the chicken [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "L'addition, s'il vous plaît.",
+   "r": "Could we have the bill, please?",
+   "ok": [
+    "the (bill|check) [please]",
+    "(could|can|may) (we|i) (have|get) the (bill|check) [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis allergique aux noix.",
+   "r": "I'm allergic to nuts."
+  },
+  {
+   "t": "trad",
+   "fr": "C'est délicieux !",
+   "r": "It's delicious!",
+   "ok": [
+    "(it is|this is|that is) (delicious|really good|so good)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On peut payer séparément ?",
+   "r": "Can we pay separately?",
+   "ok": [
+    "(can|could) we (pay separately|split the bill|split the check|pay individually)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le service est compris ?",
+   "r": "Is service included?",
+   "ok": [
+    "is (service|the service|the tip|a tip) included"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai plus faim.",
+   "r": "I'm full.",
+   "ok": [
+    "i am (full|not hungry anymore|not hungry any more|no longer hungry)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Vous avez une option végétarienne ?",
+   "r": "Do you have a vegetarian option?",
+   "ok": [
+    "(do you have|have you got) (a vegetarian option|any vegetarian options|vegetarian options|anything vegetarian)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça coûte combien ?",
+   "r": "How much is it?",
+   "ok": [
+    "how much (is it|is this|is that|does it cost|does this cost|does that cost)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je cherche le rayon des fruits et légumes.",
+   "r": "I'm looking for the fruit and vegetable section.",
+   "ok": [
+    "i am looking for the (fruit and (vegetable|vegetables|veg)|produce) (section|aisle|department)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Vous acceptez la carte ?",
+   "r": "Do you take cards?",
+   "ok": [
+    "do you (take|accept) (cards|card|credit cards|card payments|card payment)",
+    "can i pay by card"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est en promotion cette semaine.",
+   "r": "It's on offer this week.",
+   "ok": [
+    "(it is|this is|that is) (on offer|on sale|on special offer|on promotion|discounted) this week"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je voudrais un café à emporter.",
+   "r": "I'd like a coffee to go.",
+   "ok": [
+    "i would like a coffee (to go|to take away|to take out|takeaway)",
+    "(can|could) i (have|get) a coffee to (go|take away) [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il manque un article sur le ticket.",
+   "r": "An item is missing from the receipt.",
+   "ok": [
+    "(an item|one item|something) is missing (from|on) the receipt",
+    "there is (an item|something) missing (from|on) the receipt"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On a commandé il y a quarante minutes.",
+   "r": "We ordered forty minutes ago.",
+   "ok": [
+    "we (ordered|placed our order) (forty|40) minutes ago"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je peux goûter ?",
+   "r": "Can I taste it?",
+   "ok": [
+    "(can|could|may) i (taste it|try it|have a taste|try some|taste some)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ce n'est pas ce que j'ai commandé.",
+   "r": "This isn't what I ordered.",
+   "ok": [
+    "(this|that|it) is not what i ordered"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Gardez la monnaie.",
+   "r": "Keep the change."
+  },
+  {
+   "t": "trad",
+   "fr": "Il me faut un sac, s'il vous plaît.",
+   "r": "I need a bag, please.",
+   "ok": [
+    "(i need|can i have|could i have|can i get|could i get) a bag [please]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je voudrais mon steak saignant.",
+   "r": "I'd like my steak rare.",
+   "ok": [
+    "i (would like|will have) my steak rare"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il y a beaucoup d'attente ?",
+   "r": "Is there a long wait?",
+   "ok": [
+    "is there a long wait",
+    "is the wait long",
+    "how long is the wait"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On a réservé au nom de Martin.",
+   "r": "We have a reservation under Martin.",
+   "ok": [
+    "we have (a reservation|a booking|a table booked|a table reserved) (under|in the name of|for) martin",
+    "we (booked|reserved) (under|in the name of) martin"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je vais juste regarder, merci.",
+   "r": "I'm just looking, thanks.",
+   "ok": [
+    "i am just (looking|browsing|having a look) [thanks|thank you]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le distributeur ne marche pas.",
+   "r": "The cash machine isn't working.",
+   "ok": [
+    "the (cash machine|atm|cashpoint|cash point) (is not working|does not work|is broken|is out of order)"
+   ]
+  }
+ ]
+}

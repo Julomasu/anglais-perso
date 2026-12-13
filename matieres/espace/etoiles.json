@@ -1,0 +1,115 @@
+{
+ "nom": "Vie et mort des étoiles",
+ "niveau": "Licence",
+ "cours": "## Naissance\nLes étoiles naissent dans des nuages moléculaires froids (10-20 K). Quand une région devient assez dense pour que sa gravité l'emporte sur sa pression thermique (critère de Jeans), elle s'effondre et se fragmente. Le gaz se réchauffe en se contractant ; quand le cœur atteint une dizaine de millions de kelvins, la fusion de l'hydrogène démarre : une étoile est née. Autour, un disque de gaz et de poussières donnera peut-être des planètes.\n\n## L'équilibre d'une étoile\nUne étoile est un équilibre entre la gravité qui comprime et la pression qui soutient : c'est l'**équilibre hydrostatique**, $dP/dr = -ρ g$. La pression vient de la chaleur produite au cœur par la fusion. Si la production baisse, l'étoile se contracte et chauffe, ce qui relance la fusion : un thermostat naturel.\n\n## La fusion\nAu cœur du Soleil (15 millions de K), quatre noyaux d'hydrogène deviennent un noyau d'hélium par la **chaîne proton-proton**. Les produits pèsent 0,7 % de moins que les réactifs, et ce défaut de masse devient énergie : $E = Δm c^2$. Le Soleil convertit ainsi environ 4 millions de tonnes de matière en énergie chaque seconde. Dans les étoiles plus massives, plus chaudes, c'est le **cycle CNO** (le carbone sert de catalyseur) qui domine.\n\n## Le diagramme de Hertzsprung-Russell\nEn plaçant les étoiles selon leur température (abscisse, chaude à gauche) et leur luminosité, on voit qu'elles ne sont pas réparties au hasard :\n- la **séquence principale**, où les étoiles passent 90 % de leur vie à brûler leur hydrogène ;\n- les **géantes** et **supergéantes**, en haut à droite, en fin de vie ;\n- les **naines blanches**, en bas à gauche.\nLes types spectraux vont du plus chaud au plus froid : **O B A F G K M** (le Soleil est G2).\n\n## La masse décide de tout\nSur la séquence principale, la luminosité croît très vite avec la masse ($L ∝ M^{3,5}$ environ), bien plus que la réserve de combustible. La durée de vie évolue donc à peu près en $M^{-2,5}$ :\n- Soleil : environ 10 milliards d'années (il en a 4,6) ;\n- étoile de 10 masses solaires : quelques dizaines de millions d'années ;\n- naine rouge de 0,1 masse solaire : des milliers de milliards d'années, bien plus que l'âge actuel de l'Univers.\n\n## Les fins de vie\n**Étoiles comme le Soleil (moins de ~8 masses solaires).** L'hydrogène du cœur s'épuise, le cœur se contracte, l'enveloppe gonfle : c'est une géante rouge, qui fusionne ensuite l'hélium en carbone et oxygène. L'enveloppe est soufflée en **nébuleuse planétaire** et le cœur reste : une **naine blanche**, de la taille de la Terre, soutenue par la **pression de dégénérescence des électrons** (principe d'exclusion de Pauli). Elle ne peut dépasser 1,4 masse solaire : la **limite de Chandrasekhar**.\n\n**Étoiles massives.** Elles fusionnent successivement jusqu'au fer, qui est au sommet de la courbe d'énergie de liaison : au-delà, la fusion consomme de l'énergie au lieu d'en produire. Le cœur de fer s'effondre en une fraction de seconde : **supernova** à effondrement de cœur. Reste :\n- une **étoile à neutrons** : 1,4 à environ 2 masses solaires dans une sphère de 20-25 km de diamètre, la densité d'un noyau atomique. En rotation rapide avec un champ magnétique intense, c'est un **pulsar** ;\n- ou, si le cœur est trop massif, un **trou noir**, dont l'horizon a pour rayon $r_s = 2GM/c^2$ (3 km par masse solaire).\n\n## Les supernovae de type Ia\nUne naine blanche qui accrète de la matière d'une compagne (ou fusionne avec une autre naine blanche) et approche la limite de Chandrasekhar explose entièrement. Ces explosions ont une luminosité presque standard : ce sont les chandelles qui ont révélé l'accélération de l'expansion.\n\n## Nous sommes des poussières d'étoiles\nLe Big Bang n'a produit que de l'hydrogène, de l'hélium et des traces de lithium. Le carbone, l'oxygène, le fer viennent des étoiles et des supernovae ; une grande partie des éléments plus lourds que le fer (or, platine) viennent du **processus r**, notamment lors de fusions d'étoiles à neutrons, comme celle observée en 2017 en ondes gravitationnelles et en lumière (GW170817).\n\n> À retenir : fusion H → He (0,7 % de masse convertie) ; durée de vie ∝ $M^{-2,5}$ ; naine blanche < 1,4 M⊙ ; étoile à neutrons ; trou noir $r_s = 2GM/c^2$.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Énergie libérée par kg d'hydrogène fusionné en hélium (0,7 % de la masse convertie), en J",
+   "r": 629200000000000.0,
+   "calc": "0.007*2.998e8**2",
+   "u": "J"
+  },
+  {
+   "t": "num",
+   "q": "Masse convertie en énergie chaque seconde par le Soleil (L = $3,828 × 10^{26}$ W), en kg/s",
+   "r": 4259000000.0,
+   "calc": "3.828e26/2.998e8**2",
+   "u": "kg/s"
+  },
+  {
+   "t": "num",
+   "q": "Durée de vie d'une étoile de 10 masses solaires si t ∝ $M^{-2,5}$ et 10 milliards d'années pour le Soleil (en millions d'années)",
+   "r": 31.62,
+   "calc": "10e3*10**-2.5",
+   "u": "Ma"
+  },
+  {
+   "t": "num",
+   "q": "Rayon de Schwarzschild du Soleil (μ⊙ = $1,327 × 10^{20}$ m³/s²), en km",
+   "r": 2.953,
+   "calc": "2*1.32712e20/2.998e8**2/1000",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Rayon de Schwarzschild de Sgr A* (4,3 millions de masses solaires), en km",
+   "r": 12700000.0,
+   "calc": "2*1.32712e20*4.3e6/2.998e8**2/1000",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Densité moyenne d'une étoile à neutrons de 1,4 masse solaire ($1,989 × 10^{30}$ kg) et 12 km de rayon (kg/m³)",
+   "r": 3.847e+17,
+   "calc": "1.4*1.989e30/(4/3*pi*12e3**3)",
+   "u": "kg/m³"
+  },
+  {
+   "t": "qcm",
+   "q": "La masse maximale d'une naine blanche (limite de Chandrasekhar) est d'environ…",
+   "c": [
+    "1,4 masse solaire",
+    "0,5 masse solaire",
+    "8 masses solaires",
+    "3 masses solaires"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qui empêche une naine blanche de s'effondrer ?",
+   "c": [
+    "la pression de dégénérescence des électrons (principe de Pauli)",
+    "la fusion de l'hélium",
+    "sa rotation rapide",
+    "son champ magnétique"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi la fusion s'arrête-t-elle au fer dans les étoiles massives ?",
+   "c": [
+    "Le fer est au sommet de la courbe d'énergie de liaison : fusionner au-delà consomme de l'énergie",
+    "Le fer manque dans les étoiles",
+    "Le fer est solide au cœur de l'étoile",
+    "La température chute brutalement"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Types spectraux, du plus chaud au plus froid",
+   "c": [
+    "O B A F G K M",
+    "M K G F A B O",
+    "A B F G K M O",
+    "O A B F G M K"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "D'où viennent la plupart des éléments plus lourds que le fer, comme l'or ?",
+   "c": [
+    "du processus r, notamment lors des fusions d'étoiles à neutrons",
+    "du Big Bang",
+    "de la fusion au cœur du Soleil",
+    "uniquement des rayons cosmiques"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Une naine rouge de 0,1 masse solaire vit…",
+   "c": [
+    "des milliers de milliards d'années, bien plus que l'âge actuel de l'Univers",
+    "quelques millions d'années",
+    "autant que le Soleil",
+    "moins longtemps qu'une étoile massive"
+   ],
+   "r": 0
+  }
+ ]
+}

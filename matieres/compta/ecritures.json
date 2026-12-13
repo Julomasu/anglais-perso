@@ -1,0 +1,131 @@
+{
+ "nom": "Premières écritures",
+ "niveau": "Débutant",
+ "cours": "## La partie double\nChaque opération touche **au moins deux comptes**, et le total des débits égale toujours le total des crédits. C'est la **partie double**, inventée par les marchands italiens et décrite par Luca Pacioli en 1494. Elle permet de vérifier : si débits et crédits ne s'équilibrent pas, il y a une erreur.\n\nUne écriture se présente ainsi : date, comptes débités, comptes crédités, montants, libellé.\n\n## 1. Achat de marchandises à crédit\nFacture fournisseur de 1 000 € HT + 200 € de TVA :\n\n| Compte | Débit | Crédit |\n|---|---|---|\n| 607 Achats de marchandises | 1 000 | |\n| 44566 TVA déductible | 200 | |\n| 401 Fournisseurs | | 1 200 |\n\n## 2. Paiement du fournisseur par virement\n| Compte | Débit | Crédit |\n|---|---|---|\n| 401 Fournisseurs | 1 200 | |\n| 512 Banque | | 1 200 |\n\nLa dette disparaît, la banque baisse.\n\n## 3. Vente de marchandises\nFacture client de 2 000 € HT + 400 € de TVA :\n\n| Compte | Débit | Crédit |\n|---|---|---|\n| 411 Clients | 2 400 | |\n| 707 Ventes de marchandises | | 2 000 |\n| 44571 TVA collectée | | 400 |\n\n## 4. Encaissement du client\n| Compte | Débit | Crédit |\n|---|---|---|\n| 512 Banque | 2 400 | |\n| 411 Clients | | 2 400 |\n\n## 5. Achat d'un ordinateur\n1 500 € HT + 300 € de TVA, payé plus tard :\n\n| Compte | Débit | Crédit |\n|---|---|---|\n| 2183 Matériel informatique | 1 500 | |\n| 44562 TVA déductible sur immobilisations | 300 | |\n| 404 Fournisseurs d'immobilisations | | 1 800 |\n\n## 6. Apport en capital à la création\nLes associés versent 10 000 € à la banque :\n\n| Compte | Débit | Crédit |\n|---|---|---|\n| 512 Banque | 10 000 | |\n| 101 Capital | | 10 000 |\n\n## La même chose en Belgique\nL'écriture 3 devient : débit **400** Clients 2 420, crédit **700** Chiffre d'affaires 2 000, crédit **451** TVA à payer 420 (TVA belge à 21 %). L'écriture 1 : débit **604** et **411**, crédit **440**. La mécanique est identique ; seuls les numéros et les taux changent.\n\n## Les réflexes\n- Un achat : charge (6) ou immobilisation (2) au débit, TVA déductible au débit, fournisseur au crédit.\n- Une vente : client au débit, produit (7) et TVA collectée au crédit.\n- Un paiement ou un encaissement : la banque bouge, le tiers se solde.\n\n> À retenir : débits = crédits. Achat → 6 + 44566 / 401. Vente → 411 / 7 + 44571. Paiement → 401 / 512. Encaissement → 512 / 411.",
+ "cartes": [
+  {
+   "t": "qcm",
+   "q": "Achat de marchandises à crédit : quel compte est crédité ?",
+   "c": [
+    "401 Fournisseurs",
+    "607 Achats de marchandises",
+    "512 Banque",
+    "411 Clients"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Vente de marchandises à crédit : quel compte est débité ?",
+   "c": [
+    "411 Clients",
+    "707 Ventes de marchandises",
+    "44571 TVA collectée",
+    "401 Fournisseurs"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Paiement d'un fournisseur par virement :",
+   "c": [
+    "débit 401, crédit 512",
+    "débit 512, crédit 401",
+    "débit 607, crédit 512",
+    "débit 401, crédit 607"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Encaissement d'un client par virement :",
+   "c": [
+    "débit 512, crédit 411",
+    "débit 411, crédit 512",
+    "débit 512, crédit 707",
+    "débit 707, crédit 411"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Apport en capital versé en banque :",
+   "c": [
+    "débit 512, crédit 101",
+    "débit 101, crédit 512",
+    "débit 512, crédit 164",
+    "débit 411, crédit 101"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Achat d'un ordinateur de 1 500 € HT à crédit : quel compte est débité pour le HT ?",
+   "c": [
+    "2183",
+    "606",
+    "607",
+    "404"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Achat à crédit d'un ordinateur de 1 500 € HT : quel compte est crédité ?",
+   "c": [
+    "404 Fournisseurs d'immobilisations",
+    "401 Fournisseurs",
+    "2183",
+    "44562"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Facture de vente : 2 000 € HT avec TVA à 20 %. Montant débité au compte client (411) ?",
+   "r": 2400.0,
+   "calc": "2000*1.2",
+   "u": "€"
+  },
+  {
+   "t": "num",
+   "q": "Vente de 2 000 € HT en Belgique (TVA à 21 %) : montant débité au compte 400 ?",
+   "r": 2420.0,
+   "calc": "2000*1.21",
+   "u": "€"
+  },
+  {
+   "t": "qcm",
+   "q": "Paiement des frais bancaires du mois, prélevés sur le compte :",
+   "c": [
+    "débit 627, crédit 512",
+    "débit 512, crédit 627",
+    "débit 661, crédit 401",
+    "débit 627, crédit 401"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi la somme des débits doit-elle égaler celle des crédits ?",
+   "c": [
+    "Chaque opération est enregistrée deux fois en sens opposé (partie double)",
+    "C'est une obligation fiscale sans logique comptable",
+    "Pour équilibrer la TVA",
+    "Seulement en fin d'année"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "En Belgique, une vente à crédit se passe…",
+   "c": [
+    "débit 400, crédit 700 et 451",
+    "débit 411, crédit 707 et 44571",
+    "débit 440, crédit 700",
+    "débit 550, crédit 400"
+   ],
+   "r": 0
+  }
+ ]
+}

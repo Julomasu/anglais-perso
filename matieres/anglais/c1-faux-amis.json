@@ -1,0 +1,145 @@
+{
+ "nom": "Faux amis avancés",
+ "niveau": "C1",
+ "cours": "## Les faux amis qui survivent au niveau C1\n| Anglais | Sens réel | Le mot français trompeur se dit |\n|---|---|---|\n| actually | en fait | actuellement = currently |\n| eventually | finalement | éventuellement = possibly |\n| sensible | sensé, raisonnable | sensible = sensitive |\n| deception | tromperie | déception = disappointment |\n| to pretend | faire semblant | prétendre = to claim |\n| to attend | assister à | attendre = to wait |\n| delay | retard | délai = deadline, time frame, lead time |\n| to control | maîtriser, diriger | contrôler = to check |\n| comprehensive | complet, exhaustif | compréhensif = understanding |\n| consistent | régulier, cohérent | consistant = substantial, hearty |\n| to support | soutenir | supporter = to stand, to bear |\n| to assume | supposer | assumer = to take responsibility for |\n| agenda | ordre du jour | agenda = diary, planner |\n| location | emplacement | location = rental |\n| library | bibliothèque | librairie = bookshop |\n| to achieve | atteindre, réussir | achever = to finish, to complete |\n\n## Les pièges de réunion\n*« We could eventually move the meeting »* veut dire « on finira par déplacer la réunion », pas « on pourrait éventuellement ». *« I'm actually in a meeting »* veut dire « en fait, je suis en réunion ». Ces deux-là causent de vrais malentendus avec des interlocuteurs anglophones.\n\n> À retenir : actually ≠ actuellement, eventually ≠ éventuellement, delay ≠ délai, assume ≠ assumer.",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Je suis actuellement en réunion.",
+   "r": "I'm currently in a meeting.",
+   "ok": [
+    "I am (currently|at the moment|right now) in a meeting",
+    "I am in a meeting (at the moment|right now)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Nous pourrions éventuellement décaler la réunion.",
+   "r": "We could possibly move the meeting.",
+   "ok": [
+    "(We could|We might|Perhaps we could|Maybe we could) [possibly |perhaps ](move|reschedule|postpone|push back) the meeting"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quel est le délai de livraison ?",
+   "r": "What's the delivery time?",
+   "ok": [
+    "What is the (delivery time|lead time|delivery lead time|turnaround time)",
+    "How long (does|will) delivery take"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il prétend qu'il n'était pas au courant.",
+   "r": "He claims he wasn't aware.",
+   "ok": [
+    "He claims [that ]he (was not aware|did not know|knew nothing)[ of it| about it]"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai assisté à la conférence.",
+   "r": "I attended the conference.",
+   "ok": [
+    "I (attended|went to) the conference"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il faut que je vérifie les chiffres.",
+   "r": "I need to check the figures.",
+   "ok": [
+    "I (need|have) to check the (figures|numbers)",
+    "I must check the (figures|numbers)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il a été très compréhensif.",
+   "r": "He was very understanding.",
+   "ok": [
+    "He was (very|really|extremely) understanding"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quelle déception !",
+   "r": "What a disappointment!",
+   "ok": [
+    "What a (disappointment|letdown|let down)",
+    "How disappointing"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est une décision sensée.",
+   "r": "It's a sensible decision.",
+   "ok": [
+    "It is a (sensible|reasonable|wise|sound) decision"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne supporte pas le bruit.",
+   "r": "I can't stand noise.",
+   "ok": [
+    "I (can not|could not) (stand|bear) [the ]noise",
+    "I hate [the ]noise"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Le projet a finalement été annulé.",
+   "r": "The project was eventually cancelled.",
+   "ok": [
+    "The project was (eventually|finally|ultimately|in the end) (cancelled|scrapped|called off)",
+    "In the end[,] the project was (cancelled|scrapped|called off)"
+   ]
+  },
+  {
+   "t": "qcm",
+   "q": "« Eventually » signifie…",
+   "c": [
+    "finalement, au bout du compte",
+    "éventuellement",
+    "évidemment",
+    "occasionnellement"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« I assume you've read the report. »",
+   "c": [
+    "Je suppose que tu as lu le rapport.",
+    "J'assume que tu as lu le rapport.",
+    "J'exige que tu lises le rapport.",
+    "Je regrette que tu aies lu le rapport."
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« The agenda for the meeting »",
+   "c": [
+    "l'ordre du jour de la réunion",
+    "l'agenda (le carnet) de la réunion",
+    "le compte rendu de la réunion",
+    "le lieu de la réunion"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« She's very consistent. »",
+   "c": [
+    "Elle est très régulière, constante.",
+    "Elle est très consistante, costaud.",
+    "Elle est très conciliante.",
+    "Elle est très insistante."
+   ],
+   "r": 0
+  }
+ ]
+}

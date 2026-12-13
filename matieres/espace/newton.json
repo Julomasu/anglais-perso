@@ -1,0 +1,107 @@
+{
+ "nom": "Newton et la gravitation",
+ "niveau": "Terminale",
+ "cours": "## Les trois lois du mouvement\n1. **Inertie** : sans force, un corps garde sa vitesse (en norme et en direction). Une sonde lancée vers l'espace lointain continue sans moteur.\n2. **Principe fondamental** : $F = m a$ (plus généralement, la force est la dérivée de la quantité de mouvement $p = m v$).\n3. **Actions réciproques** : si A pousse B, B pousse A avec une force opposée. C'est le principe de la fusée : elle éjecte des gaz vers l'arrière, les gaz la poussent vers l'avant. Elle n'a pas besoin d'air pour « s'appuyer ».\n\n## La gravitation universelle\nDeux masses s'attirent avec une force\n$$F = G m_1 m_2 / r^2$$\navec $G = 6,674 × 10^{-11}$ N·m²/kg². Pour une planète sphérique, tout se passe comme si sa masse était concentrée au centre (théorème de Gauss).\n\nOn utilise rarement $G$ et $M$ séparément. Leur produit, le **paramètre gravitationnel** $μ = GM$, se mesure très précisément en suivant les satellites, alors que $G$ n'est connu qu'à quelques 10⁻⁵ près. Valeurs à connaître : $μ_⊕$ = 398 600 km³/s², $μ_⊙ = 1,327 × 10^{11}$ km³/s².\n\n## La pesanteur et l'altitude\nÀ la surface, $g = μ/R^2$ ≈ 9,8 m/s². En altitude, $g(h) = g_0 (R/(R+h))^2$. À 400 km, la gravité vaut encore 89 % de sa valeur au sol. Les astronautes ne flottent donc pas parce que la gravité a disparu, mais parce qu'eux et la station **tombent ensemble** en permanence : c'est l'impesanteur.\n\n## Le boulet de Newton\nNewton imaginait un canon au sommet d'une montagne. Plus le boulet part vite, plus il tombe loin. À une certaine vitesse, la Terre se courbe sous lui aussi vite qu'il tombe : il ne touche jamais le sol. C'est une orbite. En égalant gravité et accélération centripète, $μ/r^2 = v^2/r$, on obtient la **vitesse circulaire**\n$$v_c = sqrt(μ/r)$$\net la période $T = 2π r/v_c = 2π sqrt(r^3/μ)$. En orbite basse, $v_c$ ≈ 7,7 km/s et $T$ ≈ 90 minutes.\n\n## Énergie et libération\nL'énergie potentielle gravitationnelle vaut $U = -GMm/r$ (nulle à l'infini). Pour s'échapper définitivement, l'énergie cinétique doit compenser ce puits : $v^2/2 = μ/r$, d'où la **vitesse de libération**\n$$v_{lib} = sqrt(2μ/r) = sqrt(2) v_c$$\nDepuis la surface terrestre, elle vaut 11,2 km/s. Depuis la Lune, 2,4 km/s seulement, ce qui explique qu'un petit module ait suffi pour en repartir.\n\n## Les marées\nLa Lune attire plus fort le côté de la Terre qui lui fait face que le centre, et le centre plus fort que la face opposée. Cette différence (le gradient, en $2GM Δr/r^3$) étire la Terre selon l'axe Terre-Lune : deux bourrelets, donc deux marées par jour. Le même effet, bien plus intense, peut disloquer une comète qui frôle Jupiter (limite de Roche).\n\n> À retenir : $μ = GM$, $g = μ/R^2$, $v_c = sqrt(μ/r)$, $v_{lib} = sqrt(2) v_c$. L'impesanteur est une chute libre.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "g à la surface de la Terre à partir de $μ_⊕$ = $3,986 × 10^{14}$ m³/s² et R = 6 371 km",
+   "r": 9.82,
+   "calc": "3.986e14/6371e3**2",
+   "u": "m/s²"
+  },
+  {
+   "t": "num",
+   "q": "g à 400 km d'altitude ($μ_⊕$ = $3,986 × 10^{14}$ m³/s², R = 6 371 km)",
+   "r": 8.694,
+   "calc": "3.986e14/6771e3**2",
+   "u": "m/s²",
+   "n": "Environ 89 % de la valeur au sol."
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les astronautes de l'ISS flottent-ils ?",
+   "c": [
+    "Eux et la station sont en chute libre permanente",
+    "La gravité est nulle à 400 km",
+    "La station est hors de l'attraction terrestre",
+    "L'absence d'air supprime le poids"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Vitesse orbitale circulaire à 400 km d'altitude (R = 6 371 km, μ = 398 600 km³/s²)",
+   "r": 7.673,
+   "calc": "sqrt(398600/6771)",
+   "u": "km/s"
+  },
+  {
+   "t": "num",
+   "q": "Période d'une orbite circulaire à 400 km d'altitude (R = 6 371 km, μ = 398 600 km³/s²), en minutes",
+   "r": 92.41,
+   "calc": "2*pi*sqrt(6771**3/398600)/60",
+   "u": "min"
+  },
+  {
+   "t": "num",
+   "q": "Vitesse de libération depuis la surface terrestre (R = 6 371 km)",
+   "r": 11.19,
+   "calc": "sqrt(2*398600/6371)",
+   "u": "km/s"
+  },
+  {
+   "t": "qcm",
+   "q": "Si la distance entre deux masses double, la force gravitationnelle est…",
+   "c": [
+    "divisée par 4",
+    "divisée par 2",
+    "inchangée",
+    "divisée par 8"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "μ de la Lune : masse $7,342 × 10^{22}$ kg, G = $6,674 × 10^{-11}$ (en m³/s²)",
+   "r": 4900000000000.0,
+   "calc": "6.674e-11*7.342e22",
+   "u": "m³/s²"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi utilise-t-on μ = GM plutôt que G et M séparément ?",
+   "c": [
+    "μ se mesure bien plus précisément (suivi des satellites) que G ou M",
+    "C'est une simple convention d'écriture",
+    "G varie avec l'altitude",
+    "M n'a pas de sens pour une planète non sphérique"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Rapport entre vitesse de libération et vitesse circulaire à la même distance",
+   "r": 1.414,
+   "calc": "sqrt(2)"
+  },
+  {
+   "t": "qcm",
+   "q": "Une fusée peut-elle accélérer dans le vide ?",
+   "c": [
+    "Oui : elle éjecte des gaz vers l'arrière, qui la poussent vers l'avant (3e loi)",
+    "Non, elle a besoin d'air pour s'appuyer",
+    "Seulement grâce à la pression atmosphérique résiduelle",
+    "Seulement avec des ailes"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Vitesse de libération depuis la surface de la Lune (μ = 4 903 km³/s², R = 1 737 km)",
+   "r": 2.376,
+   "calc": "sqrt(2*4903/1737)",
+   "u": "km/s"
+  }
+ ]
+}

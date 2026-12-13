@@ -1,0 +1,107 @@
+{
+ "nom": "Les lois de Kepler",
+ "niveau": "Terminale",
+ "cours": "## Trois lois tirées des mesures de Tycho Brahe\nKepler (1609-1619) a établi trois lois empiriques à partir des observations de Mars. Newton les a ensuite démontrées à partir de la gravitation.\n\n1. **Les orbites sont des ellipses** dont l'astre central occupe un foyer.\n2. **Loi des aires** : la droite astre-planète balaie des aires égales en des temps égaux. La planète va donc plus vite près de l'astre (périhélie) que loin (aphélie).\n3. **Loi des périodes** : le carré de la période est proportionnel au cube du demi-grand axe.\n\n## L'ellipse en deux paramètres\nUne ellipse est définie par son **demi-grand axe** $a$ (sa taille) et son **excentricité** $e$ (son aplatissement, 0 pour un cercle). Les distances extrêmes au foyer valent\n$$r_p = a(1 - e)$$  $$r_a = a(1 + e)$$\nPour la Terre, $e$ = 0,017 : l'orbite est presque circulaire, et ce n'est pas la distance au Soleil qui fait les saisons, mais l'inclinaison de l'axe. La comète de Halley a $e$ = 0,967.\n\n## La loi des aires, c'est la conservation du moment cinétique\nLa force de gravité est dirigée vers le centre : elle ne crée aucun couple, donc le moment cinétique $h = r × v$ se conserve. Au périgée et à l'apogée, la vitesse est perpendiculaire au rayon, d'où\n$$r_p v_p = r_a v_a$$\nUn satellite dont l'apogée est 6 fois plus loin que le périgée va 6 fois moins vite à l'apogée.\n\n## La troisième loi, version Newton\nPour une orbite autour d'un astre de paramètre $μ$ :\n$$T^2 = 4π^2 a^3/μ$$\nDans le système solaire, en années et en UA, elle devient simplement $T^2 = a^3$. Mars, à 1,524 UA, met 1,88 an à faire le tour du Soleil.\n\n## Peser les astres\nCette loi est l'outil universel pour mesurer une masse : il suffit d'observer un objet en orbite autour.\n- La période et la distance de la Lune donnent la masse de la Terre.\n- Les orbites des planètes donnent celle du Soleil.\n- Les étoiles doubles donnent la masse des étoiles.\n- L'étoile S2, qui tourne autour du centre de la Voie lactée en 16 ans, a révélé un trou noir de 4 millions de masses solaires (prix Nobel 2020 pour Genzel et Ghez).\n\nEn unités de système solaire, la masse centrale en masses solaires vaut $M = a^3/T^2$ (a en UA, T en années).\n\n## L'orbite géostationnaire\nUn satellite dont la période égale la rotation de la Terre, sur une orbite circulaire équatoriale, reste au-dessus du même point. Attention : la Terre fait un tour par rapport aux étoiles en **23 h 56 min 4 s** (86 164 s, le jour sidéral), pas en 24 h. On trouve un rayon de 42 164 km, soit 35 786 km d'altitude. Arthur C. Clarke avait proposé d'y placer des relais de télécommunications dès 1945.\n\n> À retenir : $r_p = a(1-e)$, $r_a = a(1+e)$, $r_p v_p = r_a v_a$, $T^2 = 4π^2 a^3/μ$.",
+ "cartes": [
+  {
+   "t": "num",
+   "q": "Mars : a = 1,524 UA. Sa période en années ?",
+   "r": 1.881,
+   "calc": "1.524**1.5",
+   "u": "ans"
+  },
+  {
+   "t": "num",
+   "q": "Une comète a une période de 76 ans (Halley). Demi-grand axe en UA ?",
+   "r": 17.94,
+   "calc": "76**(2/3)",
+   "u": "UA"
+  },
+  {
+   "t": "num",
+   "q": "Rayon de l'orbite géostationnaire (T = 86 164 s, μ = 398 600 km³/s²)",
+   "r": 42160.0,
+   "calc": "cbrt(398600*86164**2/(4*pi**2))",
+   "u": "km"
+  },
+  {
+   "t": "num",
+   "q": "Altitude de l'orbite géostationnaire (T = 86 164 s, μ = 398 600 km³/s², rayon équatorial 6 378 km)",
+   "r": 35790.0,
+   "calc": "cbrt(398600*86164**2/(4*pi**2))-6378",
+   "u": "km"
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi utilise-t-on 86 164 s et non 86 400 s pour l'orbite géostationnaire ?",
+   "c": [
+    "La Terre fait un tour par rapport aux étoiles en 23 h 56 min (jour sidéral)",
+    "Pour tenir compte de l'attraction de la Lune",
+    "À cause des secondes intercalaires",
+    "Parce que 86 400 s n'est pas un nombre entier de minutes"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "La deuxième loi de Kepler traduit…",
+   "c": [
+    "la conservation du moment cinétique",
+    "la conservation de la masse",
+    "la conservation de la quantité de mouvement",
+    "la symétrie de l'ellipse"
+   ],
+   "r": 0
+  },
+  {
+   "t": "num",
+   "q": "Orbite de périgée 7 000 km et d'apogée 42 000 km (rayons). Rapport $v_p/v_a$ ?",
+   "r": 6.0,
+   "calc": "42000/7000"
+  },
+  {
+   "t": "num",
+   "q": "Excentricité d'une orbite de périgée 7 000 km et d'apogée 42 000 km (rayons)",
+   "r": 0.7143,
+   "calc": "(42000-7000)/(42000+7000)"
+  },
+  {
+   "t": "num",
+   "q": "La Lune tourne en 27,32 jours à 384 400 km. Masse de la Terre déduite (G = $6,674 × 10^{-11}$), en kg",
+   "r": 6.03e+24,
+   "calc": "4*pi**2*384400e3**3/(6.674e-11*(27.32*86400)**2)",
+   "u": "kg",
+   "n": "On obtient en fait la masse Terre + Lune ; la Lune en représente 1,2 %."
+  },
+  {
+   "t": "num",
+   "q": "L'étoile S2 tourne autour de Sgr A* avec a = 1 030 UA et T = 16,05 ans. Masse centrale en masses solaires ?",
+   "r": 4242000.0,
+   "calc": "1030**3/16.05**2",
+   "u": "M⊙",
+   "n": "Environ 4 millions de masses solaires, dans un volume minuscule : un trou noir."
+  },
+  {
+   "t": "qcm",
+   "q": "Une planète au périhélie va…",
+   "c": [
+    "plus vite qu'à l'aphélie",
+    "moins vite qu'à l'aphélie",
+    "à la même vitesse",
+    "plus vite seulement si son orbite est circulaire"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qui cause les saisons sur Terre ?",
+   "c": [
+    "L'inclinaison de l'axe de rotation (23,4°)",
+    "La variation de distance au Soleil",
+    "La Lune",
+    "La vitesse orbitale"
+   ],
+   "r": 0
+  }
+ ]
+}

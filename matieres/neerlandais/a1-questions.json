@@ -1,0 +1,131 @@
+{
+ "nom": "Poser des questions et dire non",
+ "niveau": "A1",
+ "cours": "## Les questions fermées\nLe verbe passe **en premier** : *Woon je hier?* (tu habites ici ?), *Heeft u een auto?* N'oubliez pas : avec *je / jij* derrière le verbe, le -t tombe.\n\n## Les mots interrogatifs\n| Néerlandais | Français |\n|---|---|\n| wat | quoi, que |\n| wie | qui |\n| waar | où |\n| waar… vandaan | d'où |\n| wanneer / hoe laat | quand / à quelle heure |\n| waarom | pourquoi |\n| hoe | comment |\n| hoeveel | combien |\n| welk / welke | quel, quelle |\nOrdre : **mot interrogatif + verbe + sujet** : *Waar woon je? Waarom ben je te laat?*\n\n*Welk* s'emploie devant un mot en *het* au singulier (*welk huis*), *welke* devant un mot en *de* ou un pluriel (*welke trein, welke huizen*).\n\n## Dire non\n- *Nee* = non.\n- **niet** nie un verbe, un adjectif ou un nom défini, et se place souvent en fin de phrase : *Ik werk vandaag niet.*\n- **geen** nie un nom sans article défini : *Ik heb geen tijd.*\n- **Jawel** = si, pour contredire une question négative : *Heb je geen tijd? — Jawel!*\n\n> À retenir : question fermée = verbe en tête ; mot interrogatif + verbe + sujet ; *welk* + het-woord ; *jawel* = si.",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Où habites-tu ?",
+   "r": "Waar woon je?",
+   "ok": [
+    "Waar (woon je|woon jij|woont u)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "D'où viens-tu ?",
+   "r": "Waar kom je vandaan?",
+   "ok": [
+    "Waar (kom je|kom jij|komt u) vandaan"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Pourquoi es-tu en retard ?",
+   "r": "Waarom ben je te laat?",
+   "ok": [
+    "Waarom (ben je|ben jij|bent u) [te ]laat"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quand commence le film ?",
+   "r": "Wanneer begint de film?",
+   "ok": [
+    "(Wanneer|Hoe laat) begint de film"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Qui est-ce ?",
+   "r": "Wie is dat?",
+   "ok": [
+    "Wie is (dat|dit|het)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Qu'est-ce que tu fais ?",
+   "r": "Wat doe je?",
+   "ok": [
+    "Wat (doe je|doe jij|doet u|ben je aan het doen)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Comment s'appelle-t-elle ?",
+   "r": "Hoe heet ze?",
+   "ok": [
+    "Hoe heet (ze|zij)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tu travailles ici ?",
+   "r": "Werk je hier?",
+   "ok": [
+    "(Werk je|Werk jij|Werkt u) hier"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Combien de frères as-tu ?",
+   "r": "Hoeveel broers heb je?",
+   "ok": [
+    "Hoeveel broers (heb je|heb jij|heeft u|hebt u)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Quel train va à Anvers ?",
+   "r": "Welke trein gaat naar Antwerpen?"
+  },
+  {
+   "t": "trad",
+   "fr": "Je ne travaille pas aujourd'hui.",
+   "r": "Ik werk vandaag niet.",
+   "ok": [
+    "Ik werk vandaag niet",
+    "Vandaag werk ik niet"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'ai pas de voiture.",
+   "r": "Ik heb geen auto."
+  },
+  {
+   "t": "qcm",
+   "q": "« welk » ou « welke » devant « huis » (het huis) ?",
+   "c": [
+    "welk",
+    "welke",
+    "les deux",
+    "aucun des deux"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "« Heb je geen tijd? — ___, ik heb tijd. » (si)",
+   "c": [
+    "Jawel",
+    "Ja",
+    "Nee",
+    "Geen"
+   ],
+   "r": 0
+  },
+  {
+   "t": "qcm",
+   "q": "Dans une question avec un mot interrogatif, l'ordre est…",
+   "c": [
+    "mot interrogatif + verbe + sujet",
+    "mot interrogatif + sujet + verbe",
+    "sujet + verbe + mot interrogatif",
+    "libre"
+   ],
+   "r": 0
+  }
+ ]
+}

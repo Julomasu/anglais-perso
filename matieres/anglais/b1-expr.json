@@ -1,0 +1,216 @@
+{
+ "nom": "Expressions courantes",
+ "niveau": "B1",
+ "cartes": [
+  {
+   "t": "trad",
+   "fr": "Ce n'est pas grave.",
+   "r": "It doesn't matter.",
+   "ok": [
+    "it does not matter",
+    "never mind",
+    "no worries",
+    "(it is no big deal|it is not a big deal|that is not a big deal)",
+    "no big deal",
+    "(it is|that is) (ok|okay|fine)",
+    "do not worry about it"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça marche !",
+   "r": "Sounds good!",
+   "ok": [
+    "(sounds good|sounds great|okay|ok|deal|it is a deal|all right|alright|perfect|great)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je n'en reviens pas.",
+   "r": "I can't believe it.",
+   "ok": [
+    "i can not (believe it|get over it)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Bon courage pour demain !",
+   "r": "Good luck for tomorrow!",
+   "ok": [
+    "(good luck|best of luck) [for|with] tomorrow"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça me dit quelque chose.",
+   "r": "That rings a bell.",
+   "ok": [
+    "(that|it) (rings a bell|sounds familiar)"
+   ],
+   "n": "Ring a bell = rappeler vaguement quelque chose."
+  },
+  {
+   "t": "trad",
+   "fr": "Il pleut des cordes.",
+   "r": "It's pouring.",
+   "ok": [
+    "it is (pouring|pouring down|pouring with rain|raining cats and dogs|bucketing down|raining heavily|raining hard)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "C'est du gâteau.",
+   "r": "It's a piece of cake.",
+   "ok": [
+    "(it is|that is|this is) (a piece of cake|a breeze|easy|really easy|so easy)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je suis à court d'idées.",
+   "r": "I've run out of ideas.",
+   "ok": [
+    "i (have run out of ideas|ran out of ideas|am out of ideas|have no more ideas)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On est dans le même bateau.",
+   "r": "We're in the same boat."
+  },
+  {
+   "t": "trad",
+   "fr": "Ça ne sert à rien.",
+   "r": "It's pointless.",
+   "ok": [
+    "(it is|that is|this is) (pointless|useless|no use|a waste of time)",
+    "there is no point"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça me fait penser à mon grand-père.",
+   "r": "It reminds me of my grandfather.",
+   "ok": [
+    "(it|that|this) reminds me of my (grandfather|grandad|granddad|grandpa)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ce n'est pas ma tasse de thé.",
+   "r": "It's not my cup of tea.",
+   "ok": [
+    "(it is|that is|this is) not my cup of tea",
+    "(it is|that is) not really my thing"
+   ],
+   "n": "Même image qu'en français."
+  },
+  {
+   "t": "trad",
+   "fr": "Laisse-moi tranquille.",
+   "r": "Leave me alone."
+  },
+  {
+   "t": "trad",
+   "fr": "Ça vaut le détour.",
+   "r": "It's worth the trip.",
+   "ok": [
+    "(it is|that is) worth (the trip|the detour|a visit|visiting|the journey)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai un trou de mémoire.",
+   "r": "My mind has gone blank.",
+   "ok": [
+    "my mind (has gone|went|is) blank",
+    "i (have gone|went) blank",
+    "i (have|had) a (memory lapse|mental block)",
+    "i blanked"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "J'ai envie de sortir.",
+   "r": "I feel like going out.",
+   "ok": [
+    "i (feel like|fancy) going out",
+    "i am in the mood (to go out|for going out|for a night out)",
+    "i want to go out"
+   ],
+   "n": "Feel like + -ing = avoir envie de."
+  },
+  {
+   "t": "trad",
+   "fr": "C'est à toi de décider.",
+   "r": "It's up to you.",
+   "ok": [
+    "(it is|that is) (up to you|your call|your decision)",
+    "you decide"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "On verra bien.",
+   "r": "We'll see.",
+   "ok": [
+    "we will see",
+    "let's see",
+    "time will tell"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Tant pis.",
+   "r": "Too bad.",
+   "ok": [
+    "(too bad|never mind|oh well|what a shame|shame|that is a shame|that is too bad)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Il était temps !",
+   "r": "About time!",
+   "ok": [
+    "(about time|it was about time|it is about time|and about time too|finally)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Je meurs de faim.",
+   "r": "I'm starving.",
+   "ok": [
+    "i am (starving|starved|famished|dying of hunger|so hungry|really hungry)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Fais comme chez toi.",
+   "r": "Make yourself at home."
+  },
+  {
+   "t": "trad",
+   "fr": "Il ne faut pas exagérer.",
+   "r": "Let's not get carried away.",
+   "ok": [
+    "(let's not|do not|we should not) (get carried away|exaggerate|overdo it|go overboard|go too far)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Ça coûte les yeux de la tête.",
+   "r": "It costs an arm and a leg.",
+   "ok": [
+    "it costs (an arm and a leg|a fortune)"
+   ]
+  },
+  {
+   "t": "trad",
+   "fr": "Croisons les doigts !",
+   "r": "Fingers crossed!",
+   "ok": [
+    "(fingers crossed|let's cross our fingers|keep your fingers crossed|i will keep my fingers crossed)"
+   ]
+  }
+ ]
+}
